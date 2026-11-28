@@ -8828,7 +8828,8 @@
    "2026-11-11": 1943.0,
    "2026-11-12": 1932.0,
    "2026-11-14": 2155.0,
-   "2026-11-15": 2155.0
+   "2026-11-15": 2155.0,
+   "2026-11-29": 2428.0
   },
   "KUL-GVA|OW|0": {
    "2026-11-11": 1946.0,
@@ -18437,6 +18438,17 @@
   }
  },
  "news": [
+  {
+   "id": "rss:367dda92e8c7e890",
+   "type": "news",
+   "level": "news",
+   "title": "Fantastic fares to Malaysia! 😎 🌴 Cheap last-minute full-service direct flights from Warsaw to Penang for €497",
+   "summary": "Fancy swapping European autumn for street-food nights, tropical heat and one of Southeast Asia’s most atmospheric islands? LOT is offering direct return flights from Warsaw to Penang from just €497 — a rare chance to reach this Malaysian island without an extra connection.",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-penang-e497/",
+   "source": "Fly4free 全球特价",
+   "published": "2026-11-28T19:00:59+00:00",
+   "is_error_fare": false
+  },
   {
    "id": "rss:57f07a74b8847d13",
    "type": "news",

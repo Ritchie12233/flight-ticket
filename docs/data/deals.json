@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-11-29T02:57:31.399288+08:00",
+ "updated_at": "2026-11-29T03:11:51.605746+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1085,
-  "routes": 751,
+  "fares_scanned": 1086,
+  "routes": 752,
   "bug": 0,
   "great": 3,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1085
+   "count": 1086
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -21119,6 +21119,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "IXC",
+   "price": 2428.0,
+   "depart": "2026-11-30",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 4060,
+   "airline": null,
+   "gate": "Kiwi.com",
+   "found_at": "2026-11-28T18:51:48",
+   "source": "aviasales-latest",
+   "id": "KUL-IXC|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": null,
+   "ratio": null,
+   "per_km": 0.598,
+   "dest_name": "Chandigarh",
+   "dest_name_zh": "昌迪加尔",
+   "country": "IN",
+   "lat": 30.7333148,
+   "lon": 76.7794179,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "BEN",
    "price": 2434.0,
    "depart": "2026-12-09",
@@ -24319,39 +24352,6 @@
     "note": "免签"
    },
    "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "BWI",
-   "price": 4408.0,
-   "depart": "2027-01-24",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 3,
-   "distance": 15348,
-   "airline": null,
-   "gate": "Tickets",
-   "found_at": "2026-11-25T15:51:18",
-   "source": "aviasales-latest",
-   "id": "KUL-BWI|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 4464.0,
-   "ratio": 0.987,
-   "per_km": 0.2872,
-   "dest_name": "Baltimore",
-   "dest_name_zh": "Baltimore",
-   "country": "US",
-   "lat": 39.286389,
-   "lon": -76.615,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
   }
  ],
  "trend": {
@@ -24531,6 +24531,17 @@
   ]
  },
  "news": [
+  {
+   "id": "rss:367dda92e8c7e890",
+   "type": "news",
+   "level": "news",
+   "title": "Fantastic fares to Malaysia! 😎 🌴 Cheap last-minute full-service direct flights from Warsaw to Penang for €497",
+   "summary": "Fancy swapping European autumn for street-food nights, tropical heat and one of Southeast Asia’s most atmospheric islands? LOT is offering direct return flights from Warsaw to Penang from just €497 — a rare chance to reach this Malaysian island without an extra connection.",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-penang-e497/",
+   "source": "Fly4free 全球特价",
+   "published": "2026-11-28T19:00:59+00:00",
+   "is_error_fare": false
+  },
   {
    "id": "rss:57f07a74b8847d13",
    "type": "news",
