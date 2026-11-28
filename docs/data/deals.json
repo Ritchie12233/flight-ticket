@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-11-29T03:54:57.942796+08:00",
+ "updated_at": "2026-11-29T04:09:20.235224+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1082,
-  "routes": 747,
+  "fares_scanned": 1083,
+  "routes": 748,
   "bug": 0,
   "great": 3,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1082
+   "count": 1083
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
