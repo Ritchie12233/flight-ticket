@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-11-28T19:44:20.144933+08:00",
+ "updated_at": "2026-11-28T19:59:25.068583+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1081,
-  "routes": 748,
+  "fares_scanned": 1082,
+  "routes": 749,
   "bug": 1,
   "great": 3,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1081
+   "count": 1082
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -3803,7 +3803,7 @@
    "trip_class": 0,
    "transfers": 0,
    "distance": 914,
-   "airline": null,
+   "airline": "AirAsia (AK)",
    "gate": "Tickets",
    "found_at": "2026-11-28T11:23:56",
    "source": "aviasales-latest",
@@ -20976,6 +20976,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "GUW",
+   "price": 2390.0,
+   "depart": "2027-01-25",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 6866,
+   "airline": null,
+   "gate": "Kupi.com",
+   "found_at": "2026-11-28T11:35:04",
+   "source": "aviasales-latest",
+   "id": "KUL-GUW|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 2497.0,
+   "ratio": 0.957,
+   "per_km": 0.3481,
+   "dest_name": "Atyrau",
+   "dest_name_zh": "阿特劳",
+   "country": "KZ",
+   "lat": 47.0944959,
+   "lon": 51.9238373,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "ASB",
    "price": 2414.0,
    "depart": "2027-02-18",
@@ -21037,39 +21070,6 @@
     "status": "easy",
     "label": "落地签/电子签",
     "note": "免费 ETA（2026-05 起）"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "GUW",
-   "price": 2432.0,
-   "depart": "2026-12-09",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 6866,
-   "airline": null,
-   "gate": "Kupi.com",
-   "found_at": "2026-11-23T16:22:23",
-   "source": "aviasales-latest",
-   "id": "KUL-GUW|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 2497.0,
-   "ratio": 0.974,
-   "per_km": 0.3542,
-   "dest_name": "Atyrau",
-   "dest_name_zh": "阿特劳",
-   "country": "KZ",
-   "lat": 47.0944959,
-   "lon": 51.9238373,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天"
    },
    "visited": false
   },
@@ -21598,6 +21598,39 @@
     "status": "visa",
     "label": "需签证",
     "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "ASF",
+   "price": 2549.0,
+   "depart": "2027-01-25",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 7080,
+   "airline": null,
+   "gate": "Clickavia",
+   "found_at": "2026-11-28T11:32:47",
+   "source": "aviasales-latest",
+   "id": "KUL-ASF|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 2621.0,
+   "ratio": 0.973,
+   "per_km": 0.36,
+   "dest_name": "Astrakhan",
+   "dest_name_zh": "阿斯特拉罕",
+   "country": "RU",
+   "lat": 46.3588045,
+   "lon": 48.0599345,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天（据报道延至 2027 年底）"
    },
    "visited": false
   },
@@ -24339,39 +24372,6 @@
     "status": "conditional",
     "label": "有条件免签",
     "note": "持有效美/加/日/英/申根签证可免签"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "PRI",
-   "price": 4142.0,
-   "depart": "2026-11-30",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 3,
-   "distance": 5172,
-   "airline": null,
-   "gate": "Kupi.com",
-   "found_at": "2026-11-23T18:49:29",
-   "source": "aviasales-latest",
-   "id": "KUL-PRI|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 4146.0,
-   "ratio": 0.999,
-   "per_km": 0.8009,
-   "dest_name": "Praslin Island",
-   "dest_name_zh": "普拉兰岛",
-   "country": "SC",
-   "lat": -4.323883,
-   "lon": 55.692314,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天"
    },
    "visited": false
   }
