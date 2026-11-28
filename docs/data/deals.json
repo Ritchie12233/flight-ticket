@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-11-29T03:26:13.114580+08:00",
+ "updated_at": "2026-11-29T03:40:34.955719+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1080,
-  "routes": 746,
+  "fares_scanned": 1082,
+  "routes": 747,
   "bug": 0,
   "great": 3,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1080
+   "count": 1082
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -10913,6 +10913,39 @@
     "status": "conditional",
     "label": "有条件免签",
     "note": "持有效美/加签证可免签"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "TIJ",
+   "price": 10952.0,
+   "depart": "2027-05-29",
+   "return": "2027-06-16",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 3,
+   "distance": 14360,
+   "airline": null,
+   "gate": "Aviakassa",
+   "found_at": "2026-11-28T19:22:57",
+   "source": "aviasales-latest",
+   "id": "KUL-TIJ|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": null,
+   "ratio": null,
+   "per_km": 0.3813,
+   "dest_name": "Tijuana",
+   "dest_name_zh": "提华纳",
+   "country": "MX",
+   "lat": 32.5149469,
+   "lon": -117.0382471,
+   "visa": {
+    "status": "conditional",
+    "label": "有条件免签",
+    "note": "持有效美/加/日/英/申根签证可免签"
    },
    "visited": false
   },
