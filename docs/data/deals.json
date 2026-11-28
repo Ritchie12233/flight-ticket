@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-11-28T21:26:43.198690+08:00",
+ "updated_at": "2026-11-28T21:41:11.487845+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1080,
+  "fares_scanned": 1078,
   "routes": 751,
   "bug": 1,
   "great": 3,
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1080
+   "count": 1078
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -7525,39 +7525,6 @@
    "country": "GB",
    "lat": 51.5073509,
    "lon": -0.1277583,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "HYD",
-   "price": 3866.0,
-   "depart": "2026-11-28",
-   "return": "2026-12-02",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 0,
-   "distance": 3008,
-   "airline": null,
-   "gate": "Kiwi.com",
-   "found_at": "2026-11-21T14:57:21",
-   "source": "aviasales-latest",
-   "id": "KUL-HYD|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 2691.0,
-   "ratio": 1.437,
-   "per_km": 0.6426,
-   "dest_name": "Hyderabad",
-   "dest_name_zh": "海德拉巴",
-   "country": "IN",
-   "lat": 17.385044,
-   "lon": 78.486671,
    "visa": {
     "status": "visa",
     "label": "需签证",
