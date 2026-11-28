@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T06:47:18.090140+08:00",
+ "updated_at": "2026-11-29T07:01:36.168228+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -35,7 +35,7 @@
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
-   "ok": true,
+   "ok": false,
    "count": 0
   },
   {
@@ -16962,24 +16962,24 @@
   {
    "origin": "KUL",
    "dest": "ADL",
-   "price": 1594.0,
-   "depart": "2026-12-10",
+   "price": 1583.0,
+   "depart": "2026-12-13",
    "return": null,
    "one_way": true,
    "trip_class": 0,
    "transfers": 1,
    "distance": 5682,
    "airline": null,
-   "gate": "Kupi.com",
-   "found_at": "2026-11-25T19:05:37",
+   "gate": "Flightnetwork",
+   "found_at": "2026-11-28T22:34:02",
    "source": "aviasales-latest",
    "id": "KUL-ADL|OW|0",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 1674.0,
-   "ratio": 0.952,
-   "per_km": 0.2805,
+   "ratio": 0.946,
+   "per_km": 0.2786,
    "dest_name": "Adelaide",
    "dest_name_zh": "阿德莱德",
    "country": "AU",
