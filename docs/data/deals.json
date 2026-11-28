@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-11-28T19:59:25.068583+08:00",
+ "updated_at": "2026-11-28T20:15:04.945722+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1082,
-  "routes": 749,
+  "fares_scanned": 1083,
+  "routes": 750,
   "bug": 1,
   "great": 3,
   "target": 0
@@ -16,16 +16,16 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1082
+   "count": 1083
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
-   "ok": false,
+   "ok": true,
    "count": 0
   },
   {
    "name": "Secret Flying · 错误票价",
-   "ok": false,
+   "ok": true,
    "count": 0
   },
   {
@@ -7262,8 +7262,8 @@
    "origin": "KUL",
    "dest": "DOH",
    "price": 3650.0,
-   "depart": "2027-03-08",
-   "return": "2027-03-14",
+   "depart": "2026-12-01",
+   "return": "2026-12-06",
    "one_way": false,
    "trip_class": 0,
    "transfers": 1,
@@ -7272,7 +7272,7 @@
    "flight_number": 801,
    "found_at": null,
    "source": "aviasales-cheap",
-   "gate": "Wingie",
+   "gate": "Mytrip.com",
    "id": "KUL-DOH|RT|0",
    "type": "fare",
    "level": "normal",
@@ -10390,6 +10390,39 @@
     "status": "visa",
     "label": "需签证",
     "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "GRV",
+   "price": 7687.0,
+   "depart": "2026-12-18",
+   "return": "2027-01-02",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": null,
+   "distance": 7078,
+   "airline": "AirAsia X (D7)",
+   "flight_number": 604,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "id": "KUL-GRV|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": null,
+   "ratio": null,
+   "per_km": 0.543,
+   "dest_name": "Groznyy",
+   "dest_name_zh": "格罗兹尼",
+   "country": "RU",
+   "lat": 43.3168796,
+   "lon": 45.6814856,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天（据报道延至 2027 年底）"
    },
    "visited": false
   },
@@ -16125,39 +16158,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "DOH",
-   "price": 1413.0,
-   "depart": "2026-12-13",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 5912,
-   "airline": null,
-   "gate": "Gotogate",
-   "found_at": "2026-11-22T15:58:53",
-   "source": "aviasales-latest",
-   "id": "KUL-DOH|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 1419.0,
-   "ratio": 0.996,
-   "per_km": 0.239,
-   "dest_name": "Doha",
-   "dest_name_zh": "多哈",
-   "country": "QA",
-   "lat": 25.2854473,
-   "lon": 51.5310398,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "LON",
    "price": 1424.0,
    "depart": "2026-12-12",
@@ -16219,6 +16219,39 @@
     "status": "visa",
     "label": "需签证",
     "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "DOH",
+   "price": 1429.0,
+   "depart": "2026-12-09",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 5912,
+   "airline": null,
+   "gate": "Flightnetwork",
+   "found_at": "2026-11-24T16:37:41",
+   "source": "aviasales-latest",
+   "id": "KUL-DOH|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1419.0,
+   "ratio": 1.007,
+   "per_km": 0.2417,
+   "dest_name": "Doha",
+   "dest_name_zh": "多哈",
+   "country": "QA",
+   "lat": 25.2854473,
+   "lon": 51.5310398,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
    },
    "visited": false
   },
