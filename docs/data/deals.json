@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-11-29T04:52:33.352533+08:00",
+ "updated_at": "2026-11-29T05:06:50.695703+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1085,
-  "routes": 750,
+  "fares_scanned": 1086,
+  "routes": 751,
   "bug": 0,
   "great": 3,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1085
+   "count": 1086
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -21515,6 +21515,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "BHX",
+   "price": 2560.0,
+   "depart": "2027-01-08",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 10666,
+   "airline": null,
+   "gate": "Kiwi.com",
+   "found_at": "2026-11-28T20:45:29",
+   "source": "aviasales-latest",
+   "id": "KUL-BHX|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 2325.0,
+   "ratio": 1.101,
+   "per_km": 0.24,
+   "dest_name": "Birmingham",
+   "dest_name_zh": "伯明翰",
+   "country": "GB",
+   "lat": 52.4829614,
+   "lon": -1.893592,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "KJA",
    "price": 2566.0,
    "depart": "2026-12-22",
@@ -24350,39 +24383,6 @@
     "status": "visa",
     "label": "需签证",
     "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "NUX",
-   "price": 4544.0,
-   "depart": "2026-12-14",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 3,
-   "distance": 7311,
-   "airline": null,
-   "gate": "Kupi.com",
-   "found_at": "2026-11-28T09:16:41",
-   "source": "aviasales-latest",
-   "id": "KUL-NUX|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": null,
-   "ratio": null,
-   "per_km": 0.6215,
-   "dest_name": "Novy Urengoy",
-   "dest_name_zh": "新乌连戈伊",
-   "country": "RU",
-   "lat": 66.0956864,
-   "lon": 76.6563521,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天（据报道延至 2027 年底）"
    },
    "visited": false
   }
