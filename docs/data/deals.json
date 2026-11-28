@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T03:40:34.955719+08:00",
+ "updated_at": "2026-11-29T03:54:57.942796+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -6661,6 +6661,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "ENI",
+   "price": 2951.0,
+   "depart": "2027-04-09",
+   "return": "2027-04-18",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 2166,
+   "airline": null,
+   "gate": "Aviakassa",
+   "found_at": "2026-11-28T19:33:47",
+   "source": "aviasales-latest",
+   "id": "KUL-ENI|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 3392.0,
+   "ratio": 0.87,
+   "per_km": 0.6812,
+   "dest_name": "El Nido",
+   "dest_name_zh": "El Nido",
+   "country": "PH",
+   "lat": 11.205556,
+   "lon": 119.41278,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 14 天（试行，限指定机场入境）"
+   },
+   "visited": true
+  },
+  {
+   "origin": "KUL",
    "dest": "TRV",
    "price": 2969.0,
    "depart": "2026-12-15",
@@ -7087,39 +7120,6 @@
     "note": "免签 30 天（据报道延至 2027 年底）"
    },
    "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "ENI",
-   "price": 3356.0,
-   "depart": "2027-03-09",
-   "return": "2027-03-14",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 2,
-   "distance": 2166,
-   "airline": null,
-   "gate": "Aviakassa",
-   "found_at": "2026-11-26T10:30:09",
-   "source": "aviasales-latest",
-   "id": "KUL-ENI|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 3392.0,
-   "ratio": 0.989,
-   "per_km": 0.7747,
-   "dest_name": "El Nido",
-   "dest_name_zh": "El Nido",
-   "country": "PH",
-   "lat": 11.205556,
-   "lon": 119.41278,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 14 天（试行，限指定机场入境）"
-   },
-   "visited": true
   },
   {
    "origin": "KUL",
