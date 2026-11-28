@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-11-28T23:36:19.390784+08:00",
+ "updated_at": "2026-11-28T23:50:40.913675+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1078,
+  "fares_scanned": 1079,
   "routes": 748,
   "bug": 1,
   "great": 3,
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1078
+   "count": 1079
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -118,7 +118,7 @@
   {
    "origin": "KUL",
    "dest": "DRW",
-   "price": 1029.0,
+   "price": 1001.0,
    "depart": "2026-12-13",
    "return": null,
    "one_way": true,
@@ -127,17 +127,17 @@
    "distance": 3636,
    "airline": null,
    "gate": "Kiwi.com",
-   "found_at": "2026-11-28T03:14:40",
+   "found_at": "2026-11-28T15:25:54",
    "source": "aviasales-latest",
    "id": "KUL-DRW|OW|0",
    "type": "fare",
    "level": "great",
    "reasons": [
-    "比近期常规价低 43%"
+    "比近期常规价低 45%"
    ],
    "baseline": 1806.0,
-   "ratio": 0.57,
-   "per_km": 0.283,
+   "ratio": 0.554,
+   "per_km": 0.2753,
    "dest_name": "Darwin",
    "dest_name_zh": "达尔文",
    "country": "AU",
@@ -13881,24 +13881,24 @@
   {
    "origin": "KUL",
    "dest": "DEL",
-   "price": 968.0,
-   "depart": "2027-03-02",
+   "price": 962.0,
+   "depart": "2027-02-28",
    "return": null,
    "one_way": true,
    "trip_class": 0,
    "transfers": 0,
    "distance": 3874,
    "airline": null,
-   "gate": "Tickets",
-   "found_at": "2026-11-28T06:12:03",
+   "gate": "Kiwi.com",
+   "found_at": "2026-11-28T15:30:53",
    "source": "aviasales-latest",
    "id": "KUL-DEL|OW|0",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 1202.0,
-   "ratio": 0.805,
-   "per_km": 0.2499,
+   "ratio": 0.8,
+   "per_km": 0.2483,
    "dest_name": "New Delhi",
    "dest_name_zh": "新德里",
    "country": "IN",
@@ -14111,6 +14111,41 @@
   },
   {
    "origin": "KUL",
+   "dest": "DRW",
+   "price": 1001.0,
+   "depart": "2026-12-13",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 3636,
+   "airline": null,
+   "gate": "Kiwi.com",
+   "found_at": "2026-11-28T15:25:54",
+   "source": "aviasales-latest",
+   "id": "KUL-DRW|OW|0",
+   "type": "fare",
+   "level": "great",
+   "reasons": [
+    "比近期常规价低 45%"
+   ],
+   "baseline": 1806.0,
+   "ratio": 0.554,
+   "per_km": 0.2753,
+   "dest_name": "Darwin",
+   "dest_name_zh": "达尔文",
+   "country": "AU",
+   "lat": -12.4628198,
+   "lon": 130.8417694,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "HRB",
    "price": 1003.0,
    "depart": "2027-01-08",
@@ -14286,7 +14321,7 @@
    "distance": 5408,
    "airline": null,
    "gate": "Tickets",
-   "found_at": "2026-11-27T15:07:22",
+   "found_at": "2026-11-28T15:24:41",
    "source": "aviasales-latest",
    "id": "KUL-TYO|OW|0",
    "type": "fare",
@@ -14337,41 +14372,6 @@
     "status": "easy",
     "label": "落地签/电子签",
     "note": "落地签 30 天"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "DRW",
-   "price": 1029.0,
-   "depart": "2026-12-13",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 3636,
-   "airline": null,
-   "gate": "Kiwi.com",
-   "found_at": "2026-11-28T03:14:40",
-   "source": "aviasales-latest",
-   "id": "KUL-DRW|OW|0",
-   "type": "fare",
-   "level": "great",
-   "reasons": [
-    "比近期常规价低 43%"
-   ],
-   "baseline": 1806.0,
-   "ratio": 0.57,
-   "per_km": 0.283,
-   "dest_name": "Darwin",
-   "dest_name_zh": "达尔文",
-   "country": "AU",
-   "lat": -12.4628198,
-   "lon": 130.8417694,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
   },
@@ -17017,39 +17017,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "ALA",
-   "price": 1648.0,
-   "depart": "2027-05-10",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 5129,
-   "airline": null,
-   "gate": "Tickets.kz",
-   "found_at": "2026-11-27T13:07:22",
-   "source": "aviasales-latest",
-   "id": "KUL-ALA|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 1731.0,
-   "ratio": 0.952,
-   "per_km": 0.3213,
-   "dest_name": "Almaty",
-   "dest_name_zh": "阿拉木图",
-   "country": "KZ",
-   "lat": 43.2220146,
-   "lon": 76.8512485,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "SHJ",
    "price": 1650.0,
    "depart": "2027-03-01",
@@ -17375,6 +17342,39 @@
     "status": "free_partial",
     "label": "部分免签",
     "note": "仅济州岛免签 30 天，其他地区需签证"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "ALA",
+   "price": 1749.0,
+   "depart": "2027-05-10",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 5129,
+   "airline": null,
+   "gate": "Onetwotrip.kz",
+   "found_at": "2026-11-28T15:32:13",
+   "source": "aviasales-latest",
+   "id": "KUL-ALA|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1731.0,
+   "ratio": 1.01,
+   "per_km": 0.341,
+   "dest_name": "Almaty",
+   "dest_name_zh": "阿拉木图",
+   "country": "KZ",
+   "lat": 43.2220146,
+   "lon": 76.8512485,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
    },
    "visited": false
   },
@@ -24404,7 +24404,7 @@
    ],
    [
     "2026-11-28",
-    1029.0
+    1001.0
    ]
   ],
   "KUL-OKA|RT|0": [
