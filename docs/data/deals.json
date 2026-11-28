@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-11-29T01:31:29.224600+08:00",
+ "updated_at": "2026-11-29T01:45:48.523816+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1079,
+  "fares_scanned": 1080,
   "routes": 748,
   "bug": 0,
   "great": 3,
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1079
+   "count": 1080
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -9236,24 +9236,24 @@
   {
    "origin": "KUL",
    "dest": "ADD",
-   "price": 5531.0,
+   "price": 5505.0,
    "depart": "2026-12-03",
    "return": "2026-12-06",
    "one_way": false,
    "trip_class": 0,
-   "transfers": null,
-   "distance": 6981,
-   "airline": "Air Arabia (G9)",
-   "flight_number": 801,
-   "found_at": null,
-   "source": "aviasales-cheap",
+   "transfers": 1,
+   "distance": 6984,
+   "airline": null,
+   "gate": "Kupi.com",
+   "found_at": "2026-11-28T17:22:46",
+   "source": "aviasales-latest",
    "id": "KUL-ADD|RT|0",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": null,
    "ratio": null,
-   "per_km": 0.3961,
+   "per_km": 0.3941,
    "dest_name": "Addis Ababa",
    "dest_name_zh": "亚的斯亚贝巴",
    "country": "ET",
