@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-11-29T06:32:54.358977+08:00",
+ "updated_at": "2026-11-29T06:47:18.090140+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1086,
+  "fares_scanned": 1087,
   "routes": 752,
   "bug": 0,
   "great": 3,
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1086
+   "count": 1087
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -8575,6 +8575,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "BAH",
+   "price": 4696.0,
+   "depart": "2026-12-05",
+   "return": "2026-12-12",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 6034,
+   "airline": null,
+   "gate": "Kiwi.com",
+   "found_at": "2026-11-28T22:17:02",
+   "source": "aviasales-latest",
+   "id": "KUL-BAH|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 5120.0,
+   "ratio": 0.917,
+   "per_km": 0.3891,
+   "dest_name": "Manama",
+   "dest_name_zh": "巴林",
+   "country": "BH",
+   "lat": 26.2235305,
+   "lon": 50.5875935,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签 / 电子签"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "DYU",
    "price": 4707.0,
    "depart": "2026-12-25",
@@ -8603,39 +8636,6 @@
     "status": "visa",
     "label": "需签证",
     "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "BAH",
-   "price": 4718.0,
-   "depart": "2026-12-05",
-   "return": "2026-12-12",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": null,
-   "distance": 6013,
-   "airline": "Gulf Air (GF)",
-   "flight_number": 166,
-   "found_at": null,
-   "source": "aviasales-cheap",
-   "id": "KUL-BAH|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 5120.0,
-   "ratio": 0.921,
-   "per_km": 0.3923,
-   "dest_name": "Manama",
-   "dest_name_zh": "巴林",
-   "country": "BH",
-   "lat": 26.2235305,
-   "lon": 50.5875935,
-   "visa": {
-    "status": "easy",
-    "label": "落地签/电子签",
-    "note": "落地签 / 电子签"
    },
    "visited": false
   },
