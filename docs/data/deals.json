@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-11-30T04:37:22.247716+08:00",
+ "updated_at": "2026-11-30T04:51:44.364801+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1085,
-  "routes": 744,
+  "fares_scanned": 1086,
+  "routes": 745,
   "bug": 0,
   "great": 2,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1085
+   "count": 1086
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -20087,7 +20087,7 @@
    "origin": "KUL",
    "dest": "LED",
    "price": 2195.0,
-   "depart": "2026-12-26",
+   "depart": "2026-12-25",
    "return": null,
    "one_way": true,
    "trip_class": 0,
@@ -20095,7 +20095,7 @@
    "distance": 8712,
    "airline": null,
    "gate": "Clickavia",
-   "found_at": "2026-11-29T19:54:14",
+   "found_at": "2026-11-29T20:29:05",
    "source": "aviasales-latest",
    "id": "KUL-LED|OW|0",
    "type": "fare",
@@ -20839,6 +20839,39 @@
     "status": "free",
     "label": "免签",
     "note": "免签 30 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "DUS",
+   "price": 2389.0,
+   "depart": "2027-01-11",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 10110,
+   "airline": null,
+   "gate": "Clickavia",
+   "found_at": "2026-11-29T20:43:23",
+   "source": "aviasales-latest",
+   "id": "KUL-DUS|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 2116.0,
+   "ratio": 1.129,
+   "per_km": 0.2363,
+   "dest_name": "Dusseldorf",
+   "dest_name_zh": "杜塞尔多夫",
+   "country": "DE",
+   "lat": 51.2249429,
+   "lon": 6.7756524,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
   },
@@ -24768,39 +24801,6 @@
     "status": "conditional",
     "label": "有条件免签",
     "note": "持有效美/加/英/澳/申根签证可免签"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "HRI",
-   "price": 5143.0,
-   "depart": "2026-12-13",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 2,
-   "distance": 2314,
-   "airline": null,
-   "gate": "Kupi.com",
-   "found_at": "2026-11-26T12:27:46",
-   "source": "aviasales-latest",
-   "id": "KUL-HRI|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 5115.0,
-   "ratio": 1.005,
-   "per_km": 2.2226,
-   "dest_name": "Hambantota",
-   "dest_name_zh": "Hambantota",
-   "country": "LK",
-   "lat": 6.124429,
-   "lon": 81.102646,
-   "visa": {
-    "status": "easy",
-    "label": "落地签/电子签",
-    "note": "免费 ETA（2026-05 起）"
    },
    "visited": false
   }
