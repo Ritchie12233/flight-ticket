@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-11-30T04:23:04.655098+08:00",
+ "updated_at": "2026-11-30T04:37:22.247716+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1084,
-  "routes": 743,
+  "fares_scanned": 1085,
+  "routes": 744,
   "bug": 0,
   "great": 2,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1084
+   "count": 1085
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -17743,24 +17743,24 @@
   {
    "origin": "KUL",
    "dest": "SHJ",
-   "price": 1660.0,
-   "depart": "2027-03-01",
+   "price": 1684.0,
+   "depart": "2027-02-15",
    "return": null,
    "one_way": true,
    "trip_class": 0,
-   "transfers": 2,
+   "transfers": 1,
    "distance": 5535,
    "airline": null,
    "gate": "Wingie",
-   "found_at": "2026-11-26T05:34:14",
+   "found_at": "2026-11-26T13:46:36",
    "source": "aviasales-latest",
    "id": "KUL-SHJ|OW|0",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 1662.0,
-   "ratio": 0.999,
-   "per_km": 0.2999,
+   "ratio": 1.013,
+   "per_km": 0.3042,
    "dest_name": "Sharjah",
    "dest_name_zh": "沙迦",
    "country": "AE",
