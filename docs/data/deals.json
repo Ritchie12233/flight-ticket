@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-11-29T08:28:08.102392+08:00",
+ "updated_at": "2026-11-29T08:42:25.810031+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1083,
-  "routes": 748,
+  "fares_scanned": 1084,
+  "routes": 749,
   "bug": 0,
   "great": 3,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1083
+   "count": 1084
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -14816,6 +14816,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "CGP",
+   "price": 1096.0,
+   "depart": "2027-01-05",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 2415,
+   "airline": null,
+   "gate": "Clickavia",
+   "found_at": "2026-11-29T00:15:54",
+   "source": "aviasales-latest",
+   "id": "KUL-CGP|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1177.0,
+   "ratio": 0.931,
+   "per_km": 0.4538,
+   "dest_name": "Chittagong",
+   "dest_name_zh": "吉大港",
+   "country": "BD",
+   "lat": 22.356851,
+   "lon": 91.7831819,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "OSA",
    "price": 1107.0,
    "depart": "2027-01-18",
@@ -24379,39 +24412,6 @@
    "country": "DO",
    "lat": 18.4860575,
    "lon": -69.9312117,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "VLI",
-   "price": 4768.0,
-   "depart": "2027-01-21",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 3,
-   "distance": 7639,
-   "airline": null,
-   "gate": "Aviakassa",
-   "found_at": "2026-11-27T07:59:48",
-   "source": "aviasales-latest",
-   "id": "KUL-VLI|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 3761.0,
-   "ratio": 1.268,
-   "per_km": 0.6242,
-   "dest_name": "Port Vila",
-   "dest_name_zh": "Port Vila",
-   "country": "VU",
-   "lat": -17.701853,
-   "lon": 168.3195,
    "visa": {
     "status": "visa",
     "label": "需签证",
