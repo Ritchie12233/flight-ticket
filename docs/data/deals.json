@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T02:56:50.086687+08:00",
+ "updated_at": "2026-11-30T03:11:10.130605+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -78,12 +78,7 @@
     "label": "免签",
     "note": "免签 30 天（行前 96 小时填 IMUGA）"
    },
-   "visited": false,
-   "back": {
-    "price": 1357.0,
-    "depart": "2026-12-02"
-   },
-   "rt_ref": 2047.0
+   "visited": false
   },
   {
    "origin": "KUL",
@@ -1658,12 +1653,7 @@
      "label": "免签",
      "note": "免签 30 天（行前 96 小时填 IMUGA）"
     },
-    "visited": false,
-    "back": {
-     "price": 1357.0,
-     "depart": "2026-12-02"
-    },
-    "rt_ref": 2047.0
+    "visited": false
    },
    "target_ow": 715,
    "trend": [
@@ -12107,7 +12097,7 @@
    "origin": "KUL",
    "dest": "HKT",
    "price": 325.0,
-   "depart": "2027-04-04",
+   "depart": "2027-01-20",
    "return": null,
    "one_way": true,
    "trip_class": 0,
@@ -12115,7 +12105,7 @@
    "distance": 703,
    "airline": null,
    "gate": "Tickets.kz",
-   "found_at": "2026-11-29T18:19:08",
+   "found_at": "2026-11-29T18:46:01",
    "source": "aviasales-latest",
    "id": "KUL-HKT|OW|0",
    "type": "fare",
@@ -13555,12 +13545,7 @@
     "label": "免签",
     "note": "免签 30 天（行前 96 小时填 IMUGA）"
    },
-   "visited": false,
-   "back": {
-    "price": 1357.0,
-    "depart": "2026-12-02"
-   },
-   "rt_ref": 2047.0
+   "visited": false
   },
   {
    "origin": "KUL",
@@ -14521,6 +14506,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "MEL",
+   "price": 955.0,
+   "depart": "2026-12-02",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 6316,
+   "airline": null,
+   "gate": "Kiwi.com",
+   "found_at": "2026-11-29T18:42:24",
+   "source": "aviasales-latest",
+   "id": "KUL-MEL|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1075.0,
+   "ratio": 0.888,
+   "per_km": 0.1512,
+   "dest_name": "Melbourne",
+   "dest_name_zh": "墨尔本",
+   "country": "AU",
+   "lat": -37.8131869,
+   "lon": 144.9629796,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "COK",
    "price": 958.0,
    "depart": "2027-02-20",
@@ -14650,39 +14668,6 @@
     "note": "免签 14 天（试行，限指定机场入境）"
    },
    "visited": true
-  },
-  {
-   "origin": "KUL",
-   "dest": "MEL",
-   "price": 980.0,
-   "depart": "2026-12-02",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 0,
-   "distance": 6316,
-   "airline": null,
-   "gate": "Kiwi.com",
-   "found_at": "2026-11-29T10:51:22",
-   "source": "aviasales-latest",
-   "id": "KUL-MEL|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 1075.0,
-   "ratio": 0.912,
-   "per_km": 0.1552,
-   "dest_name": "Melbourne",
-   "dest_name_zh": "墨尔本",
-   "country": "AU",
-   "lat": -37.8131869,
-   "lon": 144.9629796,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
   },
   {
    "origin": "KUL",
@@ -18153,6 +18138,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "MOW",
+   "price": 1793.0,
+   "depart": "2026-12-07",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 8183,
+   "airline": null,
+   "gate": "Oman Air",
+   "found_at": "2026-11-29T18:42:24",
+   "source": "aviasales-latest",
+   "id": "KUL-MOW|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1852.0,
+   "ratio": 0.968,
+   "per_km": 0.2191,
+   "dest_name": "Moscow",
+   "dest_name_zh": "莫斯科",
+   "country": "RU",
+   "lat": 55.755786,
+   "lon": 37.617633,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天（据报道延至 2027 年底）"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "VTZ",
    "price": 1801.0,
    "depart": "2026-12-24",
@@ -18775,39 +18793,6 @@
     "status": "visa",
     "label": "需签证",
     "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "MOW",
-   "price": 1920.0,
-   "depart": "2026-12-24",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 8183,
-   "airline": null,
-   "gate": "Авиасейлс",
-   "found_at": "2026-11-29T15:22:51",
-   "source": "aviasales-latest",
-   "id": "KUL-MOW|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 1852.0,
-   "ratio": 1.037,
-   "per_km": 0.2346,
-   "dest_name": "Moscow",
-   "dest_name_zh": "莫斯科",
-   "country": "RU",
-   "lat": 55.755786,
-   "lon": 37.617633,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天（据报道延至 2027 年底）"
    },
    "visited": false
   },
@@ -20232,39 +20217,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "LED",
-   "price": 2195.0,
-   "depart": "2026-12-26",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 8712,
-   "airline": null,
-   "gate": "Clickavia",
-   "found_at": "2026-11-29T14:58:03",
-   "source": "aviasales-latest",
-   "id": "KUL-LED|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 2238.0,
-   "ratio": 0.981,
-   "per_km": 0.252,
-   "dest_name": "Saint Petersburg",
-   "dest_name_zh": "圣彼得堡",
-   "country": "RU",
-   "lat": 59.9310584,
-   "lon": 30.3609096,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天（据报道延至 2027 年底）"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "SCO",
    "price": 2199.0,
    "depart": "2026-12-13",
@@ -20392,6 +20344,39 @@
     "status": "free",
     "label": "免签",
     "note": "免签 14 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "LED",
+   "price": 2215.0,
+   "depart": "2026-12-28",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 8712,
+   "airline": null,
+   "gate": "Clickavia",
+   "found_at": "2026-11-29T09:57:01",
+   "source": "aviasales-latest",
+   "id": "KUL-LED|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 2238.0,
+   "ratio": 0.99,
+   "per_km": 0.2542,
+   "dest_name": "Saint Petersburg",
+   "dest_name_zh": "圣彼得堡",
+   "country": "RU",
+   "lat": 59.9310584,
+   "lon": 30.3609096,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天（据报道延至 2027 年底）"
    },
    "visited": false
   },
