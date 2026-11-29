@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T07:43:58.173056+08:00",
+ "updated_at": "2026-11-30T07:58:21.843097+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -20,12 +20,12 @@
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
-   "ok": true,
+   "ok": false,
    "count": 0
   },
   {
    "name": "Secret Flying · 错误票价",
-   "ok": true,
+   "ok": false,
    "count": 0
   },
   {
@@ -12292,6 +12292,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "SUB",
+   "price": 370.0,
+   "depart": "2027-04-29",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 1667,
+   "airline": null,
+   "gate": "Авиасейлс",
+   "found_at": "2026-11-29T23:35:36",
+   "source": "aviasales-latest",
+   "id": "KUL-SUB|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 393.0,
+   "ratio": 0.941,
+   "per_km": 0.222,
+   "dest_name": "Surabaya",
+   "dest_name_zh": "泗水",
+   "country": "ID",
+   "lat": -7.2574719,
+   "lon": 112.7520883,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签 30 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "PQC",
    "price": 373.0,
    "depart": "2027-03-18",
@@ -12619,39 +12652,6 @@
     "note": "免签 30 天"
    },
    "visited": true
-  },
-  {
-   "origin": "KUL",
-   "dest": "SUB",
-   "price": 479.0,
-   "depart": "2026-12-08",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 0,
-   "distance": 1667,
-   "airline": null,
-   "gate": "Clickavia",
-   "found_at": "2026-11-28T02:41:42",
-   "source": "aviasales-latest",
-   "id": "KUL-SUB|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 393.0,
-   "ratio": 1.219,
-   "per_km": 0.2873,
-   "dest_name": "Surabaya",
-   "dest_name_zh": "泗水",
-   "country": "ID",
-   "lat": -7.2574719,
-   "lon": 112.7520883,
-   "visa": {
-    "status": "easy",
-    "label": "落地签/电子签",
-    "note": "落地签 30 天"
-   },
-   "visited": false
   },
   {
    "origin": "KUL",
