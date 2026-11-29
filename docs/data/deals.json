@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-11-30T00:32:26.373781+08:00",
+ "updated_at": "2026-11-30T00:46:53.980795+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1094,
-  "routes": 751,
+  "fares_scanned": 1095,
+  "routes": 752,
   "bug": 0,
   "great": 2,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1094
+   "count": 1095
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -8228,6 +8228,39 @@
    "country": "PK",
    "lat": 31.5203696,
    "lon": 74.3587473,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "DUS",
+   "price": 4393.0,
+   "depart": "2027-01-14",
+   "return": "2027-01-21",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": null,
+   "distance": 10077,
+   "airline": "Turkish Airlines (TK)",
+   "flight_number": 63,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "id": "KUL-DUS|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": null,
+   "ratio": null,
+   "per_km": 0.218,
+   "dest_name": "Dusseldorf",
+   "dest_name_zh": "杜塞尔多夫",
+   "country": "DE",
+   "lat": 51.2249429,
+   "lon": 6.7756524,
    "visa": {
     "status": "visa",
     "label": "需签证",
