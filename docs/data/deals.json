@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-11-29T19:01:33.742168+08:00",
+ "updated_at": "2026-11-29T19:16:01.778837+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1106,
-  "routes": 761,
+  "fares_scanned": 1102,
+  "routes": 762,
   "bug": 0,
   "great": 3,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1106
+   "count": 1102
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -3829,7 +3829,7 @@
    "trip_class": 0,
    "transfers": 0,
    "distance": 969,
-   "airline": "Transnusa (8B)",
+   "airline": null,
    "gate": "Tickets",
    "found_at": "2026-11-22T10:58:08",
    "source": "aviasales-latest",
@@ -6670,7 +6670,7 @@
    "trip_class": 0,
    "transfers": 1,
    "distance": 4942,
-   "airline": "Batik Air Malaysia (OD)",
+   "airline": null,
    "gate": "City.Travel",
    "found_at": "2026-11-22T09:17:46",
    "source": "aviasales-latest",
@@ -8928,6 +8928,40 @@
   },
   {
    "origin": "KUL",
+   "dest": "NBO",
+   "price": 4911.0,
+   "depart": "2027-01-15",
+   "return": "2027-01-29",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 7227,
+   "airline": "Air Arabia (G9)",
+   "flight_number": 801,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "gate": "Clickavia",
+   "id": "KUL-NBO|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 5063.0,
+   "ratio": 0.97,
+   "per_km": 0.3398,
+   "dest_name": "Nairobi",
+   "dest_name_zh": "内罗毕",
+   "country": "KE",
+   "lat": -1.2833333,
+   "lon": 36.8166667,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "电子旅行授权 eTA"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "CMN",
    "price": 4932.0,
    "depart": "2027-05-02",
@@ -9500,40 +9534,6 @@
     "status": "visa",
     "label": "需签证",
     "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "NBO",
-   "price": 5233.0,
-   "depart": "2026-12-06",
-   "return": "2026-12-22",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 7227,
-   "airline": "Etihad Airways (EY)",
-   "flight_number": 489,
-   "found_at": null,
-   "source": "aviasales-cheap",
-   "gate": "Clickavia",
-   "id": "KUL-NBO|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 5063.0,
-   "ratio": 1.034,
-   "per_km": 0.362,
-   "dest_name": "Nairobi",
-   "dest_name_zh": "内罗毕",
-   "country": "KE",
-   "lat": -1.2833333,
-   "lon": 36.8166667,
-   "visa": {
-    "status": "easy",
-    "label": "落地签/电子签",
-    "note": "电子旅行授权 eTA"
    },
    "visited": false
   },
