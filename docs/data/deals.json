@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-11-29T14:42:20.595062+08:00",
+ "updated_at": "2026-11-29T14:56:49.628350+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1092,
+  "fares_scanned": 1093,
   "routes": 754,
   "bug": 0,
   "great": 3,
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1092
+   "count": 1093
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -5011,6 +5011,40 @@
   },
   {
    "origin": "KUL",
+   "dest": "MFM",
+   "price": 1757.0,
+   "depart": "2027-02-01",
+   "return": "2027-02-08",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 2476,
+   "airline": "AirAsia (AK)",
+   "flight_number": 186,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "gate": "Kiwi.com",
+   "id": "KUL-MFM|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1662.0,
+   "ratio": 1.057,
+   "per_km": 0.3549,
+   "dest_name": "Macau",
+   "dest_name_zh": "澳门",
+   "country": "MO",
+   "lat": 22.198745,
+   "lon": 113.543873,
+   "visa": {
+    "status": "easy",
+    "label": "通行证",
+    "note": "凭港澳通行证及有效签注入境"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "CKG",
    "price": 1762.0,
    "depart": "2027-03-29",
@@ -5371,39 +5405,6 @@
     "note": "免签 14 天（试行，限指定机场入境）"
    },
    "visited": true
-  },
-  {
-   "origin": "KUL",
-   "dest": "MFM",
-   "price": 1958.0,
-   "depart": "2026-12-03",
-   "return": "2026-12-06",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 0,
-   "distance": 2508,
-   "airline": null,
-   "gate": "Kiwi.com",
-   "found_at": "2026-11-27T12:51:28",
-   "source": "aviasales-latest",
-   "id": "KUL-MFM|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 1662.0,
-   "ratio": 1.178,
-   "per_km": 0.3904,
-   "dest_name": "Macau",
-   "dest_name_zh": "澳门",
-   "country": "MO",
-   "lat": 22.198745,
-   "lon": 113.543873,
-   "visa": {
-    "status": "easy",
-    "label": "通行证",
-    "note": "凭港澳通行证及有效签注入境"
-   },
-   "visited": false
   },
   {
    "origin": "KUL",
@@ -18941,6 +18942,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "HEK",
+   "price": 1977.0,
+   "depart": "2026-12-13",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 5805,
+   "airline": null,
+   "gate": "Aviakassa",
+   "found_at": "2026-11-29T06:37:49",
+   "source": "aviasales-latest",
+   "id": "KUL-HEK|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1823.0,
+   "ratio": 1.084,
+   "per_km": 0.3406,
+   "dest_name": "Heihe",
+   "dest_name_zh": "黑河",
+   "country": "CN",
+   "lat": 50.245129,
+   "lon": 127.528293,
+   "visa": {
+    "status": "free",
+    "label": "国内",
+    "note": "回国，不需要签证"
+   },
+   "visited": true
+  },
+  {
+   "origin": "KUL",
    "dest": "BUH",
    "price": 1981.0,
    "depart": "2027-01-17",
@@ -19862,39 +19896,6 @@
     "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "HEK",
-   "price": 2136.0,
-   "depart": "2026-12-08",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 3,
-   "distance": 5805,
-   "airline": null,
-   "gate": "OneTwoTrip",
-   "found_at": "2026-11-25T15:54:21",
-   "source": "aviasales-latest",
-   "id": "KUL-HEK|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 1823.0,
-   "ratio": 1.172,
-   "per_km": 0.368,
-   "dest_name": "Heihe",
-   "dest_name_zh": "黑河",
-   "country": "CN",
-   "lat": 50.245129,
-   "lon": 127.528293,
-   "visa": {
-    "status": "free",
-    "label": "国内",
-    "note": "回国，不需要签证"
-   },
-   "visited": true
   },
   {
    "origin": "KUL",
