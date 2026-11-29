@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-11-30T06:17:46.546398+08:00",
+ "updated_at": "2026-11-30T06:32:03.554717+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1085,
+  "fares_scanned": 1086,
   "routes": 746,
   "bug": 0,
   "great": 2,
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1085
+   "count": 1086
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -8232,17 +8232,18 @@
   {
    "origin": "KUL",
    "dest": "CPH",
-   "price": 4335.0,
+   "price": 4322.0,
    "depart": "2026-12-27",
    "return": "2027-01-03",
    "one_way": false,
    "trip_class": 0,
    "transfers": 1,
-   "distance": 9695,
-   "airline": null,
+   "distance": 9664,
+   "airline": "Etihad Airways (EY)",
+   "flight_number": 487,
+   "found_at": null,
+   "source": "aviasales-cheap",
    "gate": "Gotogate",
-   "found_at": "2026-11-29T22:16:55",
-   "source": "aviasales-latest",
    "id": "KUL-CPH|RT|0",
    "type": "fare",
    "level": "normal",
