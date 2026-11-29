@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-11-29T11:06:28.695438+08:00",
+ "updated_at": "2026-11-29T11:21:05.817631+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1085,
-  "routes": 750,
+  "fares_scanned": 1086,
+  "routes": 751,
   "bug": 0,
   "great": 3,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1085
+   "count": 1086
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -30,12 +30,12 @@
   },
   {
    "name": "Google 新闻 · KL 错误票价",
-   "ok": false,
+   "ok": true,
    "count": 0
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
-   "ok": false,
+   "ok": true,
    "count": 0
   },
   {
@@ -13725,6 +13725,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "KTM",
+   "price": 866.0,
+   "depart": "2026-12-24",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 3272,
+   "airline": null,
+   "gate": "Kiwi.com",
+   "found_at": "2026-11-29T02:50:41",
+   "source": "aviasales-latest",
+   "id": "KUL-KTM|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 904.0,
+   "ratio": 0.958,
+   "per_km": 0.2647,
+   "dest_name": "Kathmandu",
+   "dest_name_zh": "加德满都",
+   "country": "NP",
+   "lat": 27.7172453,
+   "lon": 85.3239605,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "TBB",
    "price": 883.0,
    "depart": "2026-11-29",
@@ -13788,39 +13821,6 @@
     "note": "回国，不需要签证"
    },
    "visited": true
-  },
-  {
-   "origin": "KUL",
-   "dest": "KTM",
-   "price": 902.0,
-   "depart": "2026-12-21",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 0,
-   "distance": 3272,
-   "airline": null,
-   "gate": "Kupi.com",
-   "found_at": "2026-11-26T07:49:03",
-   "source": "aviasales-latest",
-   "id": "KUL-KTM|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 904.0,
-   "ratio": 0.998,
-   "per_km": 0.2757,
-   "dest_name": "Kathmandu",
-   "dest_name_zh": "加德满都",
-   "country": "NP",
-   "lat": 27.7172453,
-   "lon": 85.3239605,
-   "visa": {
-    "status": "easy",
-    "label": "落地签/电子签",
-    "note": "落地签"
-   },
-   "visited": false
   },
   {
    "origin": "KUL",
@@ -15242,6 +15242,39 @@
     "note": "免签 14 天（试行，限指定机场入境）"
    },
    "visited": true
+  },
+  {
+   "origin": "KUL",
+   "dest": "HUI",
+   "price": 1192.0,
+   "depart": "2026-12-17",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 1652,
+   "airline": null,
+   "gate": "City.Travel",
+   "found_at": "2026-11-29T02:59:42",
+   "source": "aviasales-latest",
+   "id": "KUL-HUI|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1189.0,
+   "ratio": 1.003,
+   "per_km": 0.7215,
+   "dest_name": "Hue",
+   "dest_name_zh": "顺化",
+   "country": "VN",
+   "lat": 16.4637117,
+   "lon": 107.5908628,
+   "visa": {
+    "status": "free_partial",
+    "label": "部分免签",
+    "note": "仅富国岛免签 30 天，其他地区需电子签"
+   },
+   "visited": false
   },
   {
    "origin": "KUL",
@@ -20492,6 +20525,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "UUS",
+   "price": 2333.0,
+   "depart": "2027-01-23",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 6302,
+   "airline": null,
+   "gate": "Kupi.com",
+   "found_at": "2026-11-29T02:59:10",
+   "source": "aviasales-latest",
+   "id": "KUL-UUS|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 2342.0,
+   "ratio": 0.996,
+   "per_km": 0.3702,
+   "dest_name": "Yuzhno-Sakhalinsk",
+   "dest_name_zh": "南萨哈林斯克",
+   "country": "RU",
+   "lat": 46.9640949,
+   "lon": 142.7284716,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天（据报道延至 2027 年底）"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "MCX",
    "price": 2335.0,
    "depart": "2026-12-16",
@@ -20586,39 +20652,6 @@
     "status": "free",
     "label": "免签",
     "note": "免签 30 天"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "UUS",
-   "price": 2351.0,
-   "depart": "2027-01-23",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 2,
-   "distance": 6302,
-   "airline": null,
-   "gate": "Kupi.com",
-   "found_at": "2026-11-28T18:36:02",
-   "source": "aviasales-latest",
-   "id": "KUL-UUS|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 2342.0,
-   "ratio": 1.004,
-   "per_km": 0.3731,
-   "dest_name": "Yuzhno-Sakhalinsk",
-   "dest_name_zh": "南萨哈林斯克",
-   "country": "RU",
-   "lat": 46.9640949,
-   "lon": 142.7284716,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天（据报道延至 2027 年底）"
    },
    "visited": false
   },
@@ -24412,39 +24445,6 @@
    "country": "DO",
    "lat": 18.4860575,
    "lon": -69.9312117,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "VLI",
-   "price": 4768.0,
-   "depart": "2027-01-21",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 3,
-   "distance": 7639,
-   "airline": null,
-   "gate": "Aviakassa",
-   "found_at": "2026-11-27T07:59:48",
-   "source": "aviasales-latest",
-   "id": "KUL-VLI|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 3761.0,
-   "ratio": 1.268,
-   "per_km": 0.6242,
-   "dest_name": "Port Vila",
-   "dest_name_zh": "Port Vila",
-   "country": "VU",
-   "lat": -17.701853,
-   "lon": 168.3195,
    "visa": {
     "status": "visa",
     "label": "需签证",
