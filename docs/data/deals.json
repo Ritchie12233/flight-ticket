@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-11-30T01:30:15.120223+08:00",
+ "updated_at": "2026-11-30T01:44:40.293268+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1091,
-  "routes": 748,
+  "fares_scanned": 1090,
+  "routes": 747,
   "bug": 0,
   "great": 2,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1091
+   "count": 1090
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -19254,39 +19254,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "YGJ",
-   "price": 1995.0,
-   "depart": "2026-12-02",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 2,
-   "distance": 4877,
-   "airline": null,
-   "gate": "Kiwi.com",
-   "found_at": "2026-11-22T17:16:54",
-   "source": "aviasales-latest",
-   "id": "KUL-YGJ|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 1983.0,
-   "ratio": 1.006,
-   "per_km": 0.4091,
-   "dest_name": "Yonago",
-   "dest_name_zh": "米子",
-   "country": "JP",
-   "lat": 35.4281164,
-   "lon": 133.3309966,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "MRU",
    "price": 1997.0,
    "depart": "2027-01-06",
@@ -24795,6 +24762,39 @@
     "status": "easy",
     "label": "落地签/电子签",
     "note": "落地签"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "RUN",
+   "price": 5088.0,
+   "depart": "2027-01-03",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 5674,
+   "airline": null,
+   "gate": "Kiwi.com",
+   "found_at": "2026-11-23T11:26:26",
+   "source": "aviasales-latest",
+   "id": "KUL-RUN|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 5071.0,
+   "ratio": 1.003,
+   "per_km": 0.8967,
+   "dest_name": "Saint-Denis",
+   "dest_name_zh": "Saint-Denis",
+   "country": "RE",
+   "lat": -20.892,
+   "lon": 55.511875,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
   }
