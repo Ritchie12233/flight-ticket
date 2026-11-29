@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T08:13:45.927029+08:00",
+ "updated_at": "2026-11-29T08:28:08.102392+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -6166,39 +6166,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "UTP",
-   "price": 2437.0,
-   "depart": "2027-01-16",
-   "return": "2027-01-31",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 1106,
-   "airline": null,
-   "gate": "Trip.com",
-   "found_at": "2026-11-21T23:58:16",
-   "source": "aviasales-latest",
-   "id": "KUL-UTP|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 2570.0,
-   "ratio": 0.948,
-   "per_km": 1.1017,
-   "dest_name": "Pattaya",
-   "dest_name_zh": "乌塔保",
-   "country": "TH",
-   "lat": 12.9235557,
-   "lon": 100.8824551,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 60 天"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "OKA",
    "price": 2442.0,
    "depart": "2027-01-16",
@@ -6493,6 +6460,39 @@
     "note": "回国，不需要签证"
    },
    "visited": true
+  },
+  {
+   "origin": "KUL",
+   "dest": "UTP",
+   "price": 2830.0,
+   "depart": "2027-02-01",
+   "return": "2027-02-06",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 1106,
+   "airline": null,
+   "gate": "Aviakassa",
+   "found_at": "2026-11-23T20:18:06",
+   "source": "aviasales-latest",
+   "id": "KUL-UTP|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 2570.0,
+   "ratio": 1.101,
+   "per_km": 1.2794,
+   "dest_name": "Pattaya",
+   "dest_name_zh": "乌塔保",
+   "country": "TH",
+   "lat": 12.9235557,
+   "lon": 100.8824551,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 60 天"
+   },
+   "visited": false
   },
   {
    "origin": "KUL",
