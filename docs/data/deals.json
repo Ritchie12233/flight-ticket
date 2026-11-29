@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-11-30T02:42:28.132877+08:00",
+ "updated_at": "2026-11-30T02:56:50.086687+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1090,
-  "routes": 747,
+  "fares_scanned": 1091,
+  "routes": 748,
   "bug": 0,
   "great": 2,
-  "target": 0
+  "target": 1
  },
  "channels": [
   "ntfy"
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1090
+   "count": 1091
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -45,6 +45,46 @@
   }
  ],
  "hot": [
+  {
+   "origin": "KUL",
+   "dest": "MLE",
+   "price": 699.0,
+   "depart": "2027-02-28",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 3131,
+   "airline": null,
+   "gate": "Clickavia",
+   "found_at": "2026-11-29T18:34:06",
+   "source": "aviasales-latest",
+   "id": "KUL-MLE|OW|0",
+   "type": "fare",
+   "level": "target",
+   "reasons": [
+    "低于你设的单程目标价 715"
+   ],
+   "baseline": 804.0,
+   "ratio": 0.869,
+   "per_km": 0.2233,
+   "dest_name": "Male",
+   "dest_name_zh": "马累",
+   "country": "MV",
+   "lat": 4.1754959,
+   "lon": 73.5093474,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天（行前 96 小时填 IMUGA）"
+   },
+   "visited": false,
+   "back": {
+    "price": 1357.0,
+    "depart": "2026-12-02"
+   },
+   "rt_ref": 2047.0
+  },
   {
    "origin": "KUL",
    "dest": "NMA",
@@ -1231,7 +1271,7 @@
     "dest": "BKK",
     "price": 858.0,
     "depart": "2027-01-07",
-    "return": "2027-02-05",
+    "return": "2027-01-13",
     "one_way": false,
     "trip_class": 0,
     "transfers": 0,
@@ -1427,15 +1467,15 @@
     "origin": "KUL",
     "dest": "DPS",
     "price": 424.0,
-    "depart": "2026-12-03",
+    "depart": "2026-12-02",
     "return": null,
     "one_way": true,
     "trip_class": 0,
     "transfers": 0,
     "distance": 1964,
     "airline": null,
-    "gate": "Kupi.com",
-    "found_at": "2026-11-29T17:15:37",
+    "gate": "Clickavia",
+    "found_at": "2026-11-29T18:28:15",
     "source": "aviasales-latest",
     "id": "KUL-DPS|OW|0",
     "type": "fare",
@@ -1588,24 +1628,26 @@
    "current_ow": {
     "origin": "KUL",
     "dest": "MLE",
-    "price": 813.0,
-    "depart": "2027-03-03",
+    "price": 699.0,
+    "depart": "2027-02-28",
     "return": null,
     "one_way": true,
     "trip_class": 0,
     "transfers": 0,
     "distance": 3131,
     "airline": null,
-    "gate": "Trip.com",
-    "found_at": "2026-11-25T17:32:24",
+    "gate": "Clickavia",
+    "found_at": "2026-11-29T18:34:06",
     "source": "aviasales-latest",
     "id": "KUL-MLE|OW|0",
     "type": "fare",
-    "level": "normal",
-    "reasons": [],
+    "level": "target",
+    "reasons": [
+     "低于你设的单程目标价 715"
+    ],
     "baseline": 804.0,
-    "ratio": 1.011,
-    "per_km": 0.2597,
+    "ratio": 0.869,
+    "per_km": 0.2233,
     "dest_name": "Male",
     "dest_name_zh": "马累",
     "country": "MV",
@@ -1616,7 +1658,12 @@
      "label": "免签",
      "note": "免签 30 天（行前 96 小时填 IMUGA）"
     },
-    "visited": false
+    "visited": false,
+    "back": {
+     "price": 1357.0,
+     "depart": "2026-12-02"
+    },
+    "rt_ref": 2047.0
    },
    "target_ow": 715,
    "trend": [
@@ -3602,7 +3649,7 @@
    "dest": "BKK",
    "price": 858.0,
    "depart": "2027-01-07",
-   "return": "2027-02-05",
+   "return": "2027-01-13",
    "one_way": false,
    "trip_class": 0,
    "transfers": 0,
@@ -12456,15 +12503,15 @@
    "origin": "KUL",
    "dest": "DPS",
    "price": 424.0,
-   "depart": "2026-12-03",
+   "depart": "2026-12-02",
    "return": null,
    "one_way": true,
    "trip_class": 0,
    "transfers": 0,
    "distance": 1964,
    "airline": null,
-   "gate": "Kupi.com",
-   "found_at": "2026-11-29T17:15:37",
+   "gate": "Clickavia",
+   "found_at": "2026-11-29T18:28:15",
    "source": "aviasales-latest",
    "id": "KUL-DPS|OW|0",
    "type": "fare",
@@ -13477,25 +13524,65 @@
   },
   {
    "origin": "KUL",
+   "dest": "MLE",
+   "price": 699.0,
+   "depart": "2027-02-28",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 3131,
+   "airline": null,
+   "gate": "Clickavia",
+   "found_at": "2026-11-29T18:34:06",
+   "source": "aviasales-latest",
+   "id": "KUL-MLE|OW|0",
+   "type": "fare",
+   "level": "target",
+   "reasons": [
+    "低于你设的单程目标价 715"
+   ],
+   "baseline": 804.0,
+   "ratio": 0.869,
+   "per_km": 0.2233,
+   "dest_name": "Male",
+   "dest_name_zh": "马累",
+   "country": "MV",
+   "lat": 4.1754959,
+   "lon": 73.5093474,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天（行前 96 小时填 IMUGA）"
+   },
+   "visited": false,
+   "back": {
+    "price": 1357.0,
+    "depart": "2026-12-02"
+   },
+   "rt_ref": 2047.0
+  },
+  {
+   "origin": "KUL",
    "dest": "CAN",
-   "price": 702.0,
-   "depart": "2027-01-03",
+   "price": 699.0,
+   "depart": "2027-04-01",
    "return": null,
    "one_way": true,
    "trip_class": 0,
    "transfers": 0,
    "distance": 2611,
    "airline": null,
-   "gate": "Kiwi.com",
-   "found_at": "2026-11-26T18:19:45",
+   "gate": "Clickavia",
+   "found_at": "2026-11-29T18:35:57",
    "source": "aviasales-latest",
    "id": "KUL-CAN|OW|0",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 650.0,
-   "ratio": 1.08,
-   "per_km": 0.2689,
+   "ratio": 1.075,
+   "per_km": 0.2677,
    "dest_name": "Guangzhou",
    "dest_name_zh": "广州",
    "country": "CN",
@@ -13901,39 +13988,6 @@
     "status": "free",
     "label": "免签",
     "note": "免签 60 天"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "MLE",
-   "price": 813.0,
-   "depart": "2027-03-03",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 0,
-   "distance": 3131,
-   "airline": null,
-   "gate": "Trip.com",
-   "found_at": "2026-11-25T17:32:24",
-   "source": "aviasales-latest",
-   "id": "KUL-MLE|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 804.0,
-   "ratio": 1.011,
-   "per_km": 0.2597,
-   "dest_name": "Male",
-   "dest_name_zh": "马累",
-   "country": "MV",
-   "lat": 4.1754959,
-   "lon": 73.5093474,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天（行前 96 小时填 IMUGA）"
    },
    "visited": false
   },
@@ -16213,6 +16267,39 @@
     "status": "visa",
     "label": "需签证",
     "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "LPQ",
+   "price": 1368.0,
+   "depart": "2026-12-29",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 1906,
+   "airline": null,
+   "gate": "Clickavia",
+   "found_at": "2026-11-29T18:27:56",
+   "source": "aviasales-latest",
+   "id": "KUL-LPQ|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 943.0,
+   "ratio": 1.451,
+   "per_km": 0.7177,
+   "dest_name": "Luang Prabang",
+   "dest_name_zh": "Luang Prabang",
+   "country": "LA",
+   "lat": 19.897055,
+   "lon": 102.16371,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签 30 天"
    },
    "visited": false
   },
@@ -18660,6 +18747,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "KHI",
+   "price": 1910.0,
+   "depart": "2027-09-29",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 4442,
+   "airline": null,
+   "gate": "Mytrip.com",
+   "found_at": "2026-11-29T18:27:59",
+   "source": "aviasales-latest",
+   "id": "KUL-KHI|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1947.0,
+   "ratio": 0.981,
+   "per_km": 0.43,
+   "dest_name": "Karachi",
+   "dest_name_zh": "卡拉奇",
+   "country": "PK",
+   "lat": 24.8607343,
+   "lon": 67.0011364,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "MOW",
    "price": 1920.0,
    "depart": "2026-12-24",
@@ -18948,39 +19068,6 @@
    "country": "MT",
    "lat": 35.849777,
    "lon": 14.495401,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "KHI",
-   "price": 1944.0,
-   "depart": "2026-12-31",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 4442,
-   "airline": null,
-   "gate": "Mytrip.com",
-   "found_at": "2026-11-25T13:29:04",
-   "source": "aviasales-latest",
-   "id": "KUL-KHI|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 1947.0,
-   "ratio": 0.998,
-   "per_km": 0.4376,
-   "dest_name": "Karachi",
-   "dest_name_zh": "卡拉奇",
-   "country": "PK",
-   "lat": 24.8607343,
-   "lon": 67.0011364,
    "visa": {
     "status": "visa",
     "label": "需签证",
@@ -24764,42 +24851,91 @@
     "note": "落地签"
    },
    "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "RUN",
-   "price": 5088.0,
-   "depart": "2027-01-03",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 2,
-   "distance": 5674,
-   "airline": null,
-   "gate": "Kiwi.com",
-   "found_at": "2026-11-23T11:26:26",
-   "source": "aviasales-latest",
-   "id": "KUL-RUN|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 5071.0,
-   "ratio": 1.003,
-   "per_km": 0.8967,
-   "dest_name": "Saint-Denis",
-   "dest_name_zh": "Saint-Denis",
-   "country": "RE",
-   "lat": -20.892,
-   "lon": 55.511875,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
   }
  ],
  "trend": {
+  "KUL-MLE|OW|0": [
+   [
+    "2026-11-11",
+    771.0
+   ],
+   [
+    "2026-11-12",
+    766.0
+   ],
+   [
+    "2026-11-13",
+    817.0
+   ],
+   [
+    "2026-11-14",
+    817.0
+   ],
+   [
+    "2026-11-15",
+    805.0
+   ],
+   [
+    "2026-11-16",
+    803.0
+   ],
+   [
+    "2026-11-17",
+    804.0
+   ],
+   [
+    "2026-11-18",
+    806.0
+   ],
+   [
+    "2026-11-19",
+    805.0
+   ],
+   [
+    "2026-11-20",
+    796.0
+   ],
+   [
+    "2026-11-21",
+    794.0
+   ],
+   [
+    "2026-11-22",
+    802.0
+   ],
+   [
+    "2026-11-23",
+    802.0
+   ],
+   [
+    "2026-11-24",
+    807.0
+   ],
+   [
+    "2026-11-25",
+    809.0
+   ],
+   [
+    "2026-11-26",
+    810.0
+   ],
+   [
+    "2026-11-27",
+    807.0
+   ],
+   [
+    "2026-11-28",
+    798.0
+   ],
+   [
+    "2026-11-29",
+    798.0
+   ],
+   [
+    "2026-11-30",
+    699.0
+   ]
+  ],
   "KUL-NMA|OW|0": [
    [
     "2026-11-11",
@@ -25158,6 +25294,14 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-11-30T02:56:50.086687+08:00",
+   "title": "🎯 到达目标价 吉隆坡→马累 ¥699【免签】",
+   "url": "https://www.aviasales.com/search/KUL2802MLE1",
+   "channels": [
+    "ntfy"
+   ]
+  },
   {
    "at": "2026-11-28T07:53:39.156241+08:00",
    "title": "🔥 疑似BUG价 吉隆坡→巨港 ¥332【落地签/电子签】",
