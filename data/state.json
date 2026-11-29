@@ -2647,7 +2647,8 @@
    "2026-11-24": 3631.0,
    "2026-11-25": 3637.0,
    "2026-11-26": 3637.0,
-   "2026-11-27": 3637.0
+   "2026-11-27": 3637.0,
+   "2026-11-29": 5997.0
   },
   "KUL-MED|RT|0": {
    "2026-11-11": 3887.0,
@@ -12815,7 +12816,7 @@
    "2026-11-26": 6862.0,
    "2026-11-27": 6814.0,
    "2026-11-28": 6223.0,
-   "2026-11-29": 6219.0
+   "2026-11-29": 5807.0
   },
   "KUL-LGB|OW|0": {
    "2026-11-11": 7067.0,
@@ -18465,6 +18466,9 @@
   },
   "KUL-GTO|OW|0": {
    "2026-11-29": 1458.0
+  },
+  "KUL-LUW|RT|0": {
+   "2026-11-29": 2956.0
   }
  },
  "alerted": {
@@ -18486,6 +18490,17 @@
   }
  },
  "news": [
+  {
+   "id": "rss:d1fd506400b78067",
+   "type": "news",
+   "level": "news",
+   "title": "Full-service flights from Vienna to Kuala Lumpur, Malaysia for €469",
+   "summary": "Dreaming of exploring Southeast Asia? Fly from Vienna to Kuala Lumpur with Saudia from just €469 return! Discover Malaysia’s vibrant capital, where futuristic skyscrapers meet colorful street markets, historic temples, and mouthwatering street food.",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-kuala-lumpur-e469/",
+   "source": "Fly4free 全球特价",
+   "published": "2026-11-29T10:00:56+00:00",
+   "is_error_fare": false
+  },
   {
    "id": "rss:367dda92e8c7e890",
    "type": "news",
