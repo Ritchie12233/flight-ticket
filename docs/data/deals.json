@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-11-29T09:54:31.387854+08:00",
+ "updated_at": "2026-11-29T10:08:54.192893+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1083,
-  "routes": 749,
+  "fares_scanned": 1085,
+  "routes": 750,
   "bug": 0,
   "great": 3,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1083
+   "count": 1085
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -10187,6 +10187,39 @@
     "status": "free",
     "label": "免签",
     "note": "免签 30 天（据报道延至 2027 年底）"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "KGF",
+   "price": 6956.0,
+   "depart": "2026-12-18",
+   "return": "2027-01-02",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 5864,
+   "airline": null,
+   "gate": "Gotogate",
+   "found_at": "2026-11-29T01:45:55",
+   "source": "aviasales-latest",
+   "id": "KUL-KGF|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 6636.0,
+   "ratio": 1.048,
+   "per_km": 0.5931,
+   "dest_name": "Karagandy",
+   "dest_name_zh": "卡拉干达",
+   "country": "KZ",
+   "lat": 49.8046835,
+   "lon": 73.1093826,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
    },
    "visited": false
   },
@@ -23398,39 +23431,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "EBB",
-   "price": 3464.0,
-   "depart": "2026-12-31",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 2,
-   "distance": 7703,
-   "airline": null,
-   "gate": "Clickavia",
-   "found_at": "2026-11-28T01:00:35",
-   "source": "aviasales-latest",
-   "id": "KUL-EBB|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 3536.0,
-   "ratio": 0.98,
-   "per_km": 0.4497,
-   "dest_name": "Entebbe",
-   "dest_name_zh": "恩德培",
-   "country": "UG",
-   "lat": 0.0511839,
-   "lon": 32.463708,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "CKY",
    "price": 3469.0,
    "depart": "2027-01-12",
@@ -23591,6 +23591,39 @@
     "status": "free",
     "label": "免签",
     "note": "免签 30 天（据报道延至 2027 年底）"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "EBB",
+   "price": 3514.0,
+   "depart": "2026-12-31",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 7703,
+   "airline": null,
+   "gate": "Clickavia",
+   "found_at": "2026-11-29T02:06:20",
+   "source": "aviasales-latest",
+   "id": "KUL-EBB|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 3536.0,
+   "ratio": 0.994,
+   "per_km": 0.4562,
+   "dest_name": "Entebbe",
+   "dest_name_zh": "恩德培",
+   "country": "UG",
+   "lat": 0.0511839,
+   "lon": 32.463708,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
   },
