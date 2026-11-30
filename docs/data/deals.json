@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-01T04:09:20.344561+08:00",
+ "updated_at": "2026-12-01T04:23:41.708903+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1076,
-  "routes": 742,
+  "fares_scanned": 1078,
+  "routes": 743,
   "bug": 0,
   "great": 3,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1076
+   "count": 1078
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -10823,6 +10823,40 @@
     "status": "visa",
     "label": "需签证",
     "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "GBE",
+   "price": 7278.0,
+   "depart": "2027-03-18",
+   "return": "2027-03-21",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 8722,
+   "airline": "Emirates (EK)",
+   "flight_number": 347,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "gate": "Vayama",
+   "id": "KUL-GBE|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": null,
+   "ratio": null,
+   "per_km": 0.4172,
+   "dest_name": "Gaborone",
+   "dest_name_zh": "嘉柏隆里",
+   "country": "BW",
+   "lat": -24.6282079,
+   "lon": 25.9231471,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签"
    },
    "visited": false
   },
