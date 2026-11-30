@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-01T02:43:09.561872+08:00",
+ "updated_at": "2026-12-01T02:57:34.679156+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1078,
-  "routes": 743,
+  "fares_scanned": 1081,
+  "routes": 745,
   "bug": 0,
   "great": 3,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1078
+   "count": 1081
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -78,7 +78,12 @@
     "label": "免签",
     "note": "免签 30 天（行前 96 小时填 IMUGA）"
    },
-   "visited": false
+   "visited": false,
+   "back": {
+    "price": 1378.0,
+    "depart": "2027-04-24"
+   },
+   "rt_ref": 1910.0
   },
   {
    "origin": "KUL",
@@ -1772,7 +1777,12 @@
      "label": "免签",
      "note": "免签 30 天（行前 96 小时填 IMUGA）"
     },
-    "visited": false
+    "visited": false,
+    "back": {
+     "price": 1378.0,
+     "depart": "2027-04-24"
+    },
+    "rt_ref": 1910.0
    },
    "target_ow": 715,
    "trend": [
@@ -4031,9 +4041,9 @@
   {
    "origin": "KUL",
    "dest": "DAD",
-   "price": 947.0,
-   "depart": "2027-02-16",
-   "return": "2027-02-20",
+   "price": 946.0,
+   "depart": "2027-08-15",
+   "return": "2027-08-26",
    "one_way": false,
    "trip_class": 0,
    "transfers": 0,
@@ -4048,8 +4058,8 @@
    "level": "normal",
    "reasons": [],
    "baseline": 942.0,
-   "ratio": 1.006,
-   "per_km": 0.2953,
+   "ratio": 1.005,
+   "per_km": 0.295,
    "dest_name": "Da Nang",
    "dest_name_zh": "岘港",
    "country": "VN",
@@ -9842,6 +9852,40 @@
   },
   {
    "origin": "KUL",
+   "dest": "KUT",
+   "price": 5459.0,
+   "depart": "2026-12-13",
+   "return": "2027-01-10",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 7262,
+   "airline": "AirAsia X (D7)",
+   "flight_number": 604,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "gate": "Kupi.com",
+   "id": "KUL-KUT|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": null,
+   "ratio": null,
+   "per_km": 0.3759,
+   "dest_name": "Kutaisi",
+   "dest_name_zh": "库塔伊西",
+   "country": "GE",
+   "lat": 42.2662428,
+   "lon": 42.7180019,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 90 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "ADD",
    "price": 5531.0,
    "depart": "2026-12-03",
@@ -13794,7 +13838,12 @@
     "label": "免签",
     "note": "免签 30 天（行前 96 小时填 IMUGA）"
    },
-   "visited": false
+   "visited": false,
+   "back": {
+    "price": 1378.0,
+    "depart": "2027-04-24"
+   },
+   "rt_ref": 1910.0
   },
   {
    "origin": "KUL",
@@ -16143,39 +16192,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "DIL",
-   "price": 1335.0,
-   "depart": "2026-12-25",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 0,
-   "distance": 2924,
-   "airline": null,
-   "gate": "Kiwi.com",
-   "found_at": "2026-11-30T17:05:40",
-   "source": "aviasales-latest",
-   "id": "KUL-DIL|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 1422.0,
-   "ratio": 0.939,
-   "per_km": 0.4566,
-   "dest_name": "Dili",
-   "dest_name_zh": "Dili",
-   "country": "TL",
-   "lat": -8.5568557,
-   "lon": 125.5603143,
-   "visa": {
-    "status": "easy",
-    "label": "落地签/电子签",
-    "note": "落地签"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "ATQ",
    "price": 1336.0,
    "depart": "2027-01-01",
@@ -16536,6 +16552,39 @@
     "note": "回国，不需要签证"
    },
    "visited": true
+  },
+  {
+   "origin": "KUL",
+   "dest": "DIL",
+   "price": 1396.0,
+   "depart": "2026-12-04",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 2924,
+   "airline": null,
+   "gate": "Kupi.com",
+   "found_at": "2026-11-29T18:09:35",
+   "source": "aviasales-latest",
+   "id": "KUL-DIL|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1422.0,
+   "ratio": 0.982,
+   "per_km": 0.4774,
+   "dest_name": "Dili",
+   "dest_name_zh": "Dili",
+   "country": "TL",
+   "lat": -8.5568557,
+   "lon": 125.5603143,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签"
+   },
+   "visited": false
   },
   {
    "origin": "KUL",
@@ -22248,6 +22297,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "MMK",
+   "price": 2845.0,
+   "depart": "2026-12-03",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 8888,
+   "airline": null,
+   "gate": "Aviakassa",
+   "found_at": "2026-11-30T18:39:14",
+   "source": "aviasales-latest",
+   "id": "KUL-MMK|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": null,
+   "ratio": null,
+   "per_km": 0.3201,
+   "dest_name": "Murmansk",
+   "dest_name_zh": "摩尔曼斯克",
+   "country": "RU",
+   "lat": 68.9733113,
+   "lon": 33.0855849,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天（据报道延至 2027 年底）"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "PEW",
    "price": 2849.0,
    "depart": "2026-12-02",
@@ -24986,39 +25068,6 @@
     "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "PUJ",
-   "price": 5755.0,
-   "depart": "2026-12-05",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 2,
-   "distance": 17406,
-   "airline": null,
-   "gate": "Biletix",
-   "found_at": "2026-11-27T01:52:22",
-   "source": "aviasales-latest",
-   "id": "KUL-PUJ|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 5104.0,
-   "ratio": 1.128,
-   "per_km": 0.3306,
-   "dest_name": "Punta Cana",
-   "dest_name_zh": "卡纳角",
-   "country": "DO",
-   "lat": 18.562477,
-   "lon": -68.364,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
   }
  ],
  "trend": {
@@ -25519,6 +25568,14 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-01T02:57:34.679156+08:00",
+   "title": "🎯 到达目标价 吉隆坡→马累 ¥697【免签】",
+   "url": "https://www.aviasales.com/search/KUL1403MLE1",
+   "channels": [
+    "ntfy"
+   ]
+  },
   {
    "at": "2026-11-30T02:56:50.086687+08:00",
    "title": "🎯 到达目标价 吉隆坡→马累 ¥699【免签】",
