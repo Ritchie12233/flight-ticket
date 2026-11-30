@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-11-30T22:38:44.751846+08:00",
+ "updated_at": "2026-11-30T22:53:06.927535+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1084,
-  "routes": 749,
+  "fares_scanned": 1083,
+  "routes": 748,
   "bug": 1,
   "great": 2,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1084
+   "count": 1083
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -13385,6 +13385,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "LOP",
+   "price": 633.0,
+   "depart": "2027-01-21",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 2060,
+   "airline": null,
+   "gate": "Авиасейлс",
+   "found_at": "2026-11-30T14:25:48",
+   "source": "aviasales-latest",
+   "id": "KUL-LOP|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 659.0,
+   "ratio": 0.961,
+   "per_km": 0.3073,
+   "dest_name": "Praya",
+   "dest_name_zh": "Praya",
+   "country": "ID",
+   "lat": -8.757322,
+   "lon": 116.27667,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签 30 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "CMB",
    "price": 638.0,
    "depart": "2027-01-27",
@@ -13677,39 +13710,6 @@
     "status": "visa",
     "label": "需签证",
     "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "LOP",
-   "price": 687.0,
-   "depart": "2027-02-22",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 2060,
-   "airline": null,
-   "gate": "Trip.com",
-   "found_at": "2026-11-30T06:21:21",
-   "source": "aviasales-latest",
-   "id": "KUL-LOP|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 659.0,
-   "ratio": 1.042,
-   "per_km": 0.3335,
-   "dest_name": "Praya",
-   "dest_name_zh": "Praya",
-   "country": "ID",
-   "lat": -8.757322,
-   "lon": 116.27667,
-   "visa": {
-    "status": "easy",
-    "label": "落地签/电子签",
-    "note": "落地签 30 天"
    },
    "visited": false
   },
