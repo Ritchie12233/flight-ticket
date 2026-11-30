@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T08:28:01.835180+08:00",
+ "updated_at": "2026-11-30T08:43:08.967653+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -20,12 +20,12 @@
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
-   "ok": false,
+   "ok": true,
    "count": 0
   },
   {
    "name": "Secret Flying · 错误票价",
-   "ok": false,
+   "ok": true,
    "count": 0
   },
   {
