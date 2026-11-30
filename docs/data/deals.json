@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-11-30T11:06:41.255848+08:00",
+ "updated_at": "2026-11-30T11:21:06.112587+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1083,
-  "routes": 747,
+  "fares_scanned": 1085,
+  "routes": 748,
   "bug": 1,
   "great": 2,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1083
+   "count": 1085
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -30,7 +30,7 @@
   },
   {
    "name": "Google 新闻 · KL 错误票价",
-   "ok": true,
+   "ok": false,
    "count": 0
   },
   {
@@ -7413,6 +7413,40 @@
     "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "USU",
+   "price": 3599.0,
+   "depart": "2026-12-09",
+   "return": "2026-12-12",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 2265,
+   "airline": "AirAsia (AK)",
+   "flight_number": 590,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "gate": "Tickets",
+   "id": "KUL-USU|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": null,
+   "ratio": null,
+   "per_km": 0.7944,
+   "dest_name": "Busuanga",
+   "dest_name_zh": "Busuanga",
+   "country": "PH",
+   "lat": 12.1,
+   "lon": 120.166664,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 14 天（试行，限指定机场入境）"
+   },
+   "visited": true
   },
   {
    "origin": "KUL",
@@ -23750,6 +23784,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "NJC",
+   "price": 3605.0,
+   "depart": "2027-04-02",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 6811,
+   "airline": null,
+   "gate": "Kupi.com",
+   "found_at": "2026-11-30T02:56:10",
+   "source": "aviasales-latest",
+   "id": "KUL-NJC|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 3536.0,
+   "ratio": 1.02,
+   "per_km": 0.5293,
+   "dest_name": "Nizhnevartovsk",
+   "dest_name_zh": "下瓦爾托夫斯克",
+   "country": "RU",
+   "lat": 60.9389425,
+   "lon": 76.5952345,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天（据报道延至 2027 年底）"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "DDD",
    "price": 3608.0,
    "depart": "2026-11-30",
@@ -23877,39 +23944,6 @@
     "status": "easy",
     "label": "落地签/电子签",
     "note": "电子旅行授权 eTA"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "NJC",
-   "price": 3674.0,
-   "depart": "2027-04-02",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 6811,
-   "airline": null,
-   "gate": "Kupi.com",
-   "found_at": "2026-11-27T01:16:56",
-   "source": "aviasales-latest",
-   "id": "KUL-NJC|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 3536.0,
-   "ratio": 1.039,
-   "per_km": 0.5394,
-   "dest_name": "Nizhnevartovsk",
-   "dest_name_zh": "下瓦爾托夫斯克",
-   "country": "RU",
-   "lat": 60.9389425,
-   "lon": 76.5952345,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天（据报道延至 2027 年底）"
    },
    "visited": false
   },
