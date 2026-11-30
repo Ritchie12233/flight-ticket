@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T05:35:24.742494+08:00",
+ "updated_at": "2026-12-01T05:49:48.974039+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -4507,9 +4507,9 @@
   {
    "origin": "KUL",
    "dest": "SAI",
-   "price": 1312.0,
-   "depart": "2027-01-17",
-   "return": "2027-01-20",
+   "price": 1287.0,
+   "depart": "2027-01-15",
+   "return": "2027-01-19",
    "one_way": false,
    "trip_class": 0,
    "transfers": 0,
@@ -4524,8 +4524,8 @@
    "level": "normal",
    "reasons": [],
    "baseline": 1310.0,
-   "ratio": 1.001,
-   "per_km": 0.5647,
+   "ratio": 0.982,
+   "per_km": 0.554,
    "dest_name": "Siem Reap",
    "dest_name_zh": "暹粒",
    "country": "KH",
