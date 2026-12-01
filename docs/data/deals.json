@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-02T01:32:28.037899+08:00",
+ "updated_at": "2026-12-02T01:46:59.164574+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
   "fares_scanned": 1084,
   "routes": 751,
   "bug": 1,
-  "great": 1,
+  "great": 2,
   "target": 1
  },
  "channels": [
@@ -79,6 +79,42 @@
     "note": "免签 30 天（行前 96 小时填 IMUGA）"
    },
    "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "KBR",
+   "price": 211.0,
+   "depart": "2027-02-17",
+   "return": "2027-02-19",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 338,
+   "airline": "AirAsia (AK)",
+   "flight_number": 6440,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "gate": "Clickavia",
+   "id": "KUL-KBR|RT|0",
+   "type": "fare",
+   "level": "great",
+   "reasons": [
+    "比近期常规价低 41%"
+   ],
+   "baseline": 358.0,
+   "ratio": 0.589,
+   "per_km": 0.3122,
+   "dest_name": "Kota Bharu",
+   "dest_name_zh": "哥达巴鲁",
+   "country": "MY",
+   "lat": 6.124785,
+   "lon": 102.2543825,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
+   },
+   "visited": true
   },
   {
    "origin": "KUL",
@@ -3024,25 +3060,27 @@
   {
    "origin": "KUL",
    "dest": "KBR",
-   "price": 252.0,
-   "depart": "2027-03-29",
-   "return": "2027-04-12",
+   "price": 211.0,
+   "depart": "2027-02-17",
+   "return": "2027-02-19",
    "one_way": false,
    "trip_class": 0,
    "transfers": 0,
    "distance": 338,
    "airline": "AirAsia (AK)",
-   "flight_number": 6432,
+   "flight_number": 6440,
    "found_at": null,
    "source": "aviasales-cheap",
    "gate": "Clickavia",
    "id": "KUL-KBR|RT|0",
    "type": "fare",
-   "level": "normal",
-   "reasons": [],
+   "level": "great",
+   "reasons": [
+    "比近期常规价低 41%"
+   ],
    "baseline": 358.0,
-   "ratio": 0.704,
-   "per_km": 0.3729,
+   "ratio": 0.589,
+   "per_km": 0.3122,
    "dest_name": "Kota Bharu",
    "dest_name_zh": "哥达巴鲁",
    "country": "MY",
@@ -25257,6 +25295,96 @@
    [
     "2026-12-02",
     657.0
+   ]
+  ],
+  "KUL-KBR|RT|0": [
+   [
+    "2026-11-11",
+    379.0
+   ],
+   [
+    "2026-11-12",
+    378.0
+   ],
+   [
+    "2026-11-13",
+    374.0
+   ],
+   [
+    "2026-11-14",
+    374.0
+   ],
+   [
+    "2026-11-15",
+    372.0
+   ],
+   [
+    "2026-11-16",
+    370.0
+   ],
+   [
+    "2026-11-17",
+    370.0
+   ],
+   [
+    "2026-11-18",
+    369.0
+   ],
+   [
+    "2026-11-19",
+    371.0
+   ],
+   [
+    "2026-11-20",
+    336.0
+   ],
+   [
+    "2026-11-21",
+    336.0
+   ],
+   [
+    "2026-11-22",
+    336.0
+   ],
+   [
+    "2026-11-23",
+    336.0
+   ],
+   [
+    "2026-11-24",
+    338.0
+   ],
+   [
+    "2026-11-25",
+    339.0
+   ],
+   [
+    "2026-11-26",
+    339.0
+   ],
+   [
+    "2026-11-27",
+    339.0
+   ],
+   [
+    "2026-11-28",
+    358.0
+   ],
+   [
+    "2026-11-29",
+    358.0
+   ],
+   [
+    "2026-11-30",
+    252.0
+   ],
+   [
+    "2026-12-01",
+    252.0
+   ],
+   [
+    "2026-12-02",
+    211.0
    ]
   ],
   "KUL-JKT|OW|0": [
