@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-02T07:04:41.394324+08:00",
+ "updated_at": "2026-12-02T07:19:11.911692+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
   "fares_scanned": 1084,
   "routes": 753,
-  "bug": 1,
+  "bug": 0,
   "great": 2,
   "target": 1
  },
@@ -115,41 +115,6 @@
     "note": "免签 30 天"
    },
    "visited": true
-  },
-  {
-   "origin": "KUL",
-   "dest": "JKT",
-   "price": 48.0,
-   "depart": "2027-01-24",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 0,
-   "distance": 1130,
-   "airline": null,
-   "gate": "Wowtickets",
-   "found_at": "2026-12-01T13:25:15",
-   "source": "aviasales-latest",
-   "id": "KUL-JKT|OW|0",
-   "type": "fare",
-   "level": "bug",
-   "reasons": [
-    "仅为近期常规价的 12%"
-   ],
-   "baseline": 405.0,
-   "ratio": 0.119,
-   "per_km": 0.0425,
-   "dest_name": "Jakarta",
-   "dest_name_zh": "雅加达",
-   "country": "ID",
-   "lat": -6.211544,
-   "lon": 106.845172,
-   "visa": {
-    "status": "easy",
-    "label": "落地签/电子签",
-    "note": "落地签 30 天"
-   },
-   "visited": false
   }
  ],
  "hot_business": [
@@ -11935,41 +11900,6 @@
  "ow_routes": [
   {
    "origin": "KUL",
-   "dest": "JKT",
-   "price": 48.0,
-   "depart": "2027-01-24",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 0,
-   "distance": 1130,
-   "airline": null,
-   "gate": "Wowtickets",
-   "found_at": "2026-12-01T13:25:15",
-   "source": "aviasales-latest",
-   "id": "KUL-JKT|OW|0",
-   "type": "fare",
-   "level": "bug",
-   "reasons": [
-    "仅为近期常规价的 12%"
-   ],
-   "baseline": 405.0,
-   "ratio": 0.119,
-   "per_km": 0.0425,
-   "dest_name": "Jakarta",
-   "dest_name_zh": "雅加达",
-   "country": "ID",
-   "lat": -6.211544,
-   "lon": 106.845172,
-   "visa": {
-    "status": "easy",
-    "label": "落地签/电子签",
-    "note": "落地签 30 天"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "TGG",
    "price": 114.0,
    "depart": "2027-02-26",
@@ -12720,6 +12650,39 @@
    "country": "ID",
    "lat": 1.123627,
    "lon": 104.11528,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签 30 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "JKT",
+   "price": 400.0,
+   "depart": "2027-02-20",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 1130,
+   "airline": null,
+   "gate": "Tickets",
+   "found_at": "2026-11-30T14:54:54",
+   "source": "aviasales-latest",
+   "id": "KUL-JKT|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 405.0,
+   "ratio": 0.988,
+   "per_km": 0.354,
+   "dest_name": "Jakarta",
+   "dest_name_zh": "雅加达",
+   "country": "ID",
+   "lat": -6.211544,
+   "lon": 106.845172,
    "visa": {
     "status": "easy",
     "label": "落地签/电子签",
@@ -25317,96 +25280,6 @@
    [
     "2026-12-02",
     211.0
-   ]
-  ],
-  "KUL-JKT|OW|0": [
-   [
-    "2026-11-11",
-    412.0
-   ],
-   [
-    "2026-11-12",
-    408.0
-   ],
-   [
-    "2026-11-13",
-    406.0
-   ],
-   [
-    "2026-11-14",
-    406.0
-   ],
-   [
-    "2026-11-15",
-    410.0
-   ],
-   [
-    "2026-11-16",
-    405.0
-   ],
-   [
-    "2026-11-17",
-    405.0
-   ],
-   [
-    "2026-11-18",
-    403.0
-   ],
-   [
-    "2026-11-19",
-    406.0
-   ],
-   [
-    "2026-11-20",
-    409.0
-   ],
-   [
-    "2026-11-21",
-    409.0
-   ],
-   [
-    "2026-11-22",
-    409.0
-   ],
-   [
-    "2026-11-23",
-    399.0
-   ],
-   [
-    "2026-11-24",
-    400.0
-   ],
-   [
-    "2026-11-25",
-    400.0
-   ],
-   [
-    "2026-11-26",
-    401.0
-   ],
-   [
-    "2026-11-27",
-    398.0
-   ],
-   [
-    "2026-11-28",
-    398.0
-   ],
-   [
-    "2026-11-29",
-    398.0
-   ],
-   [
-    "2026-11-30",
-    400.0
-   ],
-   [
-    "2026-12-01",
-    48.0
-   ],
-   [
-    "2026-12-02",
-    48.0
    ]
   ],
   "KUL-LON|OW|1": [
