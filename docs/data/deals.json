@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-01T22:24:56.875974+08:00",
+ "updated_at": "2026-12-01T22:39:25.254675+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1082,
-  "routes": 751,
+  "fares_scanned": 1083,
+  "routes": 752,
   "bug": 1,
   "great": 2,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1082
+   "count": 1083
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -710,6 +710,39 @@
    "country": "IT",
    "lat": 45.463681,
    "lon": 9.1881714,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "PER",
+   "price": 10014.0,
+   "depart": "2027-10-15",
+   "return": "2027-10-22",
+   "one_way": false,
+   "trip_class": 1,
+   "transfers": 0,
+   "distance": 4140,
+   "airline": null,
+   "gate": "Gotogate",
+   "found_at": "2026-12-01T14:22:38Z",
+   "source": "aviasales-latest",
+   "id": "KUL-PER|RT|1",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 7530.0,
+   "ratio": 1.33,
+   "per_km": 1.2094,
+   "dest_name": "Perth",
+   "dest_name_zh": "佩斯",
+   "country": "AU",
+   "lat": -31.9522222,
+   "lon": 115.8588889,
    "visa": {
     "status": "visa",
     "label": "需签证",
@@ -1574,15 +1607,15 @@
    "current": {
     "origin": "KUL",
     "dest": "DPS",
-    "price": 891.0,
-    "depart": "2027-02-19",
-    "return": "2027-02-28",
+    "price": 867.0,
+    "depart": "2027-10-05",
+    "return": "2027-10-28",
     "one_way": false,
     "trip_class": 0,
     "transfers": 0,
     "distance": 1993,
     "airline": "AirAsia (AK)",
-    "flight_number": 368,
+    "flight_number": 378,
     "found_at": null,
     "source": "aviasales-cheap",
     "gate": "Trip.com",
@@ -1591,8 +1624,8 @@
     "level": "normal",
     "reasons": [],
     "baseline": 880.0,
-    "ratio": 1.012,
-    "per_km": 0.2235,
+    "ratio": 0.985,
+    "per_km": 0.2175,
     "dest_name": "Denpasar (Bali)",
     "dest_name_zh": "巴厘",
     "country": "ID",
@@ -1722,7 +1755,7 @@
     ],
     [
      "2026-12-01",
-     889.0
+     867.0
     ]
    ]
   },
@@ -3995,6 +4028,40 @@
   },
   {
    "origin": "KUL",
+   "dest": "DPS",
+   "price": 867.0,
+   "depart": "2027-10-05",
+   "return": "2027-10-28",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 1993,
+   "airline": "AirAsia (AK)",
+   "flight_number": 378,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "gate": "Trip.com",
+   "id": "KUL-DPS|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 880.0,
+   "ratio": 0.985,
+   "per_km": 0.2175,
+   "dest_name": "Denpasar (Bali)",
+   "dest_name_zh": "巴厘",
+   "country": "ID",
+   "lat": -8.6704582,
+   "lon": 115.2126293,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签 30 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "SRG",
    "price": 871.0,
    "depart": "2027-02-24",
@@ -4058,40 +4125,6 @@
     "status": "free_partial",
     "label": "部分免签",
     "note": "仅富国岛免签 30 天，其他地区需电子签"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "DPS",
-   "price": 891.0,
-   "depart": "2027-02-19",
-   "return": "2027-02-28",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 0,
-   "distance": 1993,
-   "airline": "AirAsia (AK)",
-   "flight_number": 368,
-   "found_at": null,
-   "source": "aviasales-cheap",
-   "gate": "Trip.com",
-   "id": "KUL-DPS|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 880.0,
-   "ratio": 1.012,
-   "per_km": 0.2235,
-   "dest_name": "Denpasar (Bali)",
-   "dest_name_zh": "巴厘",
-   "country": "ID",
-   "lat": -8.6704582,
-   "lon": 115.2126293,
-   "visa": {
-    "status": "easy",
-    "label": "落地签/电子签",
-    "note": "落地签 30 天"
    },
    "visited": false
   },
