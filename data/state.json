@@ -3407,7 +3407,7 @@
    "2026-11-29": 4746.0,
    "2026-11-30": 4772.0,
    "2026-12-01": 4767.0,
-   "2026-12-02": 4772.0
+   "2026-12-02": 4701.0
   },
   "KUL-KZN|RT|0": {
    "2026-11-11": 4420.0,
@@ -20924,6 +20924,17 @@
   }
  },
  "news": [
+  {
+   "id": "rss:422282826be942bf",
+   "type": "news",
+   "level": "news",
+   "title": "BEST SEASON ☀️ 😎 Cheap full-service flights from Brussels and Milan to Malaysia & Thailand from €422. Open-jaw from €447",
+   "summary": "Looking for an exotic escape or an unforgettable adventure in Southeast Asia? Take advantage of this incredible flight deal: fly Hainan Airlines to Kuala Lumpur, Phuket, or Bangkok starting at only €422 roundtrip with checked bags included.",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-and-milan-to-malaysia-thailand-e422/",
+   "source": "Fly4free 全球特价",
+   "published": "2026-12-01T19:00:35+00:00",
+   "is_error_fare": false
+  },
   {
    "id": "rss:fb57cacfe6184c04",
    "type": "news",
