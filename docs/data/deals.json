@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T15:26:41.598681+08:00",
+ "updated_at": "2026-12-01T15:41:00.329974+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -35,7 +35,7 @@
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
-   "ok": true,
+   "ok": false,
    "count": 0
   },
   {
@@ -15722,39 +15722,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "TAG",
-   "price": 1224.0,
-   "depart": "2027-02-06",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 2564,
-   "airline": null,
-   "gate": "Trip.com",
-   "found_at": "2026-11-28T05:33:21",
-   "source": "aviasales-latest",
-   "id": "KUL-TAG|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 1104.0,
-   "ratio": 1.109,
-   "per_km": 0.4774,
-   "dest_name": "Tagbilaran",
-   "dest_name_zh": "塔比拉兰",
-   "country": "PH",
-   "lat": 9.672948,
-   "lon": 123.8730022,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 14 天（试行，限指定机场入境）"
-   },
-   "visited": true
-  },
-  {
-   "origin": "KUL",
    "dest": "AMD",
    "price": 1232.0,
    "depart": "2026-12-25",
@@ -15915,6 +15882,39 @@
     "status": "free",
     "label": "国内",
     "note": "回国，不需要签证"
+   },
+   "visited": true
+  },
+  {
+   "origin": "KUL",
+   "dest": "TAG",
+   "price": 1290.0,
+   "depart": "2027-06-04",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 2564,
+   "airline": null,
+   "gate": "Clickavia",
+   "found_at": "2026-11-30T11:07:53",
+   "source": "aviasales-latest",
+   "id": "KUL-TAG|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1104.0,
+   "ratio": 1.168,
+   "per_km": 0.5031,
+   "dest_name": "Tagbilaran",
+   "dest_name_zh": "塔比拉兰",
+   "country": "PH",
+   "lat": 9.672948,
+   "lon": 123.8730022,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 14 天（试行，限指定机场入境）"
    },
    "visited": true
   },
