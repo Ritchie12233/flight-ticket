@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T02:44:37.990725+08:00",
+ "updated_at": "2026-12-02T02:59:02.726846+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -78,7 +78,12 @@
     "label": "免签",
     "note": "免签 30 天（行前 96 小时填 IMUGA）"
    },
-   "visited": false
+   "visited": false,
+   "back": {
+    "price": 1326.0,
+    "depart": "2027-03-22"
+   },
+   "rt_ref": 1903.0
   },
   {
    "origin": "KUL",
@@ -1789,7 +1794,12 @@
      "label": "免签",
      "note": "免签 30 天（行前 96 小时填 IMUGA）"
     },
-    "visited": false
+    "visited": false,
+    "back": {
+     "price": 1326.0,
+     "depart": "2027-03-22"
+    },
+    "rt_ref": 1903.0
    },
    "target_ow": 715,
    "trend": [
@@ -12172,7 +12182,7 @@
    "origin": "KUL",
    "dest": "LGK",
    "price": 135.0,
-   "depart": "2027-02-19",
+   "depart": "2027-02-17",
    "return": null,
    "one_way": true,
    "trip_class": 0,
@@ -12180,7 +12190,7 @@
    "distance": 454,
    "airline": null,
    "gate": "Kupi.com",
-   "found_at": "2026-12-01T12:49:23",
+   "found_at": "2026-12-01T18:32:05",
    "source": "aviasales-latest",
    "id": "KUL-LGK|OW|0",
    "type": "fare",
@@ -13103,8 +13113,8 @@
    "transfers": 0,
    "distance": 1319,
    "airline": null,
-   "gate": "Clickavia",
-   "found_at": "2026-12-01T15:56:19",
+   "gate": "Biletix",
+   "found_at": "2026-12-01T18:31:17",
    "source": "aviasales-latest",
    "id": "KUL-NHA|OW|0",
    "type": "fare",
@@ -13917,7 +13927,12 @@
     "label": "免签",
     "note": "免签 30 天（行前 96 小时填 IMUGA）"
    },
-   "visited": false
+   "visited": false,
+   "back": {
+    "price": 1326.0,
+    "depart": "2027-03-22"
+   },
+   "rt_ref": 1903.0
   },
   {
    "origin": "KUL",
@@ -14779,6 +14794,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "PPS",
+   "price": 932.0,
+   "depart": "2027-02-28",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 2037,
+   "airline": null,
+   "gate": "Trip.com",
+   "found_at": "2026-12-01T18:41:30",
+   "source": "aviasales-latest",
+   "id": "KUL-PPS|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 949.0,
+   "ratio": 0.982,
+   "per_km": 0.4575,
+   "dest_name": "Puerto Princesa",
+   "dest_name_zh": "普林塞萨港",
+   "country": "PH",
+   "lat": 9.7638429,
+   "lon": 118.7473298,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 14 天（试行，限指定机场入境）"
+   },
+   "visited": true
+  },
+  {
+   "origin": "KUL",
    "dest": "BOM",
    "price": 938.0,
    "depart": "2027-01-11",
@@ -15172,39 +15220,6 @@
     "note": "免签 60 天"
    },
    "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "PPS",
-   "price": 1009.0,
-   "depart": "2027-05-03",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 2037,
-   "airline": null,
-   "gate": "Trip.com",
-   "found_at": "2026-11-30T12:13:12",
-   "source": "aviasales-latest",
-   "id": "KUL-PPS|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 949.0,
-   "ratio": 1.063,
-   "per_km": 0.4953,
-   "dest_name": "Puerto Princesa",
-   "dest_name_zh": "普林塞萨港",
-   "country": "PH",
-   "lat": 9.7638429,
-   "lon": 118.7473298,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 14 天（试行，限指定机场入境）"
-   },
-   "visited": true
   },
   {
    "origin": "KUL",
@@ -20036,7 +20051,7 @@
    "distance": 8712,
    "airline": null,
    "gate": "Clickavia",
-   "found_at": "2026-12-01T18:28:25",
+   "found_at": "2026-12-01T18:33:51",
    "source": "aviasales-latest",
    "id": "KUL-LED|OW|0",
    "type": "fare",
@@ -25739,6 +25754,14 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-02T02:59:02.726846+08:00",
+   "title": "🎯 到达目标价 吉隆坡→马累 ¥657【免签】",
+   "url": "https://www.aviasales.com/search/KUL2812MLE1",
+   "channels": [
+    "ntfy"
+   ]
+  },
   {
    "at": "2026-12-01T21:56:04.230083+08:00",
    "title": "🔥 疑似BUG价 吉隆坡→雅加达 ¥48【落地签/电子签】",
