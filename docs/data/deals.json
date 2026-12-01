@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-01T16:10:28.303810+08:00",
+ "updated_at": "2026-12-01T16:24:56.399093+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1079,
-  "routes": 746,
+  "fares_scanned": 1081,
+  "routes": 747,
   "bug": 0,
   "great": 3,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1079
+   "count": 1081
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -9036,6 +9036,40 @@
    "country": "ES",
    "lat": 39.5696005,
    "lon": 2.6501603,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "LYS",
+   "price": 4835.0,
+   "depart": "2027-04-19",
+   "return": "2027-04-25",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 10287,
+   "airline": "Turkish Airlines (TK)",
+   "flight_number": 63,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "gate": "Gotogate",
+   "id": "KUL-LYS|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": null,
+   "ratio": null,
+   "per_km": 0.235,
+   "dest_name": "Lyon",
+   "dest_name_zh": "里昂",
+   "country": "FR",
+   "lat": 45.764043,
+   "lon": 4.835659,
    "visa": {
     "status": "visa",
     "label": "需签证",
@@ -19904,6 +19938,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "LED",
+   "price": 2152.0,
+   "depart": "2027-02-13",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 8712,
+   "airline": null,
+   "gate": "Clickavia",
+   "found_at": "2026-12-01T07:56:47",
+   "source": "aviasales-latest",
+   "id": "KUL-LED|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 2230.0,
+   "ratio": 0.965,
+   "per_km": 0.247,
+   "dest_name": "Saint Petersburg",
+   "dest_name_zh": "圣彼得堡",
+   "country": "RU",
+   "lat": 59.9310584,
+   "lon": 30.3609096,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天（据报道延至 2027 年底）"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "GUW",
    "price": 2153.0,
    "depart": "2027-02-10",
@@ -19932,39 +19999,6 @@
     "status": "free",
     "label": "免签",
     "note": "免签 30 天"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "LED",
-   "price": 2154.0,
-   "depart": "2027-01-23",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 2,
-   "distance": 8712,
-   "airline": null,
-   "gate": "Clickavia",
-   "found_at": "2026-12-01T06:13:46",
-   "source": "aviasales-latest",
-   "id": "KUL-LED|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 2230.0,
-   "ratio": 0.966,
-   "per_km": 0.2472,
-   "dest_name": "Saint Petersburg",
-   "dest_name_zh": "圣彼得堡",
-   "country": "RU",
-   "lat": 59.9310584,
-   "lon": 30.3609096,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天（据报道延至 2027 年底）"
    },
    "visited": false
   },
