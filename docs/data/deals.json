@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-02T04:40:04.819233+08:00",
+ "updated_at": "2026-12-02T04:54:28.607034+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1083,
-  "routes": 751,
+  "fares_scanned": 1084,
+  "routes": 752,
   "bug": 1,
   "great": 2,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1083
+   "count": 1084
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -23951,6 +23951,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "BRU",
+   "price": 3561.0,
+   "depart": "2027-01-07",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 10273,
+   "airline": null,
+   "gate": "Trip.com",
+   "found_at": "2026-12-01T20:26:53",
+   "source": "aviasales-latest",
+   "id": "KUL-BRU|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 2045.0,
+   "ratio": 1.741,
+   "per_km": 0.3466,
+   "dest_name": "Brussels",
+   "dest_name_zh": "布鲁塞尔",
+   "country": "BE",
+   "lat": 50.8503396,
+   "lon": 4.3517103,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "CKY",
    "price": 3584.0,
    "depart": "2027-01-12",
@@ -25101,39 +25134,6 @@
     "status": "easy",
     "label": "落地签/电子签",
     "note": "免费 ETA（2026-05 起）"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "RIO",
-   "price": 5228.0,
-   "depart": "2027-02-22",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 3,
-   "distance": 15629,
-   "airline": null,
-   "gate": "Aviakassa",
-   "found_at": "2026-11-28T20:57:42",
-   "source": "aviasales-latest",
-   "id": "KUL-RIO|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 5715.0,
-   "ratio": 0.915,
-   "per_km": 0.3345,
-   "dest_name": "Rio de Janeiro",
-   "dest_name_zh": "里约热内卢",
-   "country": "BR",
-   "lat": -22.9068467,
-   "lon": -43.1728965,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天（2026-05 起，试行至 2026 年底）"
    },
    "visited": false
   }
