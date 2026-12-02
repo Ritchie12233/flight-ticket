@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-02T21:43:11.451120+08:00",
+ "updated_at": "2026-12-02T21:57:40.579251+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1071,
-  "routes": 754,
+  "fares_scanned": 1072,
+  "routes": 755,
   "bug": 0,
   "great": 4,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1071
+   "count": 1072
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -10774,6 +10774,39 @@
     "status": "free",
     "label": "免签",
     "note": "免签 30 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "YTO",
+   "price": 7083.0,
+   "depart": "2027-04-18",
+   "return": "2027-04-24",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 14849,
+   "airline": null,
+   "gate": "Kupi.com",
+   "found_at": "2026-12-02T13:34:38",
+   "source": "aviasales-latest",
+   "id": "KUL-YTO|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 7060.0,
+   "ratio": 1.003,
+   "per_km": 0.2385,
+   "dest_name": "Toronto",
+   "dest_name_zh": "多伦多",
+   "country": "CA",
+   "lat": 43.653524,
+   "lon": -79.3839069,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
   },
