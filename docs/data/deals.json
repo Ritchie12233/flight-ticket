@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T07:34:12.515437+08:00",
+ "updated_at": "2026-12-03T07:48:31.697252+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -20,7 +20,7 @@
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
-   "ok": true,
+   "ok": false,
    "count": 0
   },
   {
@@ -9975,6 +9975,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "KRR",
+   "price": 5531.0,
+   "depart": "2026-12-07",
+   "return": "2026-12-14",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 7666,
+   "airline": null,
+   "gate": "Kupi.com",
+   "found_at": "2026-12-02T23:06:43",
+   "source": "aviasales-latest",
+   "id": "KUL-KRR|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 6396.0,
+   "ratio": 0.865,
+   "per_km": 0.3607,
+   "dest_name": "Krasnodar",
+   "dest_name_zh": "克拉斯诺达尔",
+   "country": "RU",
+   "lat": 45.0392674,
+   "lon": 38.9872209,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天（据报道延至 2027 年底）"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "ADD",
    "price": 5531.0,
    "depart": "2026-12-03",
@@ -10176,40 +10209,6 @@
     "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": true
-  },
-  {
-   "origin": "KUL",
-   "dest": "KRR",
-   "price": 5853.0,
-   "depart": "2027-04-08",
-   "return": "2027-04-15",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 2,
-   "distance": 7645,
-   "airline": "Oman Air (WY)",
-   "flight_number": 824,
-   "found_at": null,
-   "source": "aviasales-cheap",
-   "gate": "Kupi.com",
-   "id": "KUL-KRR|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 6396.0,
-   "ratio": 0.915,
-   "per_km": 0.3828,
-   "dest_name": "Krasnodar",
-   "dest_name_zh": "克拉斯诺达尔",
-   "country": "RU",
-   "lat": 45.0392674,
-   "lon": 38.9872209,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天（据报道延至 2027 年底）"
-   },
-   "visited": false
   },
   {
    "origin": "KUL",
