@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-02T14:31:16.382736+08:00",
+ "updated_at": "2026-12-02T14:45:38.982669+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1068,
+  "fares_scanned": 1069,
   "routes": 744,
   "bug": 0,
   "great": 2,
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1068
+   "count": 1069
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -5786,12 +5786,13 @@
    "return": "2027-04-17",
    "one_way": false,
    "trip_class": 0,
-   "transfers": null,
+   "transfers": 1,
    "distance": 2788,
    "airline": "AirAsia (AK)",
    "flight_number": 590,
    "found_at": null,
    "source": "aviasales-cheap",
+   "gate": "Aviakassa",
    "id": "KUL-IAO|RT|0",
    "type": "fare",
    "level": "normal",
