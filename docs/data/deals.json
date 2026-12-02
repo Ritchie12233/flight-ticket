@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-02T23:09:41.150228+08:00",
+ "updated_at": "2026-12-02T23:24:05.545588+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1081,
-  "routes": 760,
+  "fares_scanned": 1078,
+  "routes": 759,
   "bug": 0,
   "great": 4,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1081
+   "count": 1078
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -3585,7 +3585,7 @@
    "flight_number": 5651,
    "found_at": null,
    "source": "aviasales-cheap",
-   "gate": "City.Travel",
+   "gate": "Tickets",
    "id": "KUL-MYY|RT|0",
    "type": "fare",
    "level": "normal",
@@ -9459,7 +9459,7 @@
    "return": "2027-01-10",
    "one_way": false,
    "trip_class": 0,
-   "transfers": 1,
+   "transfers": 2,
    "distance": 6009,
    "airline": "Batik Air Malaysia (OD)",
    "flight_number": 612,
