@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-03T19:34:59.513078+08:00",
+ "updated_at": "2026-12-03T19:49:22.011431+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1094,
-  "routes": 775,
+  "fares_scanned": 1097,
+  "routes": 776,
   "bug": 0,
   "great": 2,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1094
+   "count": 1097
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -745,6 +745,39 @@
     "status": "easy",
     "label": "落地签/电子签",
     "note": "落地签"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "MEL",
+   "price": 12974.0,
+   "depart": "2027-04-09",
+   "return": "2027-04-18",
+   "one_way": false,
+   "trip_class": 1,
+   "transfers": 0,
+   "distance": 6316,
+   "airline": null,
+   "gate": "Mytrip.com",
+   "found_at": "2026-12-03T11:40:21Z",
+   "source": "aviasales-latest",
+   "id": "KUL-MEL|RT|1",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 13090.0,
+   "ratio": 0.991,
+   "per_km": 1.0271,
+   "dest_name": "Melbourne",
+   "dest_name_zh": "墨尔本",
+   "country": "AU",
+   "lat": -37.8131869,
+   "lon": 144.9629796,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
   },
