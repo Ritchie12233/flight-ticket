@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-03T21:15:40.736445+08:00",
+ "updated_at": "2026-12-03T21:30:05.007770+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
   "fares_scanned": 1104,
-  "routes": 781,
+  "routes": 780,
   "bug": 0,
   "great": 3,
   "target": 1
