@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T20:46:59.537369+08:00",
+ "updated_at": "2026-12-03T21:01:22.498617+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -10508,7 +10508,7 @@
    "flight_number": 826,
    "found_at": null,
    "source": "aviasales-cheap",
-   "gate": "Kupi.com",
+   "gate": "SuperKassa",
    "id": "KUL-KUF|RT|0",
    "type": "fare",
    "level": "normal",
