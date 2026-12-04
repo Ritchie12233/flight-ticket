@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-05T05:18:14.321382+08:00",
+ "updated_at": "2026-12-05T05:32:54.023169+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1118,
+  "fares_scanned": 1117,
   "routes": 784,
   "bug": 0,
   "great": 3,
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1118
+   "count": 1117
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -5857,7 +5857,7 @@
    "transfers": 1,
    "distance": 3725,
    "airline": "China Southern Airlines (CZ)",
-   "flight_number": 5036,
+   "flight_number": 8072,
    "found_at": null,
    "source": "aviasales-cheap",
    "gate": "Tickets",
