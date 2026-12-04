@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T03:08:43.303927+08:00",
+ "updated_at": "2026-12-05T03:23:02.279339+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -78,12 +78,7 @@
     "label": "免签",
     "note": "免签 30 天（行前 96 小时填 IMUGA）"
    },
-   "visited": false,
-   "back": {
-    "price": 1320.0,
-    "depart": "2027-01-08"
-   },
-   "rt_ref": 1876.0
+   "visited": false
   },
   {
    "origin": "KUL",
@@ -2039,12 +2034,7 @@
      "label": "免签",
      "note": "免签 30 天（行前 96 小时填 IMUGA）"
     },
-    "visited": false,
-    "back": {
-     "price": 1320.0,
-     "depart": "2027-01-08"
-    },
-    "rt_ref": 1876.0
+    "visited": false
    },
    "target_ow": 715,
    "trend": [
@@ -14236,12 +14226,7 @@
     "label": "免签",
     "note": "免签 30 天（行前 96 小时填 IMUGA）"
    },
-   "visited": false,
-   "back": {
-    "price": 1320.0,
-    "depart": "2027-01-08"
-   },
-   "rt_ref": 1876.0
+   "visited": false
   },
   {
    "origin": "KUL",
