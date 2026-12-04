@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T17:31:41.521333+08:00",
+ "updated_at": "2026-12-04T17:46:00.560218+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -35,7 +35,7 @@
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
-   "ok": true,
+   "ok": false,
    "count": 0
   },
   {
@@ -25352,6 +25352,17 @@
   ]
  },
  "news": [
+  {
+   "id": "rss:e03059f02781ac9e",
+   "type": "news",
+   "level": "news",
+   "title": "New AirAsia surcharge: Here’s how much you’ll pay from 2027",
+   "summary": "Malaysian low-cost airline AirAsia will introduce a mandatory carbon surcharge on international flights from 15 January 2027. Economy class passengers will pay between 2 and 15 Malaysian ringgit (approximately €0.44–€3.32).",
+   "link": "https://www.fly4free.com/news/new-airasia-surcharge-heres-how-much-youll-pay-from-2027/",
+   "source": "Fly4free 全球特价",
+   "published": "2026-12-04T09:39:26+00:00",
+   "is_error_fare": false
+  },
   {
    "id": "rss:925dea80f3b5207c",
    "type": "news",
