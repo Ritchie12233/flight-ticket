@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T18:00:20.108187+08:00",
+ "updated_at": "2026-12-04T18:14:39.261474+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -587,7 +587,7 @@
   {
    "origin": "KUL",
    "dest": "MLE",
-   "price": 6558.0,
+   "price": 6560.0,
    "depart": "2027-09-18",
    "return": "2027-09-26",
    "one_way": false,
@@ -603,8 +603,8 @@
    "level": "normal",
    "reasons": [],
    "baseline": 6453.0,
-   "ratio": 1.016,
-   "per_km": 1.0473,
+   "ratio": 1.017,
+   "per_km": 1.0476,
    "dest_name": "Male",
    "dest_name_zh": "马累",
    "country": "MV",
