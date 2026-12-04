@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-04T23:32:17.440815+08:00",
+ "updated_at": "2026-12-04T23:46:46.486605+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1115,
-  "routes": 781,
+  "fares_scanned": 1114,
+  "routes": 780,
   "bug": 0,
   "great": 3,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1115
+   "count": 1114
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -908,39 +908,6 @@
    "country": "AU",
    "lat": -37.8131869,
    "lon": 144.9629796,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "AMS",
-   "price": 13325.0,
-   "depart": "2027-04-13",
-   "return": "2027-05-02",
-   "one_way": false,
-   "trip_class": 1,
-   "transfers": 1,
-   "distance": 10234,
-   "airline": null,
-   "gate": "Flightnetwork",
-   "found_at": "2026-11-27T15:12:59Z",
-   "source": "aviasales-latest",
-   "id": "KUL-AMS|RT|1",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 13325.0,
-   "ratio": 1.0,
-   "per_km": 0.651,
-   "dest_name": "Amsterdam",
-   "dest_name_zh": "阿姆斯特丹",
-   "country": "NL",
-   "lat": 52.3730556,
-   "lon": 4.8922222,
    "visa": {
     "status": "visa",
     "label": "需签证",
