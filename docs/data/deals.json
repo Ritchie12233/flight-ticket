@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-04T13:40:57.557249+08:00",
+ "updated_at": "2026-12-04T13:55:17.355087+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1109,
+  "fares_scanned": 1107,
   "routes": 781,
   "bug": 0,
   "great": 2,
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1109
+   "count": 1107
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -30,8 +30,8 @@
   },
   {
    "name": "Google 新闻 · KL 错误票价",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 2
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
@@ -3569,6 +3569,40 @@
   },
   {
    "origin": "KUL",
+   "dest": "MES",
+   "price": 544.0,
+   "depart": "2027-01-12",
+   "return": "2027-01-22",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 338,
+   "airline": "Indonesia AirAsia (QZ)",
+   "flight_number": 127,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "gate": "Kiwi.com",
+   "id": "KUL-MES|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 478.0,
+   "ratio": 1.138,
+   "per_km": 0.8037,
+   "dest_name": "Medan",
+   "dest_name_zh": "棉兰",
+   "country": "ID",
+   "lat": 3.5951956,
+   "lon": 98.6722227,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签 30 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "BTJ",
    "price": 565.0,
    "depart": "2026-12-11",
@@ -3593,39 +3627,6 @@
    "country": "ID",
    "lat": 5.5482904,
    "lon": 95.3237559,
-   "visa": {
-    "status": "easy",
-    "label": "落地签/电子签",
-    "note": "落地签 30 天"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "MES",
-   "price": 574.0,
-   "depart": "2027-01-15",
-   "return": "2027-01-21",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 0,
-   "distance": 329,
-   "airline": null,
-   "gate": "Kiwi.com",
-   "found_at": "2026-12-03T12:55:16",
-   "source": "aviasales-latest",
-   "id": "KUL-MES|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 478.0,
-   "ratio": 1.201,
-   "per_km": 0.8723,
-   "dest_name": "Medan",
-   "dest_name_zh": "棉兰",
-   "country": "ID",
-   "lat": 3.5951956,
-   "lon": 98.6722227,
    "visa": {
     "status": "easy",
     "label": "落地签/电子签",
