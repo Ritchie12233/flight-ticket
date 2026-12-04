@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-04T23:03:36.155657+08:00",
+ "updated_at": "2026-12-04T23:17:57.699748+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1113,
-  "routes": 779,
+  "fares_scanned": 1114,
+  "routes": 780,
   "bug": 0,
   "great": 3,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1113
+   "count": 1114
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -35,7 +35,7 @@
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
-   "ok": true,
+   "ok": false,
    "count": 0
   },
   {
@@ -13540,39 +13540,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "PLM",
-   "price": 487.0,
-   "depart": "2026-12-04",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 711,
-   "airline": null,
-   "gate": "Tickets",
-   "found_at": "2026-11-28T03:35:31",
-   "source": "aviasales-latest",
-   "id": "KUL-PLM|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 399.0,
-   "ratio": 1.221,
-   "per_km": 0.685,
-   "dest_name": "Palembang",
-   "dest_name_zh": "巨港",
-   "country": "ID",
-   "lat": -2.9760735,
-   "lon": 104.7754307,
-   "visa": {
-    "status": "easy",
-    "label": "落地签/电子签",
-    "note": "落地签 30 天"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "HKG",
    "price": 502.0,
    "depart": "2027-02-26",
@@ -14866,7 +14833,7 @@
    "origin": "KUL",
    "dest": "DAC",
    "price": 859.0,
-   "depart": "2027-01-03",
+   "depart": "2027-01-04",
    "return": null,
    "one_way": true,
    "trip_class": 0,
@@ -14874,7 +14841,7 @@
    "distance": 2641,
    "airline": null,
    "gate": "City.Travel",
-   "found_at": "2026-12-04T06:02:51",
+   "found_at": "2026-12-04T06:13:11",
    "source": "aviasales-latest",
    "id": "KUL-DAC|OW|0",
    "type": "fare",
@@ -15719,6 +15686,39 @@
     "status": "visa",
     "label": "需签证",
     "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "PLM",
+   "price": 996.0,
+   "depart": "2027-01-03",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 711,
+   "airline": null,
+   "gate": "eSky",
+   "found_at": "2026-12-02T12:46:46",
+   "source": "aviasales-latest",
+   "id": "KUL-PLM|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 399.0,
+   "ratio": 2.496,
+   "per_km": 1.4008,
+   "dest_name": "Palembang",
+   "dest_name_zh": "巨港",
+   "country": "ID",
+   "lat": -2.9760735,
+   "lon": 104.7754307,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签 30 天"
    },
    "visited": false
   },
@@ -16658,7 +16658,7 @@
    "distance": 5325,
    "airline": null,
    "gate": "Aviakassa",
-   "found_at": "2026-12-04T13:12:54",
+   "found_at": "2026-12-04T13:52:28",
    "source": "aviasales-latest",
    "id": "KUL-TAS|OW|0",
    "type": "fare",
@@ -18803,7 +18803,7 @@
    "distance": 8183,
    "airline": null,
    "gate": "City.Travel",
-   "found_at": "2026-12-04T10:40:30",
+   "found_at": "2026-12-04T13:51:33",
    "source": "aviasales-latest",
    "id": "KUL-MOW|OW|0",
    "type": "fare",
@@ -19054,6 +19054,39 @@
     "note": "仅济州岛免签 30 天，其他地区需签证"
    },
    "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "TCZ",
+   "price": 1753.0,
+   "depart": "2026-12-14",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 2490,
+   "airline": null,
+   "gate": "Vayama",
+   "found_at": "2026-12-04T14:06:08",
+   "source": "aviasales-latest",
+   "id": "KUL-TCZ|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1396.0,
+   "ratio": 1.255,
+   "per_km": 0.704,
+   "dest_name": "Tengchong",
+   "dest_name_zh": "Tengchong",
+   "country": "CN",
+   "lat": 24.939379,
+   "lon": 98.482025,
+   "visa": {
+    "status": "free",
+    "label": "国内",
+    "note": "回国，不需要签证"
+   },
+   "visited": true
   },
   {
    "origin": "KUL",
@@ -25487,39 +25520,6 @@
     "status": "visa",
     "label": "需签证",
     "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "NUX",
-   "price": 4461.0,
-   "depart": "2026-12-14",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 2,
-   "distance": 7311,
-   "airline": null,
-   "gate": "Kupi.com",
-   "found_at": "2026-12-01T02:24:54",
-   "source": "aviasales-latest",
-   "id": "KUL-NUX|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 4514.0,
-   "ratio": 0.988,
-   "per_km": 0.6102,
-   "dest_name": "Novy Urengoy",
-   "dest_name_zh": "新乌连戈伊",
-   "country": "RU",
-   "lat": 66.0956864,
-   "lon": 76.6563521,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天（据报道延至 2027 年底）"
    },
    "visited": false
   }
