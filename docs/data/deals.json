@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-05T16:34:42.585384+08:00",
+ "updated_at": "2026-12-05T16:49:04.127440+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1102,
-  "routes": 774,
+  "fares_scanned": 1104,
+  "routes": 775,
   "bug": 0,
   "great": 3,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1102
+   "count": 1104
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -31,7 +31,7 @@
   {
    "name": "Google 新闻 · KL 错误票价",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
@@ -4657,6 +4657,39 @@
     "note": "仅富国岛免签 30 天，其他地区需电子签"
    },
    "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "SWA",
+   "price": 1153.0,
+   "depart": "2027-01-04",
+   "return": "2027-01-13",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 2812,
+   "airline": null,
+   "gate": "Tickets",
+   "found_at": "2026-12-05T08:33:07",
+   "source": "aviasales-latest",
+   "id": "KUL-SWA|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1237.0,
+   "ratio": 0.932,
+   "per_km": 0.205,
+   "dest_name": "Shantou",
+   "dest_name_zh": "揭阳",
+   "country": "CN",
+   "lat": 23.354091,
+   "lon": 116.681972,
+   "visa": {
+    "status": "free",
+    "label": "国内",
+    "note": "回国，不需要签证"
+   },
+   "visited": true
   },
   {
    "origin": "KUL",
@@ -10963,7 +10996,7 @@
    "flight_number": 215,
    "found_at": null,
    "source": "aviasales-cheap",
-   "gate": "Aviakassa",
+   "gate": "Kupi.com",
    "id": "KUL-JRO|RT|0",
    "type": "fare",
    "level": "normal",
