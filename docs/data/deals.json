@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T02:54:58.280311+08:00",
+ "updated_at": "2026-12-06T03:09:21.675081+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -78,7 +78,12 @@
     "label": "免签",
     "note": "免签 30 天（行前 96 小时填 IMUGA）"
    },
-   "visited": false
+   "visited": false,
+   "back": {
+    "price": 1322.0,
+    "depart": "2027-03-01"
+   },
+   "rt_ref": 1876.0
   },
   {
    "origin": "KUL",
@@ -1951,7 +1956,12 @@
      "label": "免签",
      "note": "免签 30 天（行前 96 小时填 IMUGA）"
     },
-    "visited": false
+    "visited": false,
+    "back": {
+     "price": 1322.0,
+     "depart": "2027-03-01"
+    },
+    "rt_ref": 1876.0
    },
    "target_ow": 715,
    "trend": [
@@ -14450,7 +14460,12 @@
     "label": "免签",
     "note": "免签 30 天（行前 96 小时填 IMUGA）"
    },
-   "visited": false
+   "visited": false,
+   "back": {
+    "price": 1322.0,
+    "depart": "2027-03-01"
+   },
+   "rt_ref": 1876.0
   },
   {
    "origin": "KUL",
@@ -26495,6 +26510,14 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-06T03:09:21.675081+08:00",
+   "title": "🎯 到达目标价 吉隆坡→马累 ¥644【免签】",
+   "url": "https://www.aviasales.com/search/KUL0303MLE1",
+   "channels": [
+    "ntfy"
+   ]
+  },
   {
    "at": "2026-12-05T03:08:43.303927+08:00",
    "title": "🎯 到达目标价 吉隆坡→马累 ¥649【免签】",
