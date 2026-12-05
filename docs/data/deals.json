@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T13:41:49.004489+08:00",
+ "updated_at": "2026-12-05T13:56:07.545674+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -31,7 +31,7 @@
   {
    "name": "Google 新闻 · KL 错误票价",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
