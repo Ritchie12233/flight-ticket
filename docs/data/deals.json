@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-06T00:59:31.284203+08:00",
+ "updated_at": "2026-12-06T01:14:04.792461+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1125,
+  "fares_scanned": 1126,
   "routes": 784,
   "bug": 0,
   "great": 3,
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1125
+   "count": 1126
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -30,12 +30,12 @@
   },
   {
    "name": "Google 新闻 · KL 错误票价",
-   "ok": true,
+   "ok": false,
    "count": 0
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
-   "ok": true,
+   "ok": false,
    "count": 0
   },
   {
@@ -2076,24 +2076,25 @@
    "current": {
     "origin": "KUL",
     "dest": "DXB",
-    "price": 3275.0,
-    "depart": "2027-03-01",
-    "return": "2027-03-21",
+    "price": 3015.0,
+    "depart": "2027-03-31",
+    "return": "2027-04-03",
     "one_way": false,
     "trip_class": 0,
-    "transfers": 1,
-    "distance": 5553,
-    "airline": null,
-    "gate": "City.Travel",
-    "found_at": "2026-12-05T13:07:27",
-    "source": "aviasales-latest",
+    "transfers": 0,
+    "distance": 5532,
+    "airline": "Batik Air Malaysia (OD)",
+    "flight_number": 713,
+    "found_at": null,
+    "source": "aviasales-cheap",
+    "gate": "Mytrip.com",
     "id": "KUL-DXB|RT|0",
     "type": "fare",
     "level": "normal",
     "reasons": [],
     "baseline": 3197.0,
-    "ratio": 1.024,
-    "per_km": 0.2949,
+    "ratio": 0.943,
+    "per_km": 0.2725,
     "dest_name": "Dubai",
     "dest_name_zh": "迪拜",
     "country": "AE",
@@ -2243,7 +2244,7 @@
     ],
     [
      "2026-12-06",
-     3275.0
+     3015.0
     ]
    ]
   },
@@ -7533,6 +7534,40 @@
   },
   {
    "origin": "KUL",
+   "dest": "DXB",
+   "price": 3015.0,
+   "depart": "2027-03-31",
+   "return": "2027-04-03",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 5532,
+   "airline": "Batik Air Malaysia (OD)",
+   "flight_number": 713,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "gate": "Mytrip.com",
+   "id": "KUL-DXB|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 3197.0,
+   "ratio": 0.943,
+   "per_km": 0.2725,
+   "dest_name": "Dubai",
+   "dest_name_zh": "迪拜",
+   "country": "AE",
+   "lat": 25.2048493,
+   "lon": 55.2707828,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "OKA",
    "price": 3040.0,
    "depart": "2027-05-06",
@@ -7664,39 +7699,6 @@
     "status": "easy",
     "label": "落地签/电子签",
     "note": "落地签"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "DXB",
-   "price": 3275.0,
-   "depart": "2027-03-01",
-   "return": "2027-03-21",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 5553,
-   "airline": null,
-   "gate": "City.Travel",
-   "found_at": "2026-12-05T13:07:27",
-   "source": "aviasales-latest",
-   "id": "KUL-DXB|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 3197.0,
-   "ratio": 1.024,
-   "per_km": 0.2949,
-   "dest_name": "Dubai",
-   "dest_name_zh": "迪拜",
-   "country": "AE",
-   "lat": 25.2048493,
-   "lon": 55.2707828,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天"
    },
    "visited": false
   },
