@@ -8586,7 +8586,7 @@
    "2026-12-04": 894.0,
    "2026-12-05": 905.0,
    "2026-12-06": 901.0,
-   "2026-12-07": 901.0
+   "2026-12-07": 782.0
   },
   "KUL-MLG|OW|0": {
    "2026-11-11": 983.0,
@@ -9887,7 +9887,8 @@
    "2026-11-30": 927.0,
    "2026-12-01": 1303.0,
    "2026-12-02": 1312.0,
-   "2026-12-03": 1306.0
+   "2026-12-03": 1306.0,
+   "2026-12-07": 1758.0
   },
   "KUL-ENI|OW|0": {
    "2026-11-11": 1340.0,
@@ -10049,7 +10050,8 @@
    "2026-11-27": 1429.0,
    "2026-11-28": 1430.0,
    "2026-11-29": 1429.0,
-   "2026-11-30": 1439.0
+   "2026-11-30": 1439.0,
+   "2026-12-07": 1198.0
   },
   "KUL-YIN|OW|0": {
    "2026-11-11": 1391.0,
@@ -10451,7 +10453,7 @@
    "2026-12-04": 1170.0,
    "2026-12-05": 1173.0,
    "2026-12-06": 1180.0,
-   "2026-12-07": 1396.0
+   "2026-12-07": 1232.0
   },
   "KUL-FUO|OW|0": {
    "2026-11-11": 1533.0,
@@ -18025,7 +18027,8 @@
    "2026-12-03": 11734.0,
    "2026-12-04": 11584.0,
    "2026-12-05": 11584.0,
-   "2026-12-06": 11734.0
+   "2026-12-06": 11734.0,
+   "2026-12-07": 11518.0
   },
   "KUL-VLC|OW|1": {
    "2026-11-11": 12353.0,
@@ -25212,6 +25215,9 @@
   },
   "KUL-BFN|OW|0": {
    "2026-12-07": 5034.0
+  },
+  "KUL-NGE|OW|0": {
+   "2026-12-07": 17015.0
   }
  },
  "alerted": {
@@ -25241,6 +25247,17 @@
   }
  },
  "news": [
+  {
+   "id": "rss:65c265f75e38e964",
+   "type": "news",
+   "level": "news",
+   "title": "One of the world’s largest low-cost carriers is facing a financial crisis. What is happening at AirAsia?",
+   "summary": "Billions in liabilities, flight cuts, aircraft returns to lessors and a share price plunge of more than 70% since the beginning of the year – Malaysia’s AirAsia is facing another financial crisis. The aviation group is seeking to raise USD 1 billion in new financing, while the Malaysian government has already raised the possibility of intervention. Although a sharp increase in jet fuel prices was ",
+   "link": "https://www.fly4free.com/flight-deals/europe/one-of-the-worlds-largest-low-cost-carriers-is-facing-a-financial-crisis-what-is-happening-at-airasia/",
+   "source": "Fly4free 全球特价",
+   "published": "2026-12-06T19:15:05+00:00",
+   "is_error_fare": false
+  },
   {
    "id": "rss:3916472f63e2cf0a",
    "type": "news",
