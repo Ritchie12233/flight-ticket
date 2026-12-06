@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-06T19:41:59.902850+08:00",
+ "updated_at": "2026-12-06T19:56:42.195576+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
   "fares_scanned": 1146,
-  "routes": 801,
+  "routes": 802,
   "bug": 0,
   "great": 4,
   "target": 1
@@ -30,12 +30,12 @@
   },
   {
    "name": "Google 新闻 · KL 错误票价",
-   "ok": false,
+   "ok": true,
    "count": 0
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
-   "ok": false,
+   "ok": true,
    "count": 0
   },
   {
@@ -4887,6 +4887,39 @@
     "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "IPH",
+   "price": 1237.0,
+   "depart": "2026-12-24",
+   "return": "2026-12-29",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": null,
+   "distance": 175,
+   "airline": "AirAsia (AK)",
+   "flight_number": 6038,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "id": "KUL-IPH|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1425.0,
+   "ratio": 0.868,
+   "per_km": 3.5309,
+   "dest_name": "Ipoh",
+   "dest_name_zh": "怡保",
+   "country": "MY",
+   "lat": 4.597479,
+   "lon": 101.090106,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
+   },
+   "visited": true
   },
   {
    "origin": "KUL",
@@ -10537,6 +10570,40 @@
   },
   {
    "origin": "KUL",
+   "dest": "MSQ",
+   "price": 5635.0,
+   "depart": "2027-02-10",
+   "return": "2027-02-17",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 8691,
+   "airline": "Oman Air (WY)",
+   "flight_number": 824,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "gate": "Aviakassa",
+   "id": "KUL-MSQ|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 5621.0,
+   "ratio": 1.002,
+   "per_km": 0.3242,
+   "dest_name": "Minsk",
+   "dest_name_zh": "明斯克",
+   "country": "BY",
+   "lat": 53.9,
+   "lon": 27.5666667,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "KJA",
    "price": 5653.0,
    "depart": "2027-02-23",
@@ -10796,39 +10863,6 @@
     "status": "free",
     "label": "免签",
     "note": "免签 30 天（据报道延至 2027 年底）"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "MSQ",
-   "price": 5864.0,
-   "depart": "2027-01-25",
-   "return": "2027-01-29",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 2,
-   "distance": 8696,
-   "airline": null,
-   "gate": "Aviakassa",
-   "found_at": "2026-12-06T08:56:53",
-   "source": "aviasales-latest",
-   "id": "KUL-MSQ|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 5621.0,
-   "ratio": 1.043,
-   "per_km": 0.3372,
-   "dest_name": "Minsk",
-   "dest_name_zh": "明斯克",
-   "country": "BY",
-   "lat": 53.9,
-   "lon": 27.5666667,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天"
    },
    "visited": false
   },
