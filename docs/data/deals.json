@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-06T10:49:44.943579+08:00",
+ "updated_at": "2026-12-06T11:04:09.634173+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1141,
+  "fares_scanned": 1143,
   "routes": 798,
   "bug": 0,
   "great": 3,
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1141
+   "count": 1143
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -3680,7 +3680,7 @@
    "trip_class": 0,
    "transfers": 0,
    "distance": 424,
-   "airline": "AirAsia (AK)",
+   "airline": null,
    "gate": "City.Travel",
    "found_at": "2026-12-05T04:38:23",
    "source": "aviasales-latest",
@@ -8076,7 +8076,7 @@
    "trip_class": 0,
    "transfers": 1,
    "distance": 10439,
-   "airline": null,
+   "airline": "Air China (CA)",
    "gate": "Flightnetwork",
    "found_at": "2026-12-06T02:16:43",
    "source": "aviasales-latest",
@@ -9387,7 +9387,7 @@
    "trip_class": 0,
    "transfers": 1,
    "distance": 7999,
-   "airline": null,
+   "airline": "AirAsia X (D7)",
    "gate": "Flightnetwork",
    "found_at": "2026-12-06T02:12:00",
    "source": "aviasales-latest",
@@ -9823,7 +9823,7 @@
    "trip_class": 0,
    "transfers": 1,
    "distance": 9136,
-   "airline": null,
+   "airline": "Turkish Airlines (TK)",
    "gate": "Trip.com",
    "found_at": "2026-12-06T02:16:51",
    "source": "aviasales-latest",
@@ -10258,7 +10258,7 @@
    "trip_class": 0,
    "transfers": 1,
    "distance": 6343,
-   "airline": "Batik Air Malaysia (OD)",
+   "airline": null,
    "gate": "Tickets",
    "found_at": "2026-12-05T12:46:43",
    "source": "aviasales-latest",
