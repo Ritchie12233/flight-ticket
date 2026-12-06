@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-07T06:30:34.911600+08:00",
+ "updated_at": "2026-12-07T06:44:58.359898+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1144,
-  "routes": 807,
+  "fares_scanned": 1143,
+  "routes": 806,
   "bug": 0,
   "great": 3,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1144
+   "count": 1143
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -7546,24 +7546,24 @@
   {
    "origin": "KUL",
    "dest": "ENI",
-   "price": 2927.0,
-   "depart": "2027-07-01",
-   "return": "2027-07-04",
+   "price": 2917.0,
+   "depart": "2027-09-01",
+   "return": "2027-09-04",
    "one_way": false,
    "trip_class": 0,
    "transfers": 2,
    "distance": 2166,
    "airline": null,
    "gate": "Aviakassa",
-   "found_at": "2026-12-06T04:45:27",
+   "found_at": "2026-12-06T21:19:21",
    "source": "aviasales-latest",
    "id": "KUL-ENI|RT|0",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 2965.0,
-   "ratio": 0.987,
-   "per_km": 0.6757,
+   "ratio": 0.984,
+   "per_km": 0.6734,
    "dest_name": "El Nido",
    "dest_name_zh": "El Nido",
    "country": "PH",
@@ -11073,39 +11073,6 @@
     "status": "free",
     "label": "免签",
     "note": "免签 30 天（据报道延至 2027 年底）"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "AGA",
-   "price": 6090.0,
-   "depart": "2027-01-06",
-   "return": "2027-01-15",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": null,
-   "distance": 11848,
-   "airline": "Qatar Airways (QR)",
-   "flight_number": 853,
-   "found_at": null,
-   "source": "aviasales-cheap",
-   "id": "KUL-AGA|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 6089.0,
-   "ratio": 1.0,
-   "per_km": 0.257,
-   "dest_name": "Agadir",
-   "dest_name_zh": "阿加迪尔",
-   "country": "MA",
-   "lat": 30.4277547,
-   "lon": -9.5981072,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 90 天"
    },
    "visited": false
   },
