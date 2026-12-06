@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-07T02:54:25.018711+08:00",
+ "updated_at": "2026-12-07T03:08:47.198619+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1136,
-  "routes": 803,
+  "fares_scanned": 1137,
+  "routes": 804,
   "bug": 0,
   "great": 3,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1136
+   "count": 1137
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -6487,6 +6487,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "TAG",
+   "price": 2033.0,
+   "depart": "2027-08-01",
+   "return": "2027-08-04",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 2564,
+   "airline": null,
+   "gate": "Aviakassa",
+   "found_at": "2026-12-06T17:55:43",
+   "source": "aviasales-latest",
+   "id": "KUL-TAG|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 2523.0,
+   "ratio": 0.806,
+   "per_km": 0.3965,
+   "dest_name": "Tagbilaran",
+   "dest_name_zh": "塔比拉兰",
+   "country": "PH",
+   "lat": 9.672948,
+   "lon": 123.8730022,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 14 天（试行，限指定机场入境）"
+   },
+   "visited": true
+  },
+  {
+   "origin": "KUL",
    "dest": "HYD",
    "price": 2044.0,
    "depart": "2027-01-07",
@@ -6519,40 +6552,6 @@
     "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "TAG",
-   "price": 2044.0,
-   "depart": "2027-08-01",
-   "return": "2027-08-04",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 2555,
-   "airline": "AirAsia (AK)",
-   "flight_number": 584,
-   "found_at": null,
-   "source": "aviasales-cheap",
-   "gate": "City.Travel",
-   "id": "KUL-TAG|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 2523.0,
-   "ratio": 0.81,
-   "per_km": 0.3999,
-   "dest_name": "Tagbilaran",
-   "dest_name_zh": "塔比拉兰",
-   "country": "PH",
-   "lat": 9.672948,
-   "lon": 123.8730022,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 14 天（试行，限指定机场入境）"
-   },
-   "visited": true
   },
   {
    "origin": "KUL",
@@ -8036,6 +8035,39 @@
     "status": "free",
     "label": "免签",
     "note": "免签 30 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "KWI",
+   "price": 3564.0,
+   "depart": "2026-12-24",
+   "return": "2027-01-08",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 6380,
+   "airline": null,
+   "gate": "OneTwoTrip",
+   "found_at": "2026-12-06T18:55:42",
+   "source": "aviasales-latest",
+   "id": "KUL-KWI|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 3987.0,
+   "ratio": 0.894,
+   "per_km": 0.2793,
+   "dest_name": "Kuwait City",
+   "dest_name_zh": "科威特",
+   "country": "KW",
+   "lat": 29.375859,
+   "lon": 47.9774052,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
   },
