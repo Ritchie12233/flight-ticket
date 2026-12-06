@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-06T20:54:02.079964+08:00",
+ "updated_at": "2026-12-06T21:08:27.108649+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1145,
-  "routes": 801,
+  "fares_scanned": 1146,
+  "routes": 802,
   "bug": 0,
   "great": 4,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1145
+   "count": 1146
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -11027,6 +11027,39 @@
     "status": "visa",
     "label": "需签证",
     "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "OGZ",
+   "price": 6262.0,
+   "depart": "2027-01-01",
+   "return": "2027-01-04",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": null,
+   "distance": 7142,
+   "airline": "AirAsia X (D7)",
+   "flight_number": 604,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "id": "KUL-OGZ|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 7026.0,
+   "ratio": 0.891,
+   "per_km": 0.4384,
+   "dest_name": "Vladikavkaz",
+   "dest_name_zh": "弗拉季高加索",
+   "country": "RU",
+   "lat": 43.0252344,
+   "lon": 44.6659759,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天（据报道延至 2027 年底）"
    },
    "visited": false
   },
