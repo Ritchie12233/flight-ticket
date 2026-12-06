@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-06T16:49:23.824760+08:00",
+ "updated_at": "2026-12-06T17:03:45.352064+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1145,
-  "routes": 800,
+  "fares_scanned": 1148,
+  "routes": 802,
   "bug": 0,
   "great": 4,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1145
+   "count": 1148
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -390,6 +390,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "BKI",
+   "price": 3414.0,
+   "depart": "2027-01-04",
+   "return": "2027-01-10",
+   "one_way": false,
+   "trip_class": 1,
+   "transfers": 0,
+   "distance": 1635,
+   "airline": null,
+   "gate": "Trip.com",
+   "found_at": "2026-12-06T08:48:34Z",
+   "source": "aviasales-latest",
+   "id": "KUL-BKI|RT|1",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 3795.0,
+   "ratio": 0.9,
+   "per_km": 1.044,
+   "dest_name": "Kota-Kinabalu",
+   "dest_name_zh": "哥打基纳巴卢",
+   "country": "MY",
+   "lat": 5.980408,
+   "lon": 116.0734568,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
+   },
+   "visited": true
+  },
+  {
+   "origin": "KUL",
    "dest": "HKT",
    "price": 4171.0,
    "depart": "2026-12-19",
@@ -552,6 +585,39 @@
     "note": "回国，不需要签证"
    },
    "visited": true
+  },
+  {
+   "origin": "KUL",
+   "dest": "SGN",
+   "price": 5516.0,
+   "depart": "2026-12-12",
+   "return": "2026-12-29",
+   "one_way": false,
+   "trip_class": 1,
+   "transfers": 0,
+   "distance": 1049,
+   "airline": null,
+   "gate": "Gotogate",
+   "found_at": "2026-12-06T07:50:54Z",
+   "source": "aviasales-latest",
+   "id": "KUL-SGN|RT|1",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 3903.0,
+   "ratio": 1.413,
+   "per_km": 2.6292,
+   "dest_name": "Ho Chi Minh City",
+   "dest_name_zh": "胡志明市",
+   "country": "VN",
+   "lat": 10.8230989,
+   "lon": 106.6296638,
+   "visa": {
+    "status": "free_partial",
+    "label": "部分免签",
+    "note": "仅富国岛免签 30 天，其他地区需电子签"
+   },
+   "visited": false
   },
   {
    "origin": "KUL",
