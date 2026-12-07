@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-07T17:46:15.105065+08:00",
+ "updated_at": "2026-12-07T18:00:42.119276+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1158,
+  "fares_scanned": 1157,
   "routes": 813,
   "bug": 0,
   "great": 3,
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1158
+   "count": 1157
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -1116,39 +1116,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "DYU",
-   "price": 18026.0,
-   "depart": "2027-03-06",
-   "return": "2027-04-11",
-   "one_way": false,
-   "trip_class": 1,
-   "transfers": 2,
-   "distance": 5191,
-   "airline": null,
-   "gate": "Wingie",
-   "found_at": "2026-11-30T08:35:14Z",
-   "source": "aviasales-latest",
-   "id": "KUL-DYU|RT|1",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 18026.0,
-   "ratio": 1.0,
-   "per_km": 1.7363,
-   "dest_name": "Dushanbe",
-   "dest_name_zh": "杜尚别",
-   "country": "TJ",
-   "lat": 38.5597722,
-   "lon": 68.7870384,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "SYD",
    "price": 18310.0,
    "depart": "2027-01-06",
@@ -1173,6 +1140,39 @@
    "country": "AU",
    "lat": -33.8689009,
    "lon": 151.2070914,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "DYU",
+   "price": 20134.0,
+   "depart": "2026-12-10",
+   "return": "2026-12-14",
+   "one_way": false,
+   "trip_class": 1,
+   "transfers": 3,
+   "distance": 5191,
+   "airline": null,
+   "gate": "Aviakassa",
+   "found_at": "2026-12-04T04:29:13Z",
+   "source": "aviasales-latest",
+   "id": "KUL-DYU|RT|1",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 18026.0,
+   "ratio": 1.117,
+   "per_km": 1.9393,
+   "dest_name": "Dushanbe",
+   "dest_name_zh": "杜尚别",
+   "country": "TJ",
+   "lat": 38.5597722,
+   "lon": 68.7870384,
    "visa": {
     "status": "visa",
     "label": "需签证",
