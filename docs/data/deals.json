@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-08T02:25:03.467939+08:00",
+ "updated_at": "2026-12-08T02:39:24.708715+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1163,
-  "routes": 814,
+  "fares_scanned": 1165,
+  "routes": 816,
   "bug": 0,
-  "great": 3,
+  "great": 4,
   "target": 1
  },
  "channels": [
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1163
+   "count": 1165
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -147,6 +147,41 @@
     "status": "free_partial",
     "label": "部分免签",
     "note": "仅富国岛免签 30 天，其他地区需电子签"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "POZ",
+   "price": 2429.0,
+   "depart": "2026-12-23",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 9416,
+   "airline": null,
+   "gate": "Tickets",
+   "found_at": "2026-12-07T18:06:23",
+   "source": "aviasales-latest",
+   "id": "KUL-POZ|OW|0",
+   "type": "fare",
+   "level": "great",
+   "reasons": [
+    "比近期常规价低 44%"
+   ],
+   "baseline": 4333.0,
+   "ratio": 0.561,
+   "per_km": 0.258,
+   "dest_name": "Poznan",
+   "dest_name_zh": "波兹南",
+   "country": "PL",
+   "lat": 52.406374,
+   "lon": 16.9251681,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
   },
@@ -19976,6 +20011,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "CZX",
+   "price": 1763.0,
+   "depart": "2026-12-14",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 3753,
+   "airline": null,
+   "gate": "Tickets",
+   "found_at": "2026-12-07T18:08:52",
+   "source": "aviasales-latest",
+   "id": "KUL-CZX|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1757.0,
+   "ratio": 1.003,
+   "per_km": 0.4698,
+   "dest_name": "Changzhou",
+   "dest_name_zh": "常州",
+   "country": "CN",
+   "lat": 31.811226,
+   "lon": 119.974061,
+   "visa": {
+    "status": "free",
+    "label": "国内",
+    "note": "回国，不需要签证"
+   },
+   "visited": true
+  },
+  {
+   "origin": "KUL",
    "dest": "CGQ",
    "price": 1764.0,
    "depart": "2027-02-04",
@@ -23441,6 +23509,41 @@
   },
   {
    "origin": "KUL",
+   "dest": "POZ",
+   "price": 2429.0,
+   "depart": "2026-12-23",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 9416,
+   "airline": null,
+   "gate": "Tickets",
+   "found_at": "2026-12-07T18:06:23",
+   "source": "aviasales-latest",
+   "id": "KUL-POZ|OW|0",
+   "type": "fare",
+   "level": "great",
+   "reasons": [
+    "比近期常规价低 44%"
+   ],
+   "baseline": 4333.0,
+   "ratio": 0.561,
+   "per_km": 0.258,
+   "dest_name": "Poznan",
+   "dest_name_zh": "波兹南",
+   "country": "PL",
+   "lat": 52.406374,
+   "lon": 16.9251681,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "TGD",
    "price": 2436.0,
    "depart": "2026-12-29",
@@ -26243,72 +26346,6 @@
     "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "DUR",
-   "price": 3690.0,
-   "depart": "2027-02-21",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 2,
-   "distance": 8299,
-   "airline": null,
-   "gate": "Kupi.com",
-   "found_at": "2026-12-05T13:44:43",
-   "source": "aviasales-latest",
-   "id": "KUL-DUR|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 3432.0,
-   "ratio": 1.075,
-   "per_km": 0.4446,
-   "dest_name": "Durban",
-   "dest_name_zh": "德班",
-   "country": "ZA",
-   "lat": -29.857876,
-   "lon": 31.027581,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": true
-  },
-  {
-   "origin": "KUL",
-   "dest": "RVN",
-   "price": 3714.0,
-   "depart": "2026-12-17",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 2,
-   "distance": 9105,
-   "airline": null,
-   "gate": "Kiwi.com",
-   "found_at": "2026-12-07T07:03:01",
-   "source": "aviasales-latest",
-   "id": "KUL-RVN|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 2358.0,
-   "ratio": 1.575,
-   "per_km": 0.4079,
-   "dest_name": "Rovaniemi",
-   "dest_name_zh": "罗瓦涅米",
-   "country": "FI",
-   "lat": 66.559044,
-   "lon": 25.829609,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
   }
  ],
  "trend": {
@@ -26556,6 +26593,64 @@
    [
     "2026-12-08",
     1452.0
+   ]
+  ],
+  "KUL-POZ|OW|0": [
+   [
+    "2026-11-11",
+    3136.0
+   ],
+   [
+    "2026-11-12",
+    3107.0
+   ],
+   [
+    "2026-11-13",
+    3091.0
+   ],
+   [
+    "2026-11-14",
+    3091.0
+   ],
+   [
+    "2026-11-15",
+    3123.0
+   ],
+   [
+    "2026-11-16",
+    3104.0
+   ],
+   [
+    "2026-11-17",
+    4356.0
+   ],
+   [
+    "2026-11-18",
+    4333.0
+   ],
+   [
+    "2026-11-19",
+    4363.0
+   ],
+   [
+    "2026-11-20",
+    4345.0
+   ],
+   [
+    "2026-11-21",
+    4346.0
+   ],
+   [
+    "2026-11-22",
+    4349.0
+   ],
+   [
+    "2026-11-23",
+    4343.0
+   ],
+   [
+    "2026-12-08",
+    2429.0
    ]
   ],
   "KUL-HYD|OW|0": [
