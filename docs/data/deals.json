@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T20:38:46.981197+08:00",
+ "updated_at": "2026-12-07T20:53:09.714566+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -35,7 +35,7 @@
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
-   "ok": true,
+   "ok": false,
    "count": 0
   },
   {
