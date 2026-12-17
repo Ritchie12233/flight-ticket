@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-18T04:28:59.658389+08:00",
+ "updated_at": "2026-12-18T04:43:33.502632+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1171,
-  "routes": 791,
+  "fares_scanned": 1172,
+  "routes": 792,
   "bug": 0,
   "great": 5,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1171
+   "count": 1172
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -24968,6 +24968,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "MMK",
+   "price": 2925.0,
+   "depart": "2027-05-03",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 8888,
+   "airline": null,
+   "gate": "City.Travel",
+   "found_at": "2026-12-17T20:19:10",
+   "source": "aviasales-latest",
+   "id": "KUL-MMK|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 3325.0,
+   "ratio": 0.88,
+   "per_km": 0.3291,
+   "dest_name": "Murmansk",
+   "dest_name_zh": "摩尔曼斯克",
+   "country": "RU",
+   "lat": 68.9733113,
+   "lon": 33.0855849,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天（据报道延至 2027 年底）"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "RMU",
    "price": 2933.0,
    "depart": "2026-12-26",
@@ -26347,39 +26380,6 @@
    "country": "US",
    "lat": 25.7616798,
    "lon": -80.1917902,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "ONT",
-   "price": 3938.0,
-   "depart": "2027-01-22",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 14213,
-   "airline": null,
-   "gate": "Trip.com",
-   "found_at": "2026-12-17T16:20:07",
-   "source": "aviasales-latest",
-   "id": "KUL-ONT|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 3886.0,
-   "ratio": 1.013,
-   "per_km": 0.2771,
-   "dest_name": "Ontario",
-   "dest_name_zh": "安大略",
-   "country": "US",
-   "lat": 34.05,
-   "lon": -117.64,
    "visa": {
     "status": "visa",
     "label": "需签证",
