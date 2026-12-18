@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-18T22:26:21.359325+08:00",
+ "updated_at": "2026-12-18T22:40:52.016173+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1218,
-  "routes": 814,
+  "fares_scanned": 1224,
+  "routes": 816,
   "bug": 0,
   "great": 4,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1218
+   "count": 1224
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -352,39 +352,6 @@
     "note": "落地签 30 天"
    },
    "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "BKI",
-   "price": 4342.0,
-   "depart": "2026-12-18",
-   "return": "2026-12-20",
-   "one_way": false,
-   "trip_class": 1,
-   "transfers": 0,
-   "distance": 1628,
-   "airline": null,
-   "gate": "Kupi.com",
-   "found_at": "2026-12-14T05:10:25Z",
-   "source": "aviasales-latest",
-   "id": "KUL-BKI|RT|1",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 3447.0,
-   "ratio": 1.26,
-   "per_km": 1.3335,
-   "dest_name": "Kota-Kinabalu",
-   "dest_name_zh": "哥打基纳巴卢",
-   "country": "MY",
-   "lat": 5.980408,
-   "lon": 116.0734568,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天"
-   },
-   "visited": true
   },
   {
    "origin": "KUL",
@@ -979,6 +946,39 @@
     "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "BKI",
+   "price": 30285.0,
+   "depart": "2026-12-18",
+   "return": "2026-12-20",
+   "one_way": false,
+   "trip_class": 1,
+   "transfers": 2,
+   "distance": 1628,
+   "airline": null,
+   "gate": "Aviakassa",
+   "found_at": "2026-12-14T05:10:25Z",
+   "source": "aviasales-latest",
+   "id": "KUL-BKI|RT|1",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 3447.0,
+   "ratio": 8.786,
+   "per_km": 9.3013,
+   "dest_name": "Kota-Kinabalu",
+   "dest_name_zh": "哥打基纳巴卢",
+   "country": "MY",
+   "lat": 5.980408,
+   "lon": 116.0734568,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
+   },
+   "visited": true
   }
  ],
  "visa_source": "外交部互免签证协定一览表（2026-05-29）及多家签证机构 2026 年汇总，整理于 2026-11-11；出行前以官方为准",
@@ -17876,7 +17876,7 @@
    "origin": "KUL",
    "dest": "CCJ",
    "price": 1247.0,
-   "depart": "2027-03-30",
+   "depart": "2027-03-28",
    "return": null,
    "one_way": true,
    "trip_class": 0,
@@ -17884,7 +17884,7 @@
    "distance": 2988,
    "airline": null,
    "gate": "Trip.com",
-   "found_at": "2026-12-18T11:49:07",
+   "found_at": "2026-12-18T11:42:54",
    "source": "aviasales-latest",
    "id": "KUL-CCJ|OW|0",
    "type": "fare",
