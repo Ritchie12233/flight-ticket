@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-18T16:20:42.750295+08:00",
+ "updated_at": "2026-12-18T16:35:07.553012+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1203,
-  "routes": 808,
+  "fares_scanned": 1204,
+  "routes": 809,
   "bug": 0,
   "great": 5,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1203
+   "count": 1204
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -6428,6 +6428,39 @@
     "status": "free",
     "label": "免签",
     "note": "免签 30 天"
+   },
+   "visited": true
+  },
+  {
+   "origin": "KUL",
+   "dest": "JJN",
+   "price": 1812.0,
+   "depart": "2027-03-15",
+   "return": "2027-03-20",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": null,
+   "distance": 3009,
+   "airline": "China Southern Airlines (CZ)",
+   "flight_number": 3048,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "id": "KUL-JJN|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1715.0,
+   "ratio": 1.057,
+   "per_km": 0.3011,
+   "dest_name": "Jinjiang",
+   "dest_name_zh": "晋江",
+   "country": "CN",
+   "lat": 24.781681,
+   "lon": 118.552365,
+   "visa": {
+    "status": "free",
+    "label": "国内",
+    "note": "回国，不需要签证"
    },
    "visited": true
   },
