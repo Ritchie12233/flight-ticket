@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-19T02:34:15.718001+08:00",
+ "updated_at": "2026-12-19T02:49:21.607470+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1224,
-  "routes": 819,
+  "fares_scanned": 1225,
+  "routes": 820,
   "bug": 0,
   "great": 2,
   "target": 0
@@ -16,16 +16,16 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1224
+   "count": 1225
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
-   "ok": false,
+   "ok": true,
    "count": 0
   },
   {
    "name": "Secret Flying · 错误票价",
-   "ok": false,
+   "ok": true,
    "count": 0
   },
   {
@@ -18280,7 +18280,7 @@
   {
    "origin": "KUL",
    "dest": "VVO",
-   "price": 1373.0,
+   "price": 1376.0,
    "depart": "2026-12-28",
    "return": null,
    "one_way": true,
@@ -18289,15 +18289,15 @@
    "distance": 5423,
    "airline": null,
    "gate": "Kupi.com",
-   "found_at": "2026-12-18T14:38:23",
+   "found_at": "2026-12-18T18:14:00",
    "source": "aviasales-latest",
    "id": "KUL-VVO|OW|0",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 1442.0,
-   "ratio": 0.952,
-   "per_km": 0.2532,
+   "ratio": 0.955,
+   "per_km": 0.2537,
    "dest_name": "Vladivostok",
    "dest_name_zh": "海参崴",
    "country": "RU",
@@ -23099,39 +23099,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "POZ",
-   "price": 2336.0,
-   "depart": "2026-12-23",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 2,
-   "distance": 9416,
-   "airline": null,
-   "gate": "eSky",
-   "found_at": "2026-12-15T18:17:37",
-   "source": "aviasales-latest",
-   "id": "KUL-POZ|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 3091.0,
-   "ratio": 0.756,
-   "per_km": 0.2481,
-   "dest_name": "Poznan",
-   "dest_name_zh": "波兹南",
-   "country": "PL",
-   "lat": 52.406374,
-   "lon": 16.9251681,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "BUS",
    "price": 2344.0,
    "depart": "2027-02-17",
@@ -24806,6 +24773,39 @@
    "country": "FI",
    "lat": 66.559044,
    "lon": 25.829609,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "POZ",
+   "price": 2761.0,
+   "depart": "2026-12-23",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 9416,
+   "airline": null,
+   "gate": "Gotogate",
+   "found_at": "2026-12-18T18:23:57",
+   "source": "aviasales-latest",
+   "id": "KUL-POZ|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 3091.0,
+   "ratio": 0.893,
+   "per_km": 0.2932,
+   "dest_name": "Poznan",
+   "dest_name_zh": "波兹南",
+   "country": "PL",
+   "lat": 52.406374,
+   "lon": 16.9251681,
    "visa": {
     "status": "visa",
     "label": "需签证",
