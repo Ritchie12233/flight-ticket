@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-18T14:38:48.165832+08:00",
+ "updated_at": "2026-12-18T14:53:19.891392+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1197,
-  "routes": 805,
+  "fares_scanned": 1198,
+  "routes": 806,
   "bug": 0,
   "great": 5,
   "target": 0
@@ -16,16 +16,16 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1197
+   "count": 1198
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
-   "ok": true,
+   "ok": false,
    "count": 0
   },
   {
    "name": "Secret Flying · 错误票价",
-   "ok": true,
+   "ok": false,
    "count": 0
   },
   {
@@ -11982,6 +11982,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "KUT",
+   "price": 6583.0,
+   "depart": "2026-12-24",
+   "return": "2027-01-03",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 7294,
+   "airline": null,
+   "gate": "Vayama",
+   "found_at": "2026-12-18T06:32:01",
+   "source": "aviasales-latest",
+   "id": "KUL-KUT|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 5462.0,
+   "ratio": 1.205,
+   "per_km": 0.4513,
+   "dest_name": "Kutaisi",
+   "dest_name_zh": "库塔伊西",
+   "country": "GE",
+   "lat": 42.2662428,
+   "lon": 42.7180019,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 90 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "GRV",
    "price": 6637.0,
    "depart": "2027-03-14",
@@ -20773,8 +20806,8 @@
   {
    "origin": "KUL",
    "dest": "UBN",
-   "price": 2007.0,
-   "depart": "2026-12-25",
+   "price": 2014.0,
+   "depart": "2026-12-26",
    "return": null,
    "one_way": true,
    "trip_class": 0,
@@ -20782,15 +20815,15 @@
    "distance": 5015,
    "airline": null,
    "gate": "Trip.com",
-   "found_at": "2026-12-15T01:16:30",
+   "found_at": "2026-12-16T03:38:10",
    "source": "aviasales-latest",
    "id": "KUL-UBN|OW|0",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 2000.0,
-   "ratio": 1.004,
-   "per_km": 0.4002,
+   "ratio": 1.007,
+   "per_km": 0.4016,
    "dest_name": "Ulaanbaatar",
    "dest_name_zh": "乌兰巴托",
    "country": "MN",
