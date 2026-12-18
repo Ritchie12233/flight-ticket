@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-18T13:25:54.856215+08:00",
+ "updated_at": "2026-12-18T13:40:23.624088+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1193,
-  "routes": 802,
+  "fares_scanned": 1194,
+  "routes": 803,
   "bug": 0,
   "great": 5,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1193
+   "count": 1194
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -35,7 +35,7 @@
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
-   "ok": false,
+   "ok": true,
    "count": 0
   },
   {
@@ -25594,6 +25594,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "BHH",
+   "price": 3213.0,
+   "depart": "2027-01-22",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 3,
+   "distance": 6681,
+   "airline": null,
+   "gate": "Vayama",
+   "found_at": "2026-12-18T05:22:49",
+   "source": "aviasales-latest",
+   "id": "KUL-BHH|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": null,
+   "ratio": null,
+   "per_km": 0.4809,
+   "dest_name": "Bisha",
+   "dest_name_zh": "Bisha",
+   "country": "SA",
+   "lat": 19.9763524,
+   "lon": 42.5901672,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签 / 电子签"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "EBB",
    "price": 3217.0,
    "depart": "2027-01-20",
@@ -26383,39 +26416,6 @@
     "status": "free",
     "label": "免签",
     "note": "免签 30 天"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "SVJ",
-   "price": 3759.0,
-   "depart": "2026-12-27",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 3,
-   "distance": 9600,
-   "airline": null,
-   "gate": "Flightnetwork",
-   "found_at": "2026-12-17T04:10:24",
-   "source": "aviasales-latest",
-   "id": "KUL-SVJ|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 4658.0,
-   "ratio": 0.807,
-   "per_km": 0.3916,
-   "dest_name": "Svolvaer",
-   "dest_name_zh": "斯沃尔韦尔",
-   "country": "NO",
-   "lat": 68.24498,
-   "lon": 14.667774,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
   }
