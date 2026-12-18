@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-18T22:40:52.016173+08:00",
+ "updated_at": "2026-12-18T22:55:18.093322+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1224,
-  "routes": 816,
+  "fares_scanned": 1225,
+  "routes": 817,
   "bug": 0,
   "great": 4,
   "target": 0
@@ -16,16 +16,16 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1224
+   "count": 1225
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
-   "ok": true,
+   "ok": false,
    "count": 0
   },
   {
    "name": "Secret Flying · 错误票价",
-   "ok": true,
+   "ok": false,
    "count": 0
   },
   {
@@ -8599,6 +8599,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "OKA",
+   "price": 3677.0,
+   "depart": "2027-04-01",
+   "return": "2027-04-04",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": null,
+   "distance": 3772,
+   "airline": "AirAsia (AK)",
+   "flight_number": 138,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "id": "KUL-OKA|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 3026.0,
+   "ratio": 1.215,
+   "per_km": 0.4874,
+   "dest_name": "Okinawa",
+   "dest_name_zh": "冲绳",
+   "country": "JP",
+   "lat": 26.1201911,
+   "lon": 127.7025012,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "DRW",
    "price": 3717.0,
    "depart": "2027-08-01",
@@ -8863,6 +8896,40 @@
   },
   {
    "origin": "KUL",
+   "dest": "MUC",
+   "price": 3873.0,
+   "depart": "2027-01-24",
+   "return": "2027-02-14",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 9756,
+   "airline": "Etihad Airways (EY)",
+   "flight_number": 489,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "gate": "Mytrip.com",
+   "id": "KUL-MUC|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 4093.0,
+   "ratio": 0.946,
+   "per_km": 0.1985,
+   "dest_name": "Munich",
+   "dest_name_zh": "慕尼黑",
+   "country": "DE",
+   "lat": 48.1391265,
+   "lon": 11.5801863,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "WKJ",
    "price": 3876.0,
    "depart": "2027-04-18",
@@ -8887,39 +8954,6 @@
    "country": "JP",
    "lat": 45.39943,
    "lon": 141.7974,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "MUC",
-   "price": 3881.0,
-   "depart": "2027-01-24",
-   "return": "2027-02-19",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 9771,
-   "airline": null,
-   "gate": "Mytrip.com",
-   "found_at": "2026-12-14T10:25:01",
-   "source": "aviasales-latest",
-   "id": "KUL-MUC|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 4093.0,
-   "ratio": 0.948,
-   "per_km": 0.1986,
-   "dest_name": "Munich",
-   "dest_name_zh": "慕尼黑",
-   "country": "DE",
-   "lat": 48.1391265,
-   "lon": 11.5801863,
    "visa": {
     "status": "visa",
     "label": "需签证",
