@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T00:23:29.944733+08:00",
+ "updated_at": "2026-12-19T00:38:18.583052+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -20,12 +20,12 @@
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
-   "ok": true,
+   "ok": false,
    "count": 0
   },
   {
    "name": "Secret Flying · 错误票价",
-   "ok": true,
+   "ok": false,
    "count": 0
   },
   {
@@ -21261,7 +21261,7 @@
    "distance": 10318,
    "airline": null,
    "gate": "Kiwi.com",
-   "found_at": "2026-12-18T15:56:48",
+   "found_at": "2026-12-18T16:08:46",
    "source": "aviasales-latest",
    "id": "KUL-MRS|OW|0",
    "type": "fare",
@@ -24322,6 +24322,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "RAK",
+   "price": 2658.0,
+   "depart": "2027-01-30",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 11696,
+   "airline": null,
+   "gate": "Kupi.com",
+   "found_at": "2026-12-18T16:12:10",
+   "source": "aviasales-latest",
+   "id": "KUL-RAK|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 2691.0,
+   "ratio": 0.988,
+   "per_km": 0.2273,
+   "dest_name": "Marrakech",
+   "dest_name_zh": "马拉喀什",
+   "country": "MA",
+   "lat": 31.6294723,
+   "lon": -7.9810845,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 90 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "IWA",
    "price": 2678.0,
    "depart": "2026-12-30",
@@ -24482,39 +24515,6 @@
     "status": "visa",
     "label": "需签证",
     "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "RAK",
-   "price": 2692.0,
-   "depart": "2027-01-30",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 2,
-   "distance": 11696,
-   "airline": null,
-   "gate": "Kupi.com",
-   "found_at": "2026-12-14T13:36:47",
-   "source": "aviasales-latest",
-   "id": "KUL-RAK|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 2691.0,
-   "ratio": 1.0,
-   "per_km": 0.2302,
-   "dest_name": "Marrakech",
-   "dest_name_zh": "马拉喀什",
-   "country": "MA",
-   "lat": 31.6294723,
-   "lon": -7.9810845,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 90 天"
    },
    "visited": false
   },
