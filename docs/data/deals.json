@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T01:51:02.515040+08:00",
+ "updated_at": "2026-12-19T02:05:29.057132+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -517,7 +517,7 @@
   {
    "origin": "KUL",
    "dest": "TAS",
-   "price": 8055.0,
+   "price": 8056.0,
    "depart": "2027-01-18",
    "return": "2027-01-22",
    "one_way": false,
@@ -534,7 +534,7 @@
    "reasons": [],
    "baseline": 12300.0,
    "ratio": 0.655,
-   "per_km": 0.7501,
+   "per_km": 0.7502,
    "dest_name": "Tashkent",
    "dest_name_zh": "塔什干",
    "country": "UZ",
@@ -682,7 +682,7 @@
   {
    "origin": "KUL",
    "dest": "AMS",
-   "price": 12882.0,
+   "price": 12883.0,
    "depart": "2027-06-06",
    "return": "2027-06-21",
    "one_way": false,
