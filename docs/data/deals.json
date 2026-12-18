@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T03:47:12.392222+08:00",
+ "updated_at": "2026-12-19T04:01:39.536288+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -30,8 +30,8 @@
   },
   {
    "name": "Google 新闻 · KL 错误票价",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "count": 0
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
@@ -79,12 +79,7 @@
     "label": "落地签/电子签",
     "note": "落地签 30 天"
    },
-   "visited": false,
-   "back": {
-    "price": 419.0,
-    "depart": "2027-02-19"
-   },
-   "rt_ref": 828.0
+   "visited": false
   },
   {
    "origin": "KUL",
@@ -911,25 +906,24 @@
    "current": {
     "origin": "KUL",
     "dest": "CTU",
-    "price": 1510.0,
+    "price": 1497.0,
     "depart": "2027-03-25",
     "return": "2027-04-03",
     "one_way": false,
     "trip_class": 0,
     "transfers": 1,
-    "distance": 3061,
-    "airline": "China Southern Airlines (CZ)",
-    "flight_number": 3048,
-    "found_at": null,
-    "source": "aviasales-cheap",
-    "gate": "Mytrip.com",
+    "distance": 3102,
+    "airline": null,
+    "gate": "OneTwoTrip",
+    "found_at": "2026-12-18T19:36:25",
+    "source": "aviasales-latest",
     "id": "KUL-CTU|RT|0",
     "type": "fare",
     "level": "normal",
     "reasons": [],
     "baseline": 1586.0,
-    "ratio": 0.952,
-    "per_km": 0.2467,
+    "ratio": 0.944,
+    "per_km": 0.2413,
     "dest_name": "Chengdu",
     "dest_name_zh": "成都",
     "country": "CN",
@@ -1131,7 +1125,7 @@
     ],
     [
      "2026-12-19",
-     1510.0
+     1497.0
     ]
    ]
   },
@@ -1690,12 +1684,7 @@
      "label": "落地签/电子签",
      "note": "落地签 30 天"
     },
-    "visited": false,
-    "back": {
-     "price": 419.0,
-     "depart": "2027-02-19"
-    },
-    "rt_ref": 828.0
+    "visited": false
    },
    "target_ow": 391,
    "trend": [
@@ -5721,6 +5710,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "CTU",
+   "price": 1497.0,
+   "depart": "2027-03-25",
+   "return": "2027-04-03",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 3102,
+   "airline": null,
+   "gate": "OneTwoTrip",
+   "found_at": "2026-12-18T19:36:25",
+   "source": "aviasales-latest",
+   "id": "KUL-CTU|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1586.0,
+   "ratio": 0.944,
+   "per_km": 0.2413,
+   "dest_name": "Chengdu",
+   "dest_name_zh": "成都",
+   "country": "CN",
+   "lat": 30.572815,
+   "lon": 104.066801,
+   "visa": {
+    "status": "free",
+    "label": "国内",
+    "note": "回国，不需要签证"
+   },
+   "visited": true
+  },
+  {
+   "origin": "KUL",
    "dest": "PER",
    "price": 1499.0,
    "depart": "2027-03-02",
@@ -5782,40 +5804,6 @@
     "status": "free",
     "label": "免签",
     "note": "免签 14 天（试行，限指定机场入境）"
-   },
-   "visited": true
-  },
-  {
-   "origin": "KUL",
-   "dest": "CTU",
-   "price": 1510.0,
-   "depart": "2027-03-25",
-   "return": "2027-04-03",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 3061,
-   "airline": "China Southern Airlines (CZ)",
-   "flight_number": 3048,
-   "found_at": null,
-   "source": "aviasales-cheap",
-   "gate": "Mytrip.com",
-   "id": "KUL-CTU|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 1586.0,
-   "ratio": 0.952,
-   "per_km": 0.2467,
-   "dest_name": "Chengdu",
-   "dest_name_zh": "成都",
-   "country": "CN",
-   "lat": 30.572815,
-   "lon": 104.066801,
-   "visa": {
-    "status": "free",
-    "label": "国内",
-    "note": "回国，不需要签证"
    },
    "visited": true
   },
@@ -13709,12 +13697,7 @@
     "label": "落地签/电子签",
     "note": "落地签 30 天"
    },
-   "visited": false,
-   "back": {
-    "price": 419.0,
-    "depart": "2027-02-19"
-   },
-   "rt_ref": 828.0
+   "visited": false
   },
   {
    "origin": "KUL",
