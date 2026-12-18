@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-19T02:19:48.162113+08:00",
+ "updated_at": "2026-12-19T02:34:15.718001+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1223,
+  "fares_scanned": 1224,
   "routes": 819,
   "bug": 0,
   "great": 2,
@@ -16,16 +16,16 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1223
+   "count": 1224
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
-   "ok": true,
+   "ok": false,
    "count": 0
   },
   {
    "name": "Secret Flying · 错误票价",
-   "ok": true,
+   "ok": false,
    "count": 0
   },
   {
@@ -6166,6 +6166,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "TJQ",
+   "price": 1719.0,
+   "depart": "2027-02-11",
+   "return": "2027-02-16",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 900,
+   "airline": null,
+   "gate": "Kupi.com",
+   "found_at": "2026-12-18T18:05:54",
+   "source": "aviasales-latest",
+   "id": "KUL-TJQ|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1602.0,
+   "ratio": 1.073,
+   "per_km": 0.955,
+   "dest_name": "Tanjung Pandan",
+   "dest_name_zh": "丹戎沙利隆",
+   "country": "ID",
+   "lat": -2.75,
+   "lon": 107.65,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签 30 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "KLO",
    "price": 1731.0,
    "depart": "2027-02-06",
@@ -6196,39 +6229,6 @@
     "note": "免签 14 天（试行，限指定机场入境）"
    },
    "visited": true
-  },
-  {
-   "origin": "KUL",
-   "dest": "TJQ",
-   "price": 1734.0,
-   "depart": "2027-02-11",
-   "return": "2027-02-16",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": null,
-   "distance": 932,
-   "airline": "AirAsia (AK)",
-   "flight_number": 380,
-   "found_at": null,
-   "source": "aviasales-cheap",
-   "id": "KUL-TJQ|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 1602.0,
-   "ratio": 1.082,
-   "per_km": 0.9306,
-   "dest_name": "Tanjung Pandan",
-   "dest_name_zh": "丹戎沙利隆",
-   "country": "ID",
-   "lat": -2.75,
-   "lon": 107.65,
-   "visa": {
-    "status": "easy",
-    "label": "落地签/电子签",
-    "note": "落地签 30 天"
-   },
-   "visited": false
   },
   {
    "origin": "KUL",
