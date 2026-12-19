@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T04:57:13.623840+08:00",
+ "updated_at": "2026-12-20T05:11:35.588419+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -14317,7 +14317,7 @@
    "origin": "KUL",
    "dest": "NHA",
    "price": 488.0,
-   "depart": "2027-01-02",
+   "depart": "2027-01-04",
    "return": null,
    "one_way": true,
    "trip_class": 0,
@@ -14325,7 +14325,7 @@
    "distance": 1319,
    "airline": null,
    "gate": "Kiwi.com",
-   "found_at": "2026-12-19T03:24:40",
+   "found_at": "2026-12-19T03:22:49",
    "source": "aviasales-latest",
    "id": "KUL-NHA|OW|0",
    "type": "fare",
