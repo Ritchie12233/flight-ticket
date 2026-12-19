@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-19T23:09:09.761312+08:00",
+ "updated_at": "2026-12-19T23:23:37.372305+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1215,
+  "fares_scanned": 1214,
   "routes": 818,
   "bug": 0,
   "great": 5,
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1215
+   "count": 1214
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -10627,40 +10627,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "ATQ",
-   "price": 4976.0,
-   "depart": "2026-12-19",
-   "return": "2027-01-15",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 2,
-   "distance": 4231,
-   "airline": "Air India (AI)",
-   "flight_number": 2387,
-   "found_at": null,
-   "source": "aviasales-cheap",
-   "gate": "Flightnetwork",
-   "id": "KUL-ATQ|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 2186.0,
-   "ratio": 2.276,
-   "per_km": 0.588,
-   "dest_name": "Amritsar",
-   "dest_name_zh": "阿姆利则",
-   "country": "IN",
-   "lat": 31.6339793,
-   "lon": 74.8722642,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "GVA",
    "price": 4983.0,
    "depart": "2026-12-21",
@@ -10686,6 +10652,39 @@
    "country": "CH",
    "lat": 46.1983922,
    "lon": 6.1422961,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "ATQ",
+   "price": 4984.0,
+   "depart": "2026-12-19",
+   "return": "2027-01-15",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 4275,
+   "airline": null,
+   "gate": "Flightnetwork",
+   "found_at": "2026-12-18T18:51:42",
+   "source": "aviasales-latest",
+   "id": "KUL-ATQ|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 2186.0,
+   "ratio": 2.279,
+   "per_km": 0.5829,
+   "dest_name": "Amritsar",
+   "dest_name_zh": "阿姆利则",
+   "country": "IN",
+   "lat": 31.6339793,
+   "lon": 74.8722642,
    "visa": {
     "status": "visa",
     "label": "需签证",
