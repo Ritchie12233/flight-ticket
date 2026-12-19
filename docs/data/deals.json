@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-20T05:55:02.360607+08:00",
+ "updated_at": "2026-12-20T06:09:21.541412+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1185,
-  "routes": 797,
+  "fares_scanned": 1186,
+  "routes": 798,
   "bug": 0,
-  "great": 5,
+  "great": 6,
   "target": 0
  },
  "channels": [
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1185
+   "count": 1186
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -187,6 +187,41 @@
   }
  ],
  "hot_business": [
+  {
+   "origin": "KUL",
+   "dest": "JED",
+   "price": 4915.0,
+   "depart": "2027-01-02",
+   "return": null,
+   "one_way": true,
+   "trip_class": 1,
+   "transfers": 0,
+   "distance": 7064,
+   "airline": null,
+   "gate": "Trip.com",
+   "found_at": "2026-12-19T22:04:28Z",
+   "source": "aviasales-latest",
+   "id": "KUL-JED|OW|1",
+   "type": "fare",
+   "level": "great",
+   "reasons": [
+    "比近期常规价低 38%"
+   ],
+   "baseline": 7866.0,
+   "ratio": 0.625,
+   "per_km": 0.6958,
+   "dest_name": "Jeddah",
+   "dest_name_zh": "吉达",
+   "country": "SA",
+   "lat": 21.485811,
+   "lon": 39.1925048,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签 / 电子签"
+   },
+   "visited": false
+  },
   {
    "origin": "KUL",
    "dest": "SYD",
@@ -13159,8 +13194,8 @@
   {
    "origin": "KUL",
    "dest": "JHB",
-   "price": 129.0,
-   "depart": "2027-01-20",
+   "price": 140.0,
+   "depart": "2027-02-28",
    "return": null,
    "one_way": true,
    "trip_class": 0,
@@ -13168,15 +13203,15 @@
    "distance": 251,
    "airline": null,
    "gate": "Kiwi.com",
-   "found_at": "2026-12-19T05:20:31",
+   "found_at": "2026-12-19T14:35:05",
    "source": "aviasales-latest",
    "id": "KUL-JHB|OW|0",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 136.0,
-   "ratio": 0.949,
-   "per_km": 0.5139,
+   "ratio": 1.029,
+   "per_km": 0.5578,
    "dest_name": "Johor Bahru",
    "dest_name_zh": "新山",
    "country": "MY",
@@ -26199,6 +26234,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "NOZ",
+   "price": 3976.0,
+   "depart": "2027-08-01",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 5823,
+   "airline": null,
+   "gate": "Kupi.com",
+   "found_at": "2026-12-19T21:49:50",
+   "source": "aviasales-latest",
+   "id": "KUL-NOZ|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 3234.0,
+   "ratio": 1.229,
+   "per_km": 0.6828,
+   "dest_name": "Novokuznetsk",
+   "dest_name_zh": "新库兹涅茨克",
+   "country": "RU",
+   "lat": 53.7595935,
+   "lon": 87.1215705,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天（据报道延至 2027 年底）"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "NYM",
    "price": 3981.0,
    "depart": "2027-01-19",
@@ -26293,39 +26361,6 @@
     "status": "easy",
     "label": "落地签/电子签",
     "note": "落地签"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "CUN",
-   "price": 4171.0,
-   "depart": "2027-02-03",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 4,
-   "distance": 17208,
-   "airline": null,
-   "gate": "Trip.com",
-   "found_at": "2026-12-18T02:38:55",
-   "source": "aviasales-latest",
-   "id": "KUL-CUN|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 4636.0,
-   "ratio": 0.9,
-   "per_km": 0.2424,
-   "dest_name": "Cancun",
-   "dest_name_zh": "坎昆",
-   "country": "MX",
-   "lat": 21.161908,
-   "lon": -86.8515279,
-   "visa": {
-    "status": "conditional",
-    "label": "有条件免签",
-    "note": "持有效美/加/日/英/申根签证可免签"
    },
    "visited": false
   }
@@ -26561,6 +26596,32 @@
    [
     "2026-12-20",
     2206.0
+   ]
+  ],
+  "KUL-JED|OW|1": [
+   [
+    "2026-11-20",
+    5012.0
+   ],
+   [
+    "2026-12-16",
+    7863.0
+   ],
+   [
+    "2026-12-17",
+    7866.0
+   ],
+   [
+    "2026-12-18",
+    7866.0
+   ],
+   [
+    "2026-12-19",
+    7866.0
+   ],
+   [
+    "2026-12-20",
+    4915.0
    ]
   ],
   "KUL-SYD|RT|1": [
