@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T20:58:23.459924+08:00",
+ "updated_at": "2026-12-19T21:12:50.888128+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -199,7 +199,7 @@
    "distance": 6585,
    "airline": null,
    "gate": "Trip.com",
-   "found_at": "2026-12-19T07:53:16Z",
+   "found_at": "2026-12-19T12:51:05Z",
    "source": "aviasales-latest",
    "id": "KUL-SYD|RT|1",
    "type": "fare",
@@ -830,7 +830,7 @@
    "distance": 6585,
    "airline": null,
    "gate": "Trip.com",
-   "found_at": "2026-12-19T07:53:16Z",
+   "found_at": "2026-12-19T12:51:05Z",
    "source": "aviasales-latest",
    "id": "KUL-SYD|RT|1",
    "type": "fare",
