@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T06:23:41.049057+08:00",
+ "updated_at": "2026-12-20T06:38:12.766499+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -30,12 +30,12 @@
   },
   {
    "name": "Google 新闻 · KL 错误票价",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "count": 0
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
-   "ok": true,
+   "ok": false,
    "count": 0
   },
   {
@@ -18968,6 +18968,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "SOQ",
+   "price": 1673.0,
+   "depart": "2026-12-27",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 3313,
+   "airline": null,
+   "gate": "Trip.com",
+   "found_at": "2026-12-19T22:02:39",
+   "source": "aviasales-latest",
+   "id": "KUL-SOQ|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1710.0,
+   "ratio": 0.978,
+   "per_km": 0.505,
+   "dest_name": "Sorong",
+   "dest_name_zh": "索龙",
+   "country": "ID",
+   "lat": -0.8761629,
+   "lon": 131.255828,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签 30 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "CGD",
    "price": 1678.0,
    "depart": "2026-12-26",
@@ -18998,39 +19031,6 @@
     "note": "回国，不需要签证"
    },
    "visited": true
-  },
-  {
-   "origin": "KUL",
-   "dest": "SOQ",
-   "price": 1706.0,
-   "depart": "2027-01-13",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 3313,
-   "airline": null,
-   "gate": "Trip.com",
-   "found_at": "2026-12-19T18:21:00",
-   "source": "aviasales-latest",
-   "id": "KUL-SOQ|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 1710.0,
-   "ratio": 0.998,
-   "per_km": 0.5149,
-   "dest_name": "Sorong",
-   "dest_name_zh": "索龙",
-   "country": "ID",
-   "lat": -0.8761629,
-   "lon": 131.255828,
-   "visa": {
-    "status": "easy",
-    "label": "落地签/电子签",
-    "note": "落地签 30 天"
-   },
-   "visited": false
   },
   {
    "origin": "KUL",
@@ -19596,8 +19596,8 @@
   {
    "origin": "KUL",
    "dest": "BSZ",
-   "price": 1826.0,
-   "depart": "2027-03-01",
+   "price": 1834.0,
+   "depart": "2027-02-19",
    "return": null,
    "one_way": true,
    "trip_class": 0,
@@ -19605,15 +19605,15 @@
    "distance": 5227,
    "airline": null,
    "gate": "Mytrip.com",
-   "found_at": "2026-12-15T15:24:26",
+   "found_at": "2026-12-17T09:26:22",
    "source": "aviasales-latest",
    "id": "KUL-BSZ|OW|0",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 1833.0,
-   "ratio": 0.996,
-   "per_km": 0.3493,
+   "ratio": 1.001,
+   "per_km": 0.3509,
    "dest_name": "Bishkek",
    "dest_name_zh": "比什凯克",
    "country": "KG",
