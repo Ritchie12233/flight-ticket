@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-19T11:49:07.117258+08:00",
+ "updated_at": "2026-12-19T12:03:31.276254+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1213,
-  "routes": 813,
+  "fares_scanned": 1214,
+  "routes": 814,
   "bug": 0,
-  "great": 3,
+  "great": 4,
   "target": 0
  },
  "channels": [
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1213
+   "count": 1214
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -45,6 +45,41 @@
   }
  ],
  "hot": [
+  {
+   "origin": "KUL",
+   "dest": "CGQ",
+   "price": 914.0,
+   "depart": "2027-01-08",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 5126,
+   "airline": null,
+   "gate": "Mytrip.com",
+   "found_at": "2026-12-19T03:39:32",
+   "source": "aviasales-latest",
+   "id": "KUL-CGQ|OW|0",
+   "type": "fare",
+   "level": "great",
+   "reasons": [
+    "比近期常规价低 36%"
+   ],
+   "baseline": 1438.0,
+   "ratio": 0.635,
+   "per_km": 0.1783,
+   "dest_name": "Changchun",
+   "dest_name_zh": "长春",
+   "country": "CN",
+   "lat": 43.817071,
+   "lon": 125.323544,
+   "visa": {
+    "status": "free",
+    "label": "国内",
+    "note": "回国，不需要签证"
+   },
+   "visited": true
+  },
   {
    "origin": "KUL",
    "dest": "JKT",
@@ -284,6 +319,39 @@
     "note": "免签 30 天"
    },
    "visited": true
+  },
+  {
+   "origin": "KUL",
+   "dest": "HKT",
+   "price": 3199.0,
+   "depart": "2027-01-27",
+   "return": "2027-02-02",
+   "one_way": false,
+   "trip_class": 1,
+   "transfers": 0,
+   "distance": 703,
+   "airline": null,
+   "gate": "Trip.com",
+   "found_at": "2026-12-19T03:22:28Z",
+   "source": "aviasales-latest",
+   "id": "KUL-HKT|RT|1",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 3473.0,
+   "ratio": 0.921,
+   "per_km": 2.2752,
+   "dest_name": "Phuket",
+   "dest_name_zh": "普吉岛",
+   "country": "TH",
+   "lat": 7.9519331,
+   "lon": 98.3380884,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 60 天"
+   },
+   "visited": false
   },
   {
    "origin": "KUL",
@@ -16391,6 +16459,41 @@
   },
   {
    "origin": "KUL",
+   "dest": "CGQ",
+   "price": 914.0,
+   "depart": "2027-01-08",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 5126,
+   "airline": null,
+   "gate": "Mytrip.com",
+   "found_at": "2026-12-19T03:39:32",
+   "source": "aviasales-latest",
+   "id": "KUL-CGQ|OW|0",
+   "type": "fare",
+   "level": "great",
+   "reasons": [
+    "比近期常规价低 36%"
+   ],
+   "baseline": 1438.0,
+   "ratio": 0.635,
+   "per_km": 0.1783,
+   "dest_name": "Changchun",
+   "dest_name_zh": "长春",
+   "country": "CN",
+   "lat": 43.817071,
+   "lon": 125.323544,
+   "visa": {
+    "status": "free",
+    "label": "国内",
+    "note": "回国，不需要签证"
+   },
+   "visited": true
+  },
+  {
+   "origin": "KUL",
    "dest": "TAO",
    "price": 920.0,
    "depart": "2027-01-13",
@@ -16556,39 +16659,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "CGQ",
-   "price": 949.0,
-   "depart": "2027-01-08",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 5126,
-   "airline": null,
-   "gate": "Trip.com",
-   "found_at": "2026-12-18T16:27:08",
-   "source": "aviasales-latest",
-   "id": "KUL-CGQ|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 1438.0,
-   "ratio": 0.66,
-   "per_km": 0.1851,
-   "dest_name": "Changchun",
-   "dest_name_zh": "长春",
-   "country": "CN",
-   "lat": 43.817071,
-   "lon": 125.323544,
-   "visa": {
-    "status": "free",
-    "label": "国内",
-    "note": "回国，不需要签证"
-   },
-   "visited": true
-  },
-  {
-   "origin": "KUL",
    "dest": "HUI",
    "price": 949.0,
    "depart": "2026-12-27",
@@ -16722,7 +16792,7 @@
   {
    "origin": "KUL",
    "dest": "SHE",
-   "price": 968.0,
+   "price": 976.0,
    "depart": "2027-01-22",
    "return": null,
    "one_way": true,
@@ -16730,16 +16800,16 @@
    "transfers": 1,
    "distance": 4857,
    "airline": null,
-   "gate": "Tickets",
-   "found_at": "2026-12-17T11:10:30",
+   "gate": "Kiwi.com",
+   "found_at": "2026-12-19T03:40:07",
    "source": "aviasales-latest",
    "id": "KUL-SHE|OW|0",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 1182.0,
-   "ratio": 0.819,
-   "per_km": 0.1993,
+   "ratio": 0.826,
+   "per_km": 0.2009,
    "dest_name": "Shenyang",
    "dest_name_zh": "沈阳",
    "country": "CN",
@@ -20880,7 +20950,7 @@
   {
    "origin": "KUL",
    "dest": "UBN",
-   "price": 2014.0,
+   "price": 2010.0,
    "depart": "2026-12-26",
    "return": null,
    "one_way": true,
@@ -20889,15 +20959,15 @@
    "distance": 5015,
    "airline": null,
    "gate": "Trip.com",
-   "found_at": "2026-12-16T03:38:10",
+   "found_at": "2026-12-19T03:40:16",
    "source": "aviasales-latest",
    "id": "KUL-UBN|OW|0",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 2000.0,
-   "ratio": 1.007,
-   "per_km": 0.4016,
+   "ratio": 1.005,
+   "per_km": 0.4008,
    "dest_name": "Ulaanbaatar",
    "dest_name_zh": "乌兰巴托",
    "country": "MN",
@@ -21369,6 +21439,39 @@
     "status": "free",
     "label": "免签",
     "note": "免签 30 天（据报道延至 2027 年底）"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "BEG",
+   "price": 2081.0,
+   "depart": "2027-02-14",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 9113,
+   "airline": null,
+   "gate": "Aviakassa",
+   "found_at": "2026-12-19T03:40:04",
+   "source": "aviasales-latest",
+   "id": "KUL-BEG|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 2046.0,
+   "ratio": 1.017,
+   "per_km": 0.2284,
+   "dest_name": "Belgrade",
+   "dest_name_zh": "贝尔格莱德",
+   "country": "RS",
+   "lat": 44.786568,
+   "lon": 20.4489216,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
    },
    "visited": false
   },
@@ -22095,39 +22198,6 @@
     "status": "free",
     "label": "免签",
     "note": "免签 90 天"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "BEG",
-   "price": 2204.0,
-   "depart": "2027-02-27",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 2,
-   "distance": 9113,
-   "airline": null,
-   "gate": "Vayama",
-   "found_at": "2026-12-18T22:53:40",
-   "source": "aviasales-latest",
-   "id": "KUL-BEG|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 2046.0,
-   "ratio": 1.077,
-   "per_km": 0.2419,
-   "dest_name": "Belgrade",
-   "dest_name_zh": "贝尔格莱德",
-   "country": "RS",
-   "lat": 44.786568,
-   "lon": 20.4489216,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天"
    },
    "visited": false
   },
@@ -26526,6 +26596,132 @@
   }
  ],
  "trend": {
+  "KUL-CGQ|OW|0": [
+   [
+    "2026-11-11",
+    1339.0
+   ],
+   [
+    "2026-11-12",
+    1327.0
+   ],
+   [
+    "2026-11-13",
+    1320.0
+   ],
+   [
+    "2026-11-14",
+    1320.0
+   ],
+   [
+    "2026-11-15",
+    1755.0
+   ],
+   [
+    "2026-11-16",
+    1744.0
+   ],
+   [
+    "2026-11-17",
+    1650.0
+   ],
+   [
+    "2026-11-18",
+    1642.0
+   ],
+   [
+    "2026-11-19",
+    1653.0
+   ],
+   [
+    "2026-11-20",
+    1538.0
+   ],
+   [
+    "2026-11-21",
+    1538.0
+   ],
+   [
+    "2026-11-22",
+    1539.0
+   ],
+   [
+    "2026-11-23",
+    924.0
+   ],
+   [
+    "2026-11-24",
+    925.0
+   ],
+   [
+    "2026-11-25",
+    927.0
+   ],
+   [
+    "2026-11-26",
+    927.0
+   ],
+   [
+    "2026-11-27",
+    921.0
+   ],
+   [
+    "2026-11-28",
+    921.0
+   ],
+   [
+    "2026-11-29",
+    921.0
+   ],
+   [
+    "2026-11-30",
+    927.0
+   ],
+   [
+    "2026-12-01",
+    1303.0
+   ],
+   [
+    "2026-12-02",
+    1312.0
+   ],
+   [
+    "2026-12-03",
+    1306.0
+   ],
+   [
+    "2026-12-07",
+    1758.0
+   ],
+   [
+    "2026-12-08",
+    1761.0
+   ],
+   [
+    "2026-12-09",
+    1754.0
+   ],
+   [
+    "2026-12-10",
+    1757.0
+   ],
+   [
+    "2026-12-11",
+    1763.0
+   ],
+   [
+    "2026-12-12",
+    1780.0
+   ],
+   [
+    "2026-12-13",
+    1770.0
+   ],
+   [
+    "2026-12-19",
+    914.0
+   ]
+  ],
   "KUL-JKT|OW|0": [
    [
     "2026-11-11",
