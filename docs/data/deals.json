@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-20T00:06:58.413976+08:00",
+ "updated_at": "2026-12-20T00:21:30.095713+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1203,
-  "routes": 810,
+  "fares_scanned": 1204,
+  "routes": 811,
   "bug": 0,
-  "great": 6,
+  "great": 5,
   "target": 0
  },
  "channels": [
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1203
+   "count": 1204
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -112,41 +112,6 @@
     "status": "free",
     "label": "免签",
     "note": "免签 30 天"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "JKT",
-   "price": 220.0,
-   "depart": "2026-12-20",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 0,
-   "distance": 1130,
-   "airline": null,
-   "gate": "Clickavia",
-   "found_at": "2026-12-18T22:32:26",
-   "source": "aviasales-latest",
-   "id": "KUL-JKT|OW|0",
-   "type": "fare",
-   "level": "great",
-   "reasons": [
-    "比近期常规价低 45%"
-   ],
-   "baseline": 398.0,
-   "ratio": 0.553,
-   "per_km": 0.1947,
-   "dest_name": "Jakarta",
-   "dest_name_zh": "雅加达",
-   "country": "ID",
-   "lat": -6.211544,
-   "lon": 106.845172,
-   "visa": {
-    "status": "easy",
-    "label": "落地签/电子签",
-    "note": "落地签 30 天"
    },
    "visited": false
   },
@@ -1772,24 +1737,24 @@
    "current": {
     "origin": "KUL",
     "dest": "DPS",
-    "price": 834.0,
-    "depart": "2027-01-21",
-    "return": "2027-01-27",
+    "price": 838.0,
+    "depart": "2027-01-18",
+    "return": "2027-01-19",
     "one_way": false,
     "trip_class": 0,
     "transfers": 0,
     "distance": 1964,
-    "airline": "Batik Air Malaysia (OD)",
-    "gate": "City.Travel",
-    "found_at": "2026-12-14T18:36:20",
+    "airline": null,
+    "gate": "Kupi.com",
+    "found_at": "2026-12-17T22:03:44",
     "source": "aviasales-latest",
     "id": "KUL-DPS|RT|0",
     "type": "fare",
     "level": "normal",
     "reasons": [],
     "baseline": 855.0,
-    "ratio": 0.975,
-    "per_km": 0.2123,
+    "ratio": 0.98,
+    "per_km": 0.2133,
     "dest_name": "Denpasar (Bali)",
     "dest_name_zh": "巴厘",
     "country": "ID",
@@ -4643,24 +4608,24 @@
   {
    "origin": "KUL",
    "dest": "DPS",
-   "price": 834.0,
-   "depart": "2027-01-21",
-   "return": "2027-01-27",
+   "price": 838.0,
+   "depart": "2027-01-18",
+   "return": "2027-01-19",
    "one_way": false,
    "trip_class": 0,
    "transfers": 0,
    "distance": 1964,
-   "airline": "Batik Air Malaysia (OD)",
-   "gate": "City.Travel",
-   "found_at": "2026-12-14T18:36:20",
+   "airline": null,
+   "gate": "Kupi.com",
+   "found_at": "2026-12-17T22:03:44",
    "source": "aviasales-latest",
    "id": "KUL-DPS|RT|0",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 855.0,
-   "ratio": 0.975,
-   "per_km": 0.2123,
+   "ratio": 0.98,
+   "per_km": 0.2133,
    "dest_name": "Denpasar (Bali)",
    "dest_name_zh": "巴厘",
    "country": "ID",
@@ -13629,41 +13594,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "JKT",
-   "price": 220.0,
-   "depart": "2026-12-20",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 0,
-   "distance": 1130,
-   "airline": null,
-   "gate": "Clickavia",
-   "found_at": "2026-12-18T22:32:26",
-   "source": "aviasales-latest",
-   "id": "KUL-JKT|OW|0",
-   "type": "fare",
-   "level": "great",
-   "reasons": [
-    "比近期常规价低 45%"
-   ],
-   "baseline": 398.0,
-   "ratio": 0.553,
-   "per_km": 0.1947,
-   "dest_name": "Jakarta",
-   "dest_name_zh": "雅加达",
-   "country": "ID",
-   "lat": -6.211544,
-   "lon": 106.845172,
-   "visa": {
-    "status": "easy",
-    "label": "落地签/电子签",
-    "note": "落地签 30 天"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "PKU",
    "price": 221.0,
    "depart": "2027-01-13",
@@ -14156,6 +14086,39 @@
     "note": "免签 30 天"
    },
    "visited": true
+  },
+  {
+   "origin": "KUL",
+   "dest": "JKT",
+   "price": 364.0,
+   "depart": "2027-02-12",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 1130,
+   "airline": null,
+   "gate": "Kiwi.com",
+   "found_at": "2026-12-18T21:36:50",
+   "source": "aviasales-latest",
+   "id": "KUL-JKT|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 398.0,
+   "ratio": 0.915,
+   "per_km": 0.3221,
+   "dest_name": "Jakarta",
+   "dest_name_zh": "雅加达",
+   "country": "ID",
+   "lat": -6.211544,
+   "lon": 106.845172,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签 30 天"
+   },
+   "visited": false
   },
   {
    "origin": "KUL",
@@ -23863,39 +23826,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "GOJ",
-   "price": 2567.0,
-   "depart": "2026-12-26",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 2,
-   "distance": 7831,
-   "airline": null,
-   "gate": "Kupi.com",
-   "found_at": "2026-12-19T14:26:35",
-   "source": "aviasales-latest",
-   "id": "KUL-GOJ|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 2624.0,
-   "ratio": 0.978,
-   "per_km": 0.3278,
-   "dest_name": "Nizhniy Novgorod",
-   "dest_name_zh": "下诺夫格罗德",
-   "country": "RU",
-   "lat": 56.3268684,
-   "lon": 44.0058793,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天（据报道延至 2027 年底）"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "PEE",
    "price": 2569.0,
    "depart": "2026-12-20",
@@ -23920,6 +23850,39 @@
    "country": "RU",
    "lat": 58.0091683,
    "lon": 56.2269674,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天（据报道延至 2027 年底）"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "GOJ",
+   "price": 2575.0,
+   "depart": "2026-12-26",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 7831,
+   "airline": null,
+   "gate": "Aviakassa",
+   "found_at": "2026-12-19T15:52:51",
+   "source": "aviasales-latest",
+   "id": "KUL-GOJ|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 2624.0,
+   "ratio": 0.981,
+   "per_km": 0.3288,
+   "dest_name": "Nizhniy Novgorod",
+   "dest_name_zh": "下诺夫格罗德",
+   "country": "RU",
+   "lat": 56.3268684,
+   "lon": 44.0058793,
    "visa": {
     "status": "free",
     "label": "免签",
@@ -26682,168 +26645,6 @@
    [
     "2026-12-20",
     2971.0
-   ]
-  ],
-  "KUL-JKT|OW|0": [
-   [
-    "2026-11-11",
-    412.0
-   ],
-   [
-    "2026-11-12",
-    408.0
-   ],
-   [
-    "2026-11-13",
-    406.0
-   ],
-   [
-    "2026-11-14",
-    406.0
-   ],
-   [
-    "2026-11-15",
-    410.0
-   ],
-   [
-    "2026-11-16",
-    405.0
-   ],
-   [
-    "2026-11-17",
-    405.0
-   ],
-   [
-    "2026-11-18",
-    403.0
-   ],
-   [
-    "2026-11-19",
-    406.0
-   ],
-   [
-    "2026-11-20",
-    409.0
-   ],
-   [
-    "2026-11-21",
-    409.0
-   ],
-   [
-    "2026-11-22",
-    409.0
-   ],
-   [
-    "2026-11-23",
-    399.0
-   ],
-   [
-    "2026-11-24",
-    400.0
-   ],
-   [
-    "2026-11-25",
-    400.0
-   ],
-   [
-    "2026-11-26",
-    401.0
-   ],
-   [
-    "2026-11-27",
-    398.0
-   ],
-   [
-    "2026-11-28",
-    398.0
-   ],
-   [
-    "2026-11-29",
-    398.0
-   ],
-   [
-    "2026-11-30",
-    400.0
-   ],
-   [
-    "2026-12-01",
-    48.0
-   ],
-   [
-    "2026-12-02",
-    48.0
-   ],
-   [
-    "2026-12-03",
-    387.0
-   ],
-   [
-    "2026-12-04",
-    385.0
-   ],
-   [
-    "2026-12-05",
-    387.0
-   ],
-   [
-    "2026-12-06",
-    385.0
-   ],
-   [
-    "2026-12-07",
-    380.0
-   ],
-   [
-    "2026-12-08",
-    380.0
-   ],
-   [
-    "2026-12-09",
-    379.0
-   ],
-   [
-    "2026-12-10",
-    379.0
-   ],
-   [
-    "2026-12-11",
-    380.0
-   ],
-   [
-    "2026-12-12",
-    384.0
-   ],
-   [
-    "2026-12-13",
-    382.0
-   ],
-   [
-    "2026-12-14",
-    382.0
-   ],
-   [
-    "2026-12-15",
-    381.0
-   ],
-   [
-    "2026-12-16",
-    380.0
-   ],
-   [
-    "2026-12-17",
-    383.0
-   ],
-   [
-    "2026-12-18",
-    379.0
-   ],
-   [
-    "2026-12-19",
-    218.0
-   ],
-   [
-    "2026-12-20",
-    220.0
    ]
   ],
   "KUL-BKO|OW|0": [
