@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T10:22:56.340656+08:00",
+ "updated_at": "2026-12-19T10:37:20.981059+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -7874,39 +7874,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "BSZ",
-   "price": 3085.0,
-   "depart": "2027-03-08",
-   "return": "2027-04-02",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 5227,
-   "airline": null,
-   "gate": "Mytrip.com",
-   "found_at": "2026-12-16T06:28:20",
-   "source": "aviasales-latest",
-   "id": "KUL-BSZ|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 3172.0,
-   "ratio": 0.973,
-   "per_km": 0.2951,
-   "dest_name": "Bishkek",
-   "dest_name_zh": "比什凯克",
-   "country": "KG",
-   "lat": 42.8746212,
-   "lon": 74.5697617,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "GOI",
    "price": 3095.0,
    "depart": "2026-12-25",
@@ -8004,6 +7971,39 @@
     "note": "回国，不需要签证"
    },
    "visited": true
+  },
+  {
+   "origin": "KUL",
+   "dest": "BSZ",
+   "price": 3168.0,
+   "depart": "2027-03-08",
+   "return": "2027-04-02",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 5227,
+   "airline": null,
+   "gate": "Aviakassa",
+   "found_at": "2026-12-19T02:05:04",
+   "source": "aviasales-latest",
+   "id": "KUL-BSZ|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 3172.0,
+   "ratio": 0.999,
+   "per_km": 0.303,
+   "dest_name": "Bishkek",
+   "dest_name_zh": "比什凯克",
+   "country": "KG",
+   "lat": 42.8746212,
+   "lon": 74.5697617,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
   },
   {
    "origin": "KUL",
