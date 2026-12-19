@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-19T20:00:59.587280+08:00",
+ "updated_at": "2026-12-19T20:15:17.592714+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1220,
-  "routes": 817,
+  "fares_scanned": 1222,
+  "routes": 819,
   "bug": 0,
   "great": 5,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1220
+   "count": 1222
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -487,6 +487,39 @@
     "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "CTU",
+   "price": 5183.0,
+   "depart": "2027-01-18",
+   "return": "2027-02-15",
+   "one_way": false,
+   "trip_class": 1,
+   "transfers": 1,
+   "distance": 3102,
+   "airline": null,
+   "gate": "OneTwoTrip",
+   "found_at": "2026-12-19T11:40:48Z",
+   "source": "aviasales-latest",
+   "id": "KUL-CTU|RT|1",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": null,
+   "ratio": null,
+   "per_km": 0.8354,
+   "dest_name": "Chengdu",
+   "dest_name_zh": "成都",
+   "country": "CN",
+   "lat": 30.572815,
+   "lon": 104.066801,
+   "visa": {
+    "status": "free",
+    "label": "国内",
+    "note": "回国，不需要签证"
+   },
+   "visited": true
   },
   {
    "origin": "KUL",
@@ -19169,6 +19202,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "VNS",
+   "price": 1596.0,
+   "depart": "2027-02-04",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 3230,
+   "airline": null,
+   "gate": "Kiwi.com",
+   "found_at": "2026-12-19T11:51:13",
+   "source": "aviasales-latest",
+   "id": "KUL-VNS|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1408.0,
+   "ratio": 1.133,
+   "per_km": 0.4941,
+   "dest_name": "Varanasi",
+   "dest_name_zh": "瓦拉纳西",
+   "country": "IN",
+   "lat": 25.3176452,
+   "lon": 82.9739144,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "WNH",
    "price": 1617.0,
    "depart": "2026-12-27",
@@ -19397,39 +19463,6 @@
     "note": "回国，不需要签证"
    },
    "visited": true
-  },
-  {
-   "origin": "KUL",
-   "dest": "VNS",
-   "price": 1690.0,
-   "depart": "2027-02-05",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 3230,
-   "airline": null,
-   "gate": "Kiwi.com",
-   "found_at": "2026-12-19T11:42:49",
-   "source": "aviasales-latest",
-   "id": "KUL-VNS|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 1408.0,
-   "ratio": 1.2,
-   "per_km": 0.5232,
-   "dest_name": "Varanasi",
-   "dest_name_zh": "瓦拉纳西",
-   "country": "IN",
-   "lat": 25.3176452,
-   "lon": 82.9739144,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
   },
   {
    "origin": "KUL",
@@ -21281,6 +21314,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "LED",
+   "price": 2047.0,
+   "depart": "2026-12-28",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 8712,
+   "airline": null,
+   "gate": "Kupi.com",
+   "found_at": "2026-12-19T12:05:26",
+   "source": "aviasales-latest",
+   "id": "KUL-LED|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 2196.0,
+   "ratio": 0.932,
+   "per_km": 0.235,
+   "dest_name": "Saint Petersburg",
+   "dest_name_zh": "圣彼得堡",
+   "country": "RU",
+   "lat": 59.9310584,
+   "lon": 30.3609096,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天（据报道延至 2027 年底）"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "EDI",
    "price": 2054.0,
    "depart": "2026-12-26",
@@ -21507,39 +21573,6 @@
     "status": "free",
     "label": "免签",
     "note": "免签 90 天"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "LED",
-   "price": 2080.0,
-   "depart": "2026-12-28",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 2,
-   "distance": 8712,
-   "airline": null,
-   "gate": "Авиасейлс",
-   "found_at": "2026-12-18T18:57:08",
-   "source": "aviasales-latest",
-   "id": "KUL-LED|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 2196.0,
-   "ratio": 0.947,
-   "per_km": 0.2388,
-   "dest_name": "Saint Petersburg",
-   "dest_name_zh": "圣彼得堡",
-   "country": "RU",
-   "lat": 59.9310584,
-   "lon": 30.3609096,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天（据报道延至 2027 年底）"
    },
    "visited": false
   },
