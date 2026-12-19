@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-19T22:39:59.042569+08:00",
+ "updated_at": "2026-12-19T22:54:28.208299+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1213,
-  "routes": 817,
+  "fares_scanned": 1215,
+  "routes": 818,
   "bug": 0,
   "great": 5,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1213
+   "count": 1215
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -35,7 +35,7 @@
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
-   "ok": false,
+   "ok": true,
    "count": 0
   },
   {
@@ -3966,24 +3966,24 @@
   {
    "origin": "KUL",
    "dest": "LGK",
-   "price": 352.0,
-   "depart": "2027-02-18",
-   "return": "2027-02-22",
+   "price": 339.0,
+   "depart": "2027-01-16",
+   "return": "2027-01-19",
    "one_way": false,
    "trip_class": 0,
    "transfers": 0,
    "distance": 454,
    "airline": null,
-   "gate": "Kupi.com",
-   "found_at": "2026-12-15T08:26:10",
+   "gate": "Kiwi.com",
+   "found_at": "2026-12-19T14:25:01",
    "source": "aviasales-latest",
    "id": "KUL-LGK|RT|0",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 306.0,
-   "ratio": 1.15,
-   "per_km": 0.3877,
+   "ratio": 1.108,
+   "per_km": 0.3733,
    "dest_name": "Langkawi",
    "dest_name_zh": "兰卡威",
    "country": "MY",
@@ -7404,6 +7404,39 @@
     "note": "仅富国岛免签 30 天，其他地区需电子签"
    },
    "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "CGQ",
+   "price": 2506.0,
+   "depart": "2027-02-10",
+   "return": "2027-02-24",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 5126,
+   "airline": null,
+   "gate": "Mytrip.com",
+   "found_at": "2026-12-19T14:37:20",
+   "source": "aviasales-latest",
+   "id": "KUL-CGQ|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 2214.0,
+   "ratio": 1.132,
+   "per_km": 0.2444,
+   "dest_name": "Changchun",
+   "dest_name_zh": "长春",
+   "country": "CN",
+   "lat": 43.817071,
+   "lon": 125.323544,
+   "visa": {
+    "status": "free",
+    "label": "国内",
+    "note": "回国，不需要签证"
+   },
+   "visited": true
   },
   {
    "origin": "KUL",
