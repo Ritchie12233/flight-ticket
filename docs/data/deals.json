@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-20T03:44:23.507275+08:00",
+ "updated_at": "2026-12-20T03:58:47.737445+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
   "fares_scanned": 1185,
-  "routes": 798,
+  "routes": 797,
   "bug": 0,
   "great": 5,
   "target": 0
@@ -20,12 +20,12 @@
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
-   "ok": true,
+   "ok": false,
    "count": 0
   },
   {
    "name": "Secret Flying · 错误票价",
-   "ok": true,
+   "ok": false,
    "count": 0
   },
   {
@@ -9910,6 +9910,40 @@
   },
   {
    "origin": "KUL",
+   "dest": "ASB",
+   "price": 4488.0,
+   "depart": "2027-01-20",
+   "return": "2027-02-18",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 5859,
+   "airline": "Turkmenistan Airlines (T5)",
+   "flight_number": 802,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "gate": "Trip.com",
+   "id": "KUL-ASB|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 4846.0,
+   "ratio": 0.926,
+   "per_km": 0.383,
+   "dest_name": "Ashgabat",
+   "dest_name_zh": "阿什哈巴德",
+   "country": "TM",
+   "lat": 37.9600766,
+   "lon": 58.3260629,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签（需邀请函）"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "RAK",
    "price": 4512.0,
    "depart": "2027-01-21",
@@ -12258,39 +12292,6 @@
     "status": "easy",
     "label": "落地签/电子签",
     "note": "落地签 / 电子签"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "ASB",
-   "price": 7275.0,
-   "depart": "2027-01-25",
-   "return": "2027-02-14",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 5890,
-   "airline": null,
-   "gate": "Trip.com",
-   "found_at": "2026-12-17T12:46:43",
-   "source": "aviasales-latest",
-   "id": "KUL-ASB|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 4846.0,
-   "ratio": 1.501,
-   "per_km": 0.6176,
-   "dest_name": "Ashgabat",
-   "dest_name_zh": "阿什哈巴德",
-   "country": "TM",
-   "lat": 37.9600766,
-   "lon": 58.3260629,
-   "visa": {
-    "status": "easy",
-    "label": "落地签/电子签",
-    "note": "落地签（需邀请函）"
    },
    "visited": false
   },
