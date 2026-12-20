@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-21T03:34:01.082638+08:00",
+ "updated_at": "2026-12-21T03:48:24.269954+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1174,
-  "routes": 788,
+  "fares_scanned": 1173,
+  "routes": 787,
   "bug": 0,
   "great": 7,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1174
+   "count": 1173
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -9241,39 +9241,6 @@
     "status": "easy",
     "label": "落地签/电子签",
     "note": "落地签"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "MCX",
-   "price": 4010.0,
-   "depart": "2027-09-01",
-   "return": "2027-09-04",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": null,
-   "distance": 6926,
-   "airline": "Emirates (EK)",
-   "flight_number": 345,
-   "found_at": null,
-   "source": "aviasales-cheap",
-   "id": "KUL-MCX|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 4010.0,
-   "ratio": 1.0,
-   "per_km": 0.2895,
-   "dest_name": "Makhachkala",
-   "dest_name_zh": "马哈奇卡拉",
-   "country": "RU",
-   "lat": 42.9666308,
-   "lon": 47.5126285,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天（据报道延至 2027 年底）"
    },
    "visited": false
   },
