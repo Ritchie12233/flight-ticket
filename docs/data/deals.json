@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-20T18:26:22.843944+08:00",
+ "updated_at": "2026-12-20T18:40:44.940098+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1173,
-  "routes": 786,
+  "fares_scanned": 1174,
+  "routes": 787,
   "bug": 0,
   "great": 8,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1173
+   "count": 1174
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -10191,6 +10191,40 @@
   },
   {
    "origin": "KUL",
+   "dest": "MRV",
+   "price": 4648.0,
+   "depart": "2026-12-27",
+   "return": "2027-01-15",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 7306,
+   "airline": "Emirates (EK)",
+   "flight_number": 343,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "gate": "Kupi.com",
+   "id": "KUL-MRV|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 4893.0,
+   "ratio": 0.95,
+   "per_km": 0.3181,
+   "dest_name": "Mineralnye Vody",
+   "dest_name_zh": "矿泉城机场",
+   "country": "RU",
+   "lat": 44.211675,
+   "lon": 43.1238527,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天（据报道延至 2027 年底）"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "RIX",
    "price": 4658.0,
    "depart": "2027-01-20",
@@ -10220,39 +10254,6 @@
     "status": "visa",
     "label": "需签证",
     "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "MRV",
-   "price": 4664.0,
-   "depart": "2026-12-27",
-   "return": "2027-01-15",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 7341,
-   "airline": null,
-   "gate": "Kupi.com",
-   "found_at": "2026-12-20T10:07:25",
-   "source": "aviasales-latest",
-   "id": "KUL-MRV|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 4893.0,
-   "ratio": 0.953,
-   "per_km": 0.3177,
-   "dest_name": "Mineralnye Vody",
-   "dest_name_zh": "矿泉城机场",
-   "country": "RU",
-   "lat": 44.211675,
-   "lon": 43.1238527,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天（据报道延至 2027 年底）"
    },
    "visited": false
   },
@@ -12123,6 +12124,39 @@
     "status": "free",
     "label": "免签",
     "note": "免签 30 天（据报道延至 2027 年底）"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "GUW",
+   "price": 6806.0,
+   "depart": "2026-12-22",
+   "return": "2027-01-16",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": null,
+   "distance": 6824,
+   "airline": "AirAsia (AK)",
+   "flight_number": 547,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "id": "KUL-GUW|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 5452.0,
+   "ratio": 1.248,
+   "per_km": 0.4987,
+   "dest_name": "Atyrau",
+   "dest_name_zh": "阿特劳",
+   "country": "KZ",
+   "lat": 47.0944959,
+   "lon": 51.9238373,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
    },
    "visited": false
   },
