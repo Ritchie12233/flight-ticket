@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-20T22:32:56.380769+08:00",
+ "updated_at": "2026-12-20T22:47:51.321502+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1170,
-  "routes": 786,
+  "fares_scanned": 1171,
+  "routes": 787,
   "bug": 0,
   "great": 8,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1170
+   "count": 1171
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -4476,6 +4476,40 @@
   },
   {
    "origin": "KUL",
+   "dest": "JKT",
+   "price": 691.0,
+   "depart": "2027-02-12",
+   "return": "2027-02-20",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 1187,
+   "airline": "Transnusa (8B)",
+   "flight_number": 676,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "gate": "Tickets",
+   "id": "KUL-JKT|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 749.0,
+   "ratio": 0.923,
+   "per_km": 0.2911,
+   "dest_name": "Jakarta",
+   "dest_name_zh": "雅加达",
+   "country": "ID",
+   "lat": -6.211544,
+   "lon": 106.845172,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签 30 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "SUB",
    "price": 692.0,
    "depart": "2027-07-31",
@@ -4501,40 +4535,6 @@
    "country": "ID",
    "lat": -7.2574719,
    "lon": 112.7520883,
-   "visa": {
-    "status": "easy",
-    "label": "落地签/电子签",
-    "note": "落地签 30 天"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "JKT",
-   "price": 730.0,
-   "depart": "2027-02-22",
-   "return": "2027-04-22",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 0,
-   "distance": 1187,
-   "airline": "AirAsia (AK)",
-   "flight_number": 384,
-   "found_at": null,
-   "source": "aviasales-cheap",
-   "gate": "Tickets",
-   "id": "KUL-JKT|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 749.0,
-   "ratio": 0.975,
-   "per_km": 0.3075,
-   "dest_name": "Jakarta",
-   "dest_name_zh": "雅加达",
-   "country": "ID",
-   "lat": -6.211544,
-   "lon": 106.845172,
    "visa": {
     "status": "easy",
     "label": "落地签/电子签",
