@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-20T23:31:01.067422+08:00",
+ "updated_at": "2026-12-20T23:45:25.467174+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1171,
+  "fares_scanned": 1170,
   "routes": 787,
   "bug": 0,
   "great": 8,
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1171
+   "count": 1170
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -6018,7 +6018,7 @@
    "flight_number": 457,
    "found_at": null,
    "source": "aviasales-cheap",
-   "gate": "City.Travel",
+   "gate": "Kiwi.com",
    "id": "KUL-DVO|RT|0",
    "type": "fare",
    "level": "normal",
