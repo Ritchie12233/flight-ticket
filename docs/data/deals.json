@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-21T07:25:50.471273+08:00",
+ "updated_at": "2026-12-21T07:40:14.911687+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1172,
-  "routes": 783,
+  "fares_scanned": 1170,
+  "routes": 782,
   "bug": 0,
   "great": 7,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1172
+   "count": 1170
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -11621,40 +11621,6 @@
     "status": "free",
     "label": "免签",
     "note": "免签 30 天"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "CEK",
-   "price": 6039.0,
-   "depart": "2027-10-01",
-   "return": "2027-10-04",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 2,
-   "distance": 6816,
-   "airline": "Emirates (EK)",
-   "flight_number": 343,
-   "found_at": null,
-   "source": "aviasales-cheap",
-   "gate": "Kupi.com",
-   "id": "KUL-CEK|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 5852.0,
-   "ratio": 1.032,
-   "per_km": 0.443,
-   "dest_name": "Chelyabinsk",
-   "dest_name_zh": "车里雅宾斯克",
-   "country": "RU",
-   "lat": 55.1644419,
-   "lon": 61.4368432,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天（据报道延至 2027 年底）"
    },
    "visited": false
   },
