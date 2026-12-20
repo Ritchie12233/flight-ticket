@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-21T04:32:03.092575+08:00",
+ "updated_at": "2026-12-21T04:46:34.078272+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1173,
-  "routes": 787,
+  "fares_scanned": 1175,
+  "routes": 788,
   "bug": 0,
   "great": 7,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1173
+   "count": 1175
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -4246,6 +4246,40 @@
     "note": "落地签 30 天"
    },
    "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "KUA",
+   "price": 529.0,
+   "depart": "2026-12-22",
+   "return": "2026-12-23",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 184,
+   "airline": "Malaysia Airlines (MH)",
+   "flight_number": 1268,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "gate": "Mytrip.com",
+   "id": "KUL-KUA|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 420.0,
+   "ratio": 1.258,
+   "per_km": 1.439,
+   "dest_name": "Kuantan",
+   "dest_name_zh": "关丹",
+   "country": "MY",
+   "lat": 3.7633859,
+   "lon": 103.2201828,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
+   },
+   "visited": true
   },
   {
    "origin": "KUL",
