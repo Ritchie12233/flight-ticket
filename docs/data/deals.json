@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T02:21:11.075392+08:00",
+ "updated_at": "2026-12-21T02:35:33.378271+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -35,7 +35,7 @@
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
-   "ok": false,
+   "ok": true,
    "count": 0
   },
   {
@@ -7785,40 +7785,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "DIL",
-   "price": 2811.0,
-   "depart": "2026-12-21",
-   "return": "2026-12-30",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 0,
-   "distance": 2949,
-   "airline": "Batik Air Malaysia (OD)",
-   "flight_number": 372,
-   "found_at": null,
-   "source": "aviasales-cheap",
-   "gate": "Trip.com",
-   "id": "KUL-DIL|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 2937.0,
-   "ratio": 0.957,
-   "per_km": 0.4766,
-   "dest_name": "Dili",
-   "dest_name_zh": "Dili",
-   "country": "TL",
-   "lat": -8.5568557,
-   "lon": 125.5603143,
-   "visa": {
-    "status": "easy",
-    "label": "落地签/电子签",
-    "note": "落地签"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "TRK",
    "price": 2861.0,
    "depart": "2026-12-21",
@@ -8086,6 +8052,40 @@
     "status": "visa",
     "label": "需签证",
     "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "DIL",
+   "price": 3172.0,
+   "depart": "2027-01-04",
+   "return": "2027-01-18",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 2949,
+   "airline": "Batik Air Malaysia (OD)",
+   "flight_number": 372,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "gate": "Kiwi.com",
+   "id": "KUL-DIL|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 2937.0,
+   "ratio": 1.08,
+   "per_km": 0.5378,
+   "dest_name": "Dili",
+   "dest_name_zh": "Dili",
+   "country": "TL",
+   "lat": -8.5568557,
+   "lon": 125.5603143,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签"
    },
    "visited": false
   },
