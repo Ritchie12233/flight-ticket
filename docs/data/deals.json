@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T10:29:15.141858+08:00",
+ "updated_at": "2026-12-20T10:43:49.017614+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -10134,7 +10134,7 @@
    "trip_class": 0,
    "transfers": 2,
    "distance": 9007,
-   "airline": null,
+   "airline": "THAI Airways (TG)",
    "gate": "Turna.com",
    "found_at": "2026-12-20T02:07:05",
    "source": "aviasales-latest",
