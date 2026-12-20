@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-20T23:02:16.779819+08:00",
+ "updated_at": "2026-12-20T23:16:39.751757+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1172,
-  "routes": 788,
+  "fares_scanned": 1171,
+  "routes": 787,
   "bug": 0,
   "great": 8,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1172
+   "count": 1171
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -5712,7 +5712,7 @@
    "flight_number": 126,
    "found_at": null,
    "source": "aviasales-cheap",
-   "gate": "Clickavia",
+   "gate": "Tickets",
    "id": "KUL-SZX|RT|0",
    "type": "fare",
    "level": "normal",
