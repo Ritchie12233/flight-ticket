@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T03:01:26.701159+08:00",
+ "updated_at": "2026-12-22T03:15:54.019763+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -35,7 +35,7 @@
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
-   "ok": false,
+   "ok": true,
    "count": 0
   },
   {
@@ -9650,6 +9650,40 @@
   },
   {
    "origin": "KUL",
+   "dest": "BAK",
+   "price": 4109.0,
+   "depart": "2027-01-28",
+   "return": "2027-02-25",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 6631,
+   "airline": "Emirates (EK)",
+   "flight_number": 347,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "gate": "Wingie",
+   "id": "KUL-BAK|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 4271.0,
+   "ratio": 0.962,
+   "per_km": 0.3098,
+   "dest_name": "Baku",
+   "dest_name_zh": "巴库",
+   "country": "AZ",
+   "lat": 40.4092617,
+   "lon": 49.8670924,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "AMS",
    "price": 4131.0,
    "depart": "2027-03-02",
@@ -9678,39 +9712,6 @@
     "status": "visa",
     "label": "需签证",
     "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "BAK",
-   "price": 4208.0,
-   "depart": "2027-05-26",
-   "return": "2027-06-03",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 6651,
-   "airline": null,
-   "gate": "Wingie",
-   "found_at": "2026-12-15T21:40:22",
-   "source": "aviasales-latest",
-   "id": "KUL-BAK|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 4271.0,
-   "ratio": 0.985,
-   "per_km": 0.3163,
-   "dest_name": "Baku",
-   "dest_name_zh": "巴库",
-   "country": "AZ",
-   "lat": 40.4092617,
-   "lon": 49.8670924,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天"
    },
    "visited": false
   },
