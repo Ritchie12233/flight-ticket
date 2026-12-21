@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-21T14:11:08.798081+08:00",
+ "updated_at": "2026-12-21T14:25:40.395463+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1169,
-  "routes": 781,
+  "fares_scanned": 1170,
+  "routes": 782,
   "bug": 0,
   "great": 7,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1169
+   "count": 1170
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -7640,6 +7640,39 @@
    "country": "CN",
    "lat": 43.817071,
    "lon": 125.323544,
+   "visa": {
+    "status": "free",
+    "label": "国内",
+    "note": "回国，不需要签证"
+   },
+   "visited": true
+  },
+  {
+   "origin": "KUL",
+   "dest": "NKG",
+   "price": 2591.0,
+   "depart": "2026-12-24",
+   "return": "2026-12-27",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": null,
+   "distance": 3679,
+   "airline": "Air China (CA)",
+   "flight_number": 872,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "id": "KUL-NKG|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1738.0,
+   "ratio": 1.491,
+   "per_km": 0.3521,
+   "dest_name": "Nanjing",
+   "dest_name_zh": "南京",
+   "country": "CN",
+   "lat": 32.060255,
+   "lon": 118.796877,
    "visa": {
     "status": "free",
     "label": "国内",
