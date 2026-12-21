@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-21T08:24:53.158375+08:00",
+ "updated_at": "2026-12-21T08:39:13.490905+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1167,
-  "routes": 780,
+  "fares_scanned": 1166,
+  "routes": 779,
   "bug": 0,
   "great": 7,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1167
+   "count": 1166
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -9985,39 +9985,6 @@
    "country": "PL",
    "lat": 50.0646501,
    "lon": 19.9449799,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "LCA",
-   "price": 4474.0,
-   "depart": "2026-12-27",
-   "return": "2027-01-08",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": null,
-   "distance": 7816,
-   "airline": "Gulf Air (GF)",
-   "flight_number": 166,
-   "found_at": null,
-   "source": "aviasales-cheap",
-   "id": "KUL-LCA|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 4556.0,
-   "ratio": 0.982,
-   "per_km": 0.2862,
-   "dest_name": "Larnaca",
-   "dest_name_zh": "拉纳卡",
-   "country": "CY",
-   "lat": 34.9002535,
-   "lon": 33.6231723,
    "visa": {
     "status": "visa",
     "label": "需签证",
@@ -23854,6 +23821,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "RIX",
+   "price": 2712.0,
+   "depart": "2027-03-11",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 9007,
+   "airline": null,
+   "gate": "Aviakassa",
+   "found_at": "2026-12-21T00:09:07",
+   "source": "aviasales-latest",
+   "id": "KUL-RIX|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 2791.0,
+   "ratio": 0.972,
+   "per_km": 0.3011,
+   "dest_name": "Riga",
+   "dest_name_zh": "里加",
+   "country": "LV",
+   "lat": 56.9496487,
+   "lon": 24.1051865,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "AKL",
    "price": 2718.0,
    "depart": "2027-02-15",
@@ -24212,39 +24212,6 @@
     "status": "free",
     "label": "免签",
     "note": "免签 30 天（据报道延至 2027 年底）"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "RIX",
-   "price": 2825.0,
-   "depart": "2026-12-23",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 2,
-   "distance": 9007,
-   "airline": null,
-   "gate": "Kiwi.com",
-   "found_at": "2026-12-18T08:20:23",
-   "source": "aviasales-latest",
-   "id": "KUL-RIX|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 2791.0,
-   "ratio": 1.012,
-   "per_km": 0.3136,
-   "dest_name": "Riga",
-   "dest_name_zh": "里加",
-   "country": "LV",
-   "lat": 56.9496487,
-   "lon": 24.1051865,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
   },
