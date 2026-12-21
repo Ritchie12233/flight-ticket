@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-22T00:34:51.271817+08:00",
+ "updated_at": "2026-12-22T00:49:32.690529+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1163,
-  "routes": 781,
+  "fares_scanned": 1164,
+  "routes": 782,
   "bug": 0,
   "great": 5,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1163
+   "count": 1164
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -30,12 +30,12 @@
   },
   {
    "name": "Google 新闻 · KL 错误票价",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 1
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
-   "ok": false,
+   "ok": true,
    "count": 0
   },
   {
@@ -16817,39 +16817,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "MEL",
-   "price": 1075.0,
-   "depart": "2026-12-22",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 0,
-   "distance": 6316,
-   "airline": null,
-   "gate": "Tickets",
-   "found_at": "2026-12-20T21:23:33",
-   "source": "aviasales-latest",
-   "id": "KUL-MEL|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 1020.0,
-   "ratio": 1.054,
-   "per_km": 0.1702,
-   "dest_name": "Melbourne",
-   "dest_name_zh": "墨尔本",
-   "country": "AU",
-   "lat": -37.8131869,
-   "lon": 144.9629796,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "AMD",
    "price": 1089.0,
    "depart": "2027-01-08",
@@ -16911,6 +16878,39 @@
     "status": "free",
     "label": "免签",
     "note": "免签 60 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "MEL",
+   "price": 1108.0,
+   "depart": "2026-12-29",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 6316,
+   "airline": null,
+   "gate": "Kupi.com",
+   "found_at": "2026-12-20T02:20:56",
+   "source": "aviasales-latest",
+   "id": "KUL-MEL|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1020.0,
+   "ratio": 1.086,
+   "per_km": 0.1754,
+   "dest_name": "Melbourne",
+   "dest_name_zh": "墨尔本",
+   "country": "AU",
+   "lat": -37.8131869,
+   "lon": 144.9629796,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
   },
@@ -19896,7 +19896,7 @@
    "distance": 8176,
    "airline": null,
    "gate": "Clickavia",
-   "found_at": "2026-12-21T15:46:56",
+   "found_at": "2026-12-21T16:28:21",
    "source": "aviasales-latest",
    "id": "KUL-MOW|OW|0",
    "type": "fare",
@@ -24310,6 +24310,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "RTG",
+   "price": 2862.0,
+   "depart": "2027-01-21",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 2431,
+   "airline": null,
+   "gate": "Kupi.com",
+   "found_at": "2026-12-21T16:41:13",
+   "source": "aviasales-latest",
+   "id": "KUL-RTG|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": null,
+   "ratio": null,
+   "per_km": 1.1773,
+   "dest_name": "Ruteng",
+   "dest_name_zh": "鲁滕",
+   "country": "ID",
+   "lat": -8.6,
+   "lon": 120.45,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签 30 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "ASF",
    "price": 2882.0,
    "depart": "2027-01-26",
@@ -26089,39 +26122,6 @@
     "status": "visa",
     "label": "需签证",
     "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "PRI",
-   "price": 3961.0,
-   "depart": "2026-12-30",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 3,
-   "distance": 5172,
-   "airline": null,
-   "gate": "Aviakassa",
-   "found_at": "2026-12-18T16:37:13",
-   "source": "aviasales-latest",
-   "id": "KUL-PRI|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 4129.0,
-   "ratio": 0.959,
-   "per_km": 0.7659,
-   "dest_name": "Praslin Island",
-   "dest_name_zh": "普拉兰岛",
-   "country": "SC",
-   "lat": -4.323883,
-   "lon": 55.692314,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天"
    },
    "visited": false
   }
