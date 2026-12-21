@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-21T13:42:16.909392+08:00",
+ "updated_at": "2026-12-21T13:56:39.540922+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1170,
-  "routes": 782,
+  "fares_scanned": 1169,
+  "routes": 781,
   "bug": 0,
   "great": 7,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1170
+   "count": 1169
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -9411,39 +9411,6 @@
     "status": "free",
     "label": "免签",
     "note": "免签 30 天（据报道延至 2027 年底）"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "PRG",
-   "price": 4094.0,
-   "depart": "2027-06-01",
-   "return": "2027-06-04",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": null,
-   "distance": 9544,
-   "airline": "Air Arabia (G9)",
-   "flight_number": 803,
-   "found_at": null,
-   "source": "aviasales-cheap",
-   "id": "KUL-PRG|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 4107.0,
-   "ratio": 0.997,
-   "per_km": 0.2145,
-   "dest_name": "Prague",
-   "dest_name_zh": "布拉格",
-   "country": "CZ",
-   "lat": 50.0755381,
-   "lon": 14.4378005,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
   },
