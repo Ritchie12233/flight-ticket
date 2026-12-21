@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T11:17:26.579057+08:00",
+ "updated_at": "2026-12-21T11:32:02.305326+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -35,7 +35,7 @@
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
-   "ok": true,
+   "ok": false,
    "count": 0
   },
   {
@@ -4286,19 +4286,18 @@
    "one_way": false,
    "trip_class": 0,
    "transfers": 0,
-   "distance": 184,
+   "distance": 202,
    "airline": "Malaysia Airlines (MH)",
-   "flight_number": 1268,
-   "found_at": null,
-   "source": "aviasales-cheap",
    "gate": "Mytrip.com",
+   "found_at": "2026-12-21T03:06:56",
+   "source": "aviasales-latest",
    "id": "KUL-KUA|RT|0",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 420.0,
    "ratio": 1.268,
-   "per_km": 1.4499,
+   "per_km": 1.3193,
    "dest_name": "Kuantan",
    "dest_name_zh": "关丹",
    "country": "MY",
