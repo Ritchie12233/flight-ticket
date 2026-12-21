@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-22T03:30:47.788325+08:00",
+ "updated_at": "2026-12-22T03:45:13.606590+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
   "fares_scanned": 1169,
-  "routes": 787,
+  "routes": 789,
   "bug": 0,
   "great": 5,
   "target": 0
@@ -12120,6 +12120,39 @@
     "status": "free",
     "label": "免签",
     "note": "免签 30 天（据报道延至 2027 年底）"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "CHI",
+   "price": 7352.0,
+   "depart": "2027-03-25",
+   "return": "2027-04-02",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": null,
+   "distance": 14922,
+   "airline": "Turkish Airlines (TK)",
+   "flight_number": 63,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "id": "KUL-CHI|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 7205.0,
+   "ratio": 1.02,
+   "per_km": 0.2464,
+   "dest_name": "Chicago",
+   "dest_name_zh": "芝加哥",
+   "country": "US",
+   "lat": 41.8781136,
+   "lon": -87.6297982,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
   },
