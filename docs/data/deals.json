@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-21T22:09:45.806392+08:00",
+ "updated_at": "2026-12-21T22:24:10.356247+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1166,
-  "routes": 782,
+  "fares_scanned": 1168,
+  "routes": 783,
   "bug": 0,
   "great": 7,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1166
+   "count": 1168
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -4364,6 +4364,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "JKT",
+   "price": 670.0,
+   "depart": "2027-02-12",
+   "return": "2027-02-20",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 1130,
+   "airline": null,
+   "gate": "Tickets",
+   "found_at": "2026-12-21T14:02:09",
+   "source": "aviasales-latest",
+   "id": "KUL-JKT|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 748.0,
+   "ratio": 0.896,
+   "per_km": 0.2965,
+   "dest_name": "Jakarta",
+   "dest_name_zh": "雅加达",
+   "country": "ID",
+   "lat": -6.211544,
+   "lon": 106.845172,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签 30 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "SDK",
    "price": 670.0,
    "depart": "2027-02-18",
@@ -4460,39 +4493,6 @@
     "note": "免签 30 天"
    },
    "visited": true
-  },
-  {
-   "origin": "KUL",
-   "dest": "JKT",
-   "price": 691.0,
-   "depart": "2027-02-12",
-   "return": "2027-02-20",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 0,
-   "distance": 1130,
-   "airline": "Transnusa (8B)",
-   "gate": "Tickets",
-   "found_at": "2026-12-20T14:33:31",
-   "source": "aviasales-latest",
-   "id": "KUL-JKT|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 748.0,
-   "ratio": 0.924,
-   "per_km": 0.3058,
-   "dest_name": "Jakarta",
-   "dest_name_zh": "雅加达",
-   "country": "ID",
-   "lat": -6.211544,
-   "lon": 106.845172,
-   "visa": {
-    "status": "easy",
-    "label": "落地签/电子签",
-    "note": "落地签 30 天"
-   },
-   "visited": false
   },
   {
    "origin": "KUL",
@@ -6678,6 +6678,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "TAG",
+   "price": 1802.0,
+   "depart": "2027-06-01",
+   "return": "2027-06-04",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 2564,
+   "airline": null,
+   "gate": "Trip.com",
+   "found_at": "2026-12-21T13:57:22",
+   "source": "aviasales-latest",
+   "id": "KUL-TAG|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 2384.0,
+   "ratio": 0.756,
+   "per_km": 0.3514,
+   "dest_name": "Tagbilaran",
+   "dest_name_zh": "塔比拉兰",
+   "country": "PH",
+   "lat": 9.672948,
+   "lon": 123.8730022,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 14 天（试行，限指定机场入境）"
+   },
+   "visited": true
+  },
+  {
+   "origin": "KUL",
    "dest": "JJN",
    "price": 1811.0,
    "depart": "2027-03-15",
@@ -7005,39 +7038,6 @@
     "note": "免签 30 天（行前 96 小时填 IMUGA）"
    },
    "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "TAG",
-   "price": 1947.0,
-   "depart": "2027-04-01",
-   "return": "2027-04-04",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 2564,
-   "airline": null,
-   "gate": "Aviakassa",
-   "found_at": "2026-12-21T13:04:24",
-   "source": "aviasales-latest",
-   "id": "KUL-TAG|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 2384.0,
-   "ratio": 0.817,
-   "per_km": 0.3797,
-   "dest_name": "Tagbilaran",
-   "dest_name_zh": "塔比拉兰",
-   "country": "PH",
-   "lat": 9.672948,
-   "lon": 123.8730022,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 14 天（试行，限指定机场入境）"
-   },
-   "visited": true
   },
   {
    "origin": "KUL",
@@ -7898,6 +7898,39 @@
     "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "XFN",
+   "price": 3004.0,
+   "depart": "2026-12-22",
+   "return": "2026-12-28",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 3450,
+   "airline": null,
+   "gate": "City.Travel",
+   "found_at": "2026-12-21T14:00:01",
+   "source": "aviasales-latest",
+   "id": "KUL-XFN|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": null,
+   "ratio": null,
+   "per_km": 0.4354,
+   "dest_name": "Xiangyang",
+   "dest_name_zh": "襄樊",
+   "country": "CN",
+   "lat": 32.009016,
+   "lon": 112.122426,
+   "visa": {
+    "status": "free",
+    "label": "国内",
+    "note": "回国，不需要签证"
+   },
+   "visited": true
   },
   {
    "origin": "KUL",
