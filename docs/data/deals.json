@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-21T18:32:48.146057+08:00",
+ "updated_at": "2026-12-21T18:47:20.489062+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1170,
-  "routes": 781,
+  "fares_scanned": 1171,
+  "routes": 782,
   "bug": 0,
-  "great": 7,
+  "great": 6,
   "target": 0
  },
  "channels": [
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1170
+   "count": 1171
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -254,41 +254,6 @@
     "status": "easy",
     "label": "落地签/电子签",
     "note": "落地签 / 电子签"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "SYD",
-   "price": 10863.0,
-   "depart": "2027-03-17",
-   "return": "2027-03-27",
-   "one_way": false,
-   "trip_class": 1,
-   "transfers": 0,
-   "distance": 6585,
-   "airline": null,
-   "gate": "Trip.com",
-   "found_at": "2026-12-20T12:49:53Z",
-   "source": "aviasales-latest",
-   "id": "KUL-SYD|RT|1",
-   "type": "fare",
-   "level": "great",
-   "reasons": [
-    "比近期常规价低 40%"
-   ],
-   "baseline": 18000.0,
-   "ratio": 0.603,
-   "per_km": 0.8248,
-   "dest_name": "Sydney",
-   "dest_name_zh": "悉尼",
-   "country": "AU",
-   "lat": -33.8689009,
-   "lon": 151.2070914,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
   }
@@ -794,26 +759,24 @@
   {
    "origin": "KUL",
    "dest": "SYD",
-   "price": 10863.0,
-   "depart": "2027-03-17",
-   "return": "2027-03-27",
+   "price": 12050.0,
+   "depart": "2027-03-16",
+   "return": "2027-03-26",
    "one_way": false,
    "trip_class": 1,
    "transfers": 0,
    "distance": 6585,
    "airline": null,
    "gate": "Trip.com",
-   "found_at": "2026-12-20T12:49:53Z",
+   "found_at": "2026-12-18T12:50:15Z",
    "source": "aviasales-latest",
    "id": "KUL-SYD|RT|1",
    "type": "fare",
-   "level": "great",
-   "reasons": [
-    "比近期常规价低 40%"
-   ],
+   "level": "normal",
+   "reasons": [],
    "baseline": 18000.0,
-   "ratio": 0.603,
-   "per_km": 0.8248,
+   "ratio": 0.669,
+   "per_km": 0.915,
    "dest_name": "Sydney",
    "dest_name_zh": "悉尼",
    "country": "AU",
@@ -14628,39 +14591,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "CMB",
-   "price": 609.0,
-   "depart": "2027-01-30",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 0,
-   "distance": 2465,
-   "airline": null,
-   "gate": "Gotogate",
-   "found_at": "2026-12-19T18:39:23",
-   "source": "aviasales-latest",
-   "id": "KUL-CMB|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 628.0,
-   "ratio": 0.97,
-   "per_km": 0.2471,
-   "dest_name": "Colombo",
-   "dest_name_zh": "科伦坡",
-   "country": "LK",
-   "lat": 6.927468,
-   "lon": 79.848358,
-   "visa": {
-    "status": "easy",
-    "label": "落地签/电子签",
-    "note": "免费 ETA（2026-05 起）"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "KOS",
    "price": 623.0,
    "depart": "2027-03-24",
@@ -14724,6 +14654,39 @@
     "note": "回国，不需要签证"
    },
    "visited": true
+  },
+  {
+   "origin": "KUL",
+   "dest": "CMB",
+   "price": 630.0,
+   "depart": "2027-01-29",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 2465,
+   "airline": null,
+   "gate": "Kiwi.com",
+   "found_at": "2026-12-18T04:55:51",
+   "source": "aviasales-latest",
+   "id": "KUL-CMB|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 628.0,
+   "ratio": 1.003,
+   "per_km": 0.2556,
+   "dest_name": "Colombo",
+   "dest_name_zh": "科伦坡",
+   "country": "LK",
+   "lat": 6.927468,
+   "lon": 79.848358,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "免费 ETA（2026-05 起）"
+   },
+   "visited": false
   },
   {
    "origin": "KUL",
@@ -22585,6 +22548,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "YKS",
+   "price": 2413.0,
+   "depart": "2026-12-25",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 6996,
+   "airline": null,
+   "gate": "Aviakassa",
+   "found_at": "2026-12-21T10:40:08",
+   "source": "aviasales-latest",
+   "id": "KUL-YKS|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 3172.0,
+   "ratio": 0.761,
+   "per_km": 0.3449,
+   "dest_name": "Yakutsk",
+   "dest_name_zh": "雅库茨克",
+   "country": "RU",
+   "lat": 62.0396912,
+   "lon": 129.7422192,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天（据报道延至 2027 年底）"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "KWI",
    "price": 2418.0,
    "depart": "2026-12-27",
@@ -24930,6 +24926,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "NOZ",
+   "price": 3194.0,
+   "depart": "2027-01-14",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 3,
+   "distance": 5823,
+   "airline": null,
+   "gate": "Aviakassa",
+   "found_at": "2026-12-21T10:36:11",
+   "source": "aviasales-latest",
+   "id": "KUL-NOZ|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 3234.0,
+   "ratio": 0.988,
+   "per_km": 0.5485,
+   "dest_name": "Novokuznetsk",
+   "dest_name_zh": "新库兹涅茨克",
+   "country": "RU",
+   "lat": 53.7595935,
+   "lon": 87.1215705,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天（据报道延至 2027 年底）"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "BHH",
    "price": 3214.0,
    "depart": "2027-01-22",
@@ -26021,39 +26050,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "NOZ",
-   "price": 3978.0,
-   "depart": "2027-08-01",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 2,
-   "distance": 5823,
-   "airline": null,
-   "gate": "Kupi.com",
-   "found_at": "2026-12-19T21:49:50",
-   "source": "aviasales-latest",
-   "id": "KUL-NOZ|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 3234.0,
-   "ratio": 1.23,
-   "per_km": 0.6832,
-   "dest_name": "Novokuznetsk",
-   "dest_name_zh": "新库兹涅茨克",
-   "country": "RU",
-   "lat": 53.7595935,
-   "lon": 87.1215705,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天（据报道延至 2027 年底）"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "NYM",
    "price": 3982.0,
    "depart": "2027-01-19",
@@ -26082,39 +26078,6 @@
     "status": "free",
     "label": "免签",
     "note": "免签 30 天（据报道延至 2027 年底）"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "CUN",
-   "price": 4134.0,
-   "depart": "2027-01-18",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 2,
-   "distance": 17208,
-   "airline": null,
-   "gate": "Trip.com",
-   "found_at": "2026-12-20T12:10:36",
-   "source": "aviasales-latest",
-   "id": "KUL-CUN|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 4626.0,
-   "ratio": 0.894,
-   "per_km": 0.2402,
-   "dest_name": "Cancun",
-   "dest_name_zh": "坎昆",
-   "country": "MX",
-   "lat": 21.161908,
-   "lon": -86.8515279,
-   "visa": {
-    "status": "conditional",
-    "label": "有条件免签",
-    "note": "持有效美/加/日/英/申根签证可免签"
    },
    "visited": false
   }
@@ -26646,84 +26609,6 @@
    [
     "2026-12-21",
     4915.0
-   ]
-  ],
-  "KUL-SYD|RT|1": [
-   [
-    "2026-11-11",
-    15705.0
-   ],
-   [
-    "2026-11-12",
-    15705.0
-   ],
-   [
-    "2026-11-13",
-    15705.0
-   ],
-   [
-    "2026-11-14",
-    15705.0
-   ],
-   [
-    "2026-12-07",
-    18310.0
-   ],
-   [
-    "2026-12-08",
-    18310.0
-   ],
-   [
-    "2026-12-09",
-    18310.0
-   ],
-   [
-    "2026-12-10",
-    18310.0
-   ],
-   [
-    "2026-12-11",
-    18192.0
-   ],
-   [
-    "2026-12-12",
-    18192.0
-   ],
-   [
-    "2026-12-13",
-    18192.0
-   ],
-   [
-    "2026-12-14",
-    18192.0
-   ],
-   [
-    "2026-12-15",
-    18192.0
-   ],
-   [
-    "2026-12-16",
-    17809.0
-   ],
-   [
-    "2026-12-17",
-    16270.0
-   ],
-   [
-    "2026-12-18",
-    10855.0
-   ],
-   [
-    "2026-12-19",
-    10863.0
-   ],
-   [
-    "2026-12-20",
-    10863.0
-   ],
-   [
-    "2026-12-21",
-    10863.0
    ]
   ]
  },
