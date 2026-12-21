@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T12:15:46.555915+08:00",
+ "updated_at": "2026-12-21T12:30:12.459788+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -20516,39 +20516,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "JNB",
-   "price": 2035.0,
-   "depart": "2026-12-28",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 8503,
-   "airline": null,
-   "gate": "Clickavia",
-   "found_at": "2026-12-15T22:04:00",
-   "source": "aviasales-latest",
-   "id": "KUL-JNB|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 2522.0,
-   "ratio": 0.807,
-   "per_km": 0.2393,
-   "dest_name": "Johannesburg",
-   "dest_name_zh": "约翰内斯堡",
-   "country": "ZA",
-   "lat": -26.2041028,
-   "lon": 28.0473051,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": true
-  },
-  {
-   "origin": "KUL",
    "dest": "LYS",
    "price": 2045.0,
    "depart": "2027-03-13",
@@ -24046,6 +24013,39 @@
     "note": "免签 90 天"
    },
    "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "JNB",
+   "price": 2804.0,
+   "depart": "2027-03-04",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 8503,
+   "airline": null,
+   "gate": "City.Travel",
+   "found_at": "2026-12-17T21:31:07",
+   "source": "aviasales-latest",
+   "id": "KUL-JNB|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 2522.0,
+   "ratio": 1.112,
+   "per_km": 0.3298,
+   "dest_name": "Johannesburg",
+   "dest_name_zh": "约翰内斯堡",
+   "country": "ZA",
+   "lat": -26.2041028,
+   "lon": 28.0473051,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": true
   },
   {
    "origin": "KUL",
