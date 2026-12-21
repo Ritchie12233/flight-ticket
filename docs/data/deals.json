@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T05:41:07.599698+08:00",
+ "updated_at": "2026-12-22T05:55:46.769029+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -35,7 +35,7 @@
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
-   "ok": false,
+   "ok": true,
    "count": 0
   },
   {
@@ -4634,6 +4634,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "BKI",
+   "price": 721.0,
+   "depart": "2027-03-16",
+   "return": "2027-03-24",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 1628,
+   "airline": null,
+   "gate": "Kiwi.com",
+   "found_at": "2026-12-15T12:41:24",
+   "source": "aviasales-latest",
+   "id": "KUL-BKI|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 753.0,
+   "ratio": 0.958,
+   "per_km": 0.2214,
+   "dest_name": "Kota-Kinabalu",
+   "dest_name_zh": "哥打基纳巴卢",
+   "country": "MY",
+   "lat": 5.980408,
+   "lon": 116.0734568,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
+   },
+   "visited": true
+  },
+  {
+   "origin": "KUL",
    "dest": "HKT",
    "price": 736.0,
    "depart": "2027-03-18",
@@ -4697,39 +4730,6 @@
     "note": "仅富国岛免签 30 天，其他地区需电子签"
    },
    "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "BKI",
-   "price": 759.0,
-   "depart": "2027-01-20",
-   "return": "2027-01-26",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 0,
-   "distance": 1628,
-   "airline": null,
-   "gate": "Kiwi.com",
-   "found_at": "2026-12-16T20:46:31",
-   "source": "aviasales-latest",
-   "id": "KUL-BKI|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 753.0,
-   "ratio": 1.008,
-   "per_km": 0.2331,
-   "dest_name": "Kota-Kinabalu",
-   "dest_name_zh": "哥打基纳巴卢",
-   "country": "MY",
-   "lat": 5.980408,
-   "lon": 116.0734568,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天"
-   },
-   "visited": true
   },
   {
    "origin": "KUL",
