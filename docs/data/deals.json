@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T18:47:20.489062+08:00",
+ "updated_at": "2026-12-21T19:02:01.722921+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -30,8 +30,8 @@
   },
   {
    "name": "Google 新闻 · KL 错误票价",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "count": 0
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
@@ -15386,7 +15386,7 @@
   {
    "origin": "KUL",
    "dest": "CKG",
-   "price": 797.0,
+   "price": 796.0,
    "depart": "2027-01-03",
    "return": null,
    "one_way": true,
@@ -15402,8 +15402,8 @@
    "level": "normal",
    "reasons": [],
    "baseline": 916.0,
-   "ratio": 0.87,
-   "per_km": 0.262,
+   "ratio": 0.869,
+   "per_km": 0.2617,
    "dest_name": "Chongqing",
    "dest_name_zh": "重庆",
    "country": "CN",
@@ -20534,7 +20534,7 @@
   {
    "origin": "KUL",
    "dest": "MRS",
-   "price": 2064.0,
+   "price": 2063.0,
    "depart": "2027-03-07",
    "return": null,
    "one_way": true,
@@ -20551,7 +20551,7 @@
    "reasons": [],
    "baseline": 1697.0,
    "ratio": 1.216,
-   "per_km": 0.2,
+   "per_km": 0.1999,
    "dest_name": "Marseille",
    "dest_name_zh": "马赛",
    "country": "FR",
@@ -20831,7 +20831,7 @@
   {
    "origin": "KUL",
    "dest": "TIR",
-   "price": 2093.0,
+   "price": 2092.0,
    "depart": "2027-08-14",
    "return": null,
    "one_way": true,
@@ -20847,8 +20847,8 @@
    "level": "normal",
    "reasons": [],
    "baseline": 1475.0,
-   "ratio": 1.419,
-   "per_km": 0.7701,
+   "ratio": 1.418,
+   "per_km": 0.7697,
    "dest_name": "Tirupati",
    "dest_name_zh": "蒂鲁伯蒂",
    "country": "IN",
@@ -21557,7 +21557,7 @@
   {
    "origin": "KUL",
    "dest": "EVN",
-   "price": 2204.0,
+   "price": 2203.0,
    "depart": "2027-02-19",
    "return": null,
    "one_way": true,
@@ -21574,7 +21574,7 @@
    "reasons": [],
    "baseline": 2222.0,
    "ratio": 0.992,
-   "per_km": 0.3113,
+   "per_km": 0.3112,
    "dest_name": "Yerevan",
    "dest_name_zh": "埃里温",
    "country": "AM",
@@ -23737,7 +23737,7 @@
   {
    "origin": "KUL",
    "dest": "PEE",
-   "price": 2714.0,
+   "price": 2713.0,
    "depart": "2027-03-10",
    "return": null,
    "one_way": true,
@@ -23753,8 +23753,8 @@
    "level": "normal",
    "reasons": [],
    "baseline": 2554.0,
-   "ratio": 1.063,
-   "per_km": 0.3715,
+   "ratio": 1.062,
+   "per_km": 0.3713,
    "dest_name": "Perm",
    "dest_name_zh": "彼尔姆",
    "country": "RU",
