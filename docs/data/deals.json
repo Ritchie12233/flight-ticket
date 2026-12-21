@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-21T07:54:38.284598+08:00",
+ "updated_at": "2026-12-21T08:10:17.656483+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1167,
-  "routes": 779,
+  "fares_scanned": 1168,
+  "routes": 780,
   "bug": 0,
   "great": 7,
   "target": 0
@@ -16,26 +16,26 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1167
+   "count": 1168
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
-   "ok": false,
+   "ok": true,
    "count": 0
   },
   {
    "name": "Secret Flying · 错误票价",
-   "ok": false,
+   "ok": true,
    "count": 0
   },
   {
    "name": "Google 新闻 · KL 错误票价",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "count": 0
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
-   "ok": true,
+   "ok": false,
    "count": 0
   },
   {
@@ -16033,24 +16033,24 @@
   {
    "origin": "KUL",
    "dest": "DVO",
-   "price": 868.0,
-   "depart": "2027-01-15",
+   "price": 865.0,
+   "depart": "2027-04-03",
    "return": null,
    "one_way": true,
    "trip_class": 0,
    "transfers": 1,
    "distance": 2695,
    "airline": null,
-   "gate": "Tickets.kz",
-   "found_at": "2026-12-17T09:58:30",
+   "gate": "Tickets",
+   "found_at": "2026-12-20T23:45:53",
    "source": "aviasales-latest",
    "id": "KUL-DVO|OW|0",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 819.0,
-   "ratio": 1.06,
-   "per_km": 0.3221,
+   "ratio": 1.056,
+   "per_km": 0.321,
    "dest_name": "Davao City",
    "dest_name_zh": "达沃",
    "country": "PH",
@@ -16392,6 +16392,39 @@
     "note": "落地签 30 天"
    },
    "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "YIW",
+   "price": 953.0,
+   "depart": "2027-01-18",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 3533,
+   "airline": null,
+   "gate": "Flightnetwork",
+   "found_at": "2026-12-20T23:59:18",
+   "source": "aviasales-latest",
+   "id": "KUL-YIW|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1218.0,
+   "ratio": 0.782,
+   "per_km": 0.2697,
+   "dest_name": "Yiwu",
+   "dest_name_zh": "义乌",
+   "country": "CN",
+   "lat": 29.306756,
+   "lon": 120.07514,
+   "visa": {
+    "status": "free",
+    "label": "国内",
+    "note": "回国，不需要签证"
+   },
+   "visited": true
   },
   {
    "origin": "KUL",
@@ -26395,39 +26428,6 @@
     "status": "visa",
     "label": "需签证",
     "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "MEX",
-   "price": 4527.0,
-   "depart": "2026-12-30",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 4,
-   "distance": 16661,
-   "airline": null,
-   "gate": "Kupi.com",
-   "found_at": "2026-12-20T15:39:30",
-   "source": "aviasales-latest",
-   "id": "KUL-MEX|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 4438.0,
-   "ratio": 1.02,
-   "per_km": 0.2717,
-   "dest_name": "Mexico City",
-   "dest_name_zh": "墨西哥城",
-   "country": "MX",
-   "lat": 19.4270499,
-   "lon": -99.1275711,
-   "visa": {
-    "status": "conditional",
-    "label": "有条件免签",
-    "note": "持有效美/加/日/英/申根签证可免签"
    },
    "visited": false
   }
