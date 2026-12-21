@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-21T20:14:22.596321+08:00",
+ "updated_at": "2026-12-21T20:28:45.242372+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1170,
-  "routes": 784,
+  "fares_scanned": 1168,
+  "routes": 783,
   "bug": 0,
   "great": 7,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1170
+   "count": 1168
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -557,39 +557,6 @@
     "note": "回国，不需要签证"
    },
    "visited": true
-  },
-  {
-   "origin": "KUL",
-   "dest": "HAN",
-   "price": 6551.0,
-   "depart": "2026-12-21",
-   "return": "2026-12-23",
-   "one_way": false,
-   "trip_class": 1,
-   "transfers": 1,
-   "distance": 2099,
-   "airline": null,
-   "gate": "Tickets",
-   "found_at": "2026-12-16T04:08:06Z",
-   "source": "aviasales-latest",
-   "id": "KUL-HAN|RT|1",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 6892.0,
-   "ratio": 0.951,
-   "per_km": 1.5605,
-   "dest_name": "Hanoi",
-   "dest_name_zh": "河内",
-   "country": "VN",
-   "lat": 21.0277644,
-   "lon": 105.8341598,
-   "visa": {
-    "status": "free_partial",
-    "label": "部分免签",
-    "note": "仅富国岛免签 30 天，其他地区需电子签"
-   },
-   "visited": false
   },
   {
    "origin": "KUL",
