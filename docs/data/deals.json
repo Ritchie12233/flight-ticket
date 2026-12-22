@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-22T13:09:47.484175+08:00",
+ "updated_at": "2026-12-22T13:24:09.054002+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1170,
-  "routes": 786,
+  "fares_scanned": 1172,
+  "routes": 787,
   "bug": 0,
   "great": 5,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1170
+   "count": 1172
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -4272,24 +4272,24 @@
   {
    "origin": "KUL",
    "dest": "SIN",
-   "price": 565.0,
-   "depart": "2027-01-07",
-   "return": "2027-01-10",
+   "price": 566.0,
+   "depart": "2027-01-20",
+   "return": "2027-01-25",
    "one_way": false,
    "trip_class": 0,
    "transfers": 0,
    "distance": 297,
    "airline": null,
    "gate": "Tickets",
-   "found_at": "2026-12-21T13:35:53",
+   "found_at": "2026-12-21T04:33:30",
    "source": "aviasales-latest",
    "id": "KUL-SIN|RT|0",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 530.0,
-   "ratio": 1.066,
-   "per_km": 0.9512,
+   "ratio": 1.068,
+   "per_km": 0.9529,
    "dest_name": "Singapore",
    "dest_name_zh": "新加坡",
    "country": "SG",
@@ -6710,6 +6710,39 @@
     "note": "免签 60 天"
    },
    "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "MKM",
+   "price": 1740.0,
+   "depart": "2027-09-11",
+   "return": "2027-09-17",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 1152,
+   "airline": null,
+   "gate": "Gotogate",
+   "found_at": "2026-12-22T04:53:52",
+   "source": "aviasales-latest",
+   "id": "KUL-MKM|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1778.0,
+   "ratio": 0.979,
+   "per_km": 0.7552,
+   "dest_name": "Mukah",
+   "dest_name_zh": "穆卡",
+   "country": "MY",
+   "lat": 2.906944,
+   "lon": 112.07972,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
+   },
+   "visited": true
   },
   {
    "origin": "KUL",
