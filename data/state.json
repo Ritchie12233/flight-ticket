@@ -10434,7 +10434,7 @@
    "2026-12-19": 546.0,
    "2026-12-20": 549.0,
    "2026-12-21": 545.0,
-   "2026-12-22": 541.0
+   "2026-12-22": 515.0
   },
   "KUL-DLI|OW|0": {
    "2026-11-11": 521.0,
@@ -25274,7 +25274,7 @@
    "2026-12-19": 1247.0,
    "2026-12-20": 1247.0,
    "2026-12-21": 1247.0,
-   "2026-12-22": 1247.0
+   "2026-12-22": 1049.0
   },
   "KUL-SIN|RT|1": {
    "2026-11-11": 2025.0,
@@ -37870,6 +37870,17 @@
   }
  },
  "news": [
+  {
+   "id": "rss:21acc0d23c85b24b",
+   "type": "news",
+   "level": "news",
+   "title": "HIGH SEASON ☀️ Cheap full-service flights from Amsterdam to Malaysia & Thailand from €515",
+   "summary": "Experience the convenience of China Southern Airlines flights to South East Asia from just €515 for a round trip. Whether it's the enchanting local culture, tropical adventures, or fabulous cuisine you crave, Malaysia and Thailand offer it all in a unique and unforgettable way.",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-kuala-lumpur-e515/",
+   "source": "Fly4free 全球特价",
+   "published": "2026-12-22T07:12:38+00:00",
+   "is_error_fare": false
+  },
   {
    "id": "rss:488aaa8fcfdcf58d",
    "type": "news",
