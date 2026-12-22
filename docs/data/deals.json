@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-22T21:37:51.481895+08:00",
+ "updated_at": "2026-12-22T21:52:15.786644+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1168,
+  "fares_scanned": 1167,
   "routes": 790,
   "bug": 0,
   "great": 6,
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1168
+   "count": 1167
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -12988,24 +12988,24 @@
   {
    "origin": "KUL",
    "dest": "UKK",
-   "price": 19103.0,
+   "price": 19278.0,
    "depart": "2026-12-22",
    "return": "2027-01-01",
    "one_way": false,
    "trip_class": 0,
-   "transfers": 3,
-   "distance": 5558,
-   "airline": null,
-   "gate": "Kiwi.com",
-   "found_at": "2026-12-21T22:39:36",
-   "source": "aviasales-latest",
+   "transfers": null,
+   "distance": 5510,
+   "airline": "IndiGo (6E)",
+   "flight_number": 1038,
+   "found_at": null,
+   "source": "aviasales-cheap",
    "id": "KUL-UKK|RT|0",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": null,
    "ratio": null,
-   "per_km": 1.7185,
+   "per_km": 1.7495,
    "dest_name": "Oskemen",
    "dest_name_zh": "Oskemen",
    "country": "KZ",
