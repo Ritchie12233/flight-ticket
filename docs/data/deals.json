@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-22T09:04:08.324674+08:00",
+ "updated_at": "2026-12-22T09:18:33.928379+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1168,
-  "routes": 783,
+  "fares_scanned": 1169,
+  "routes": 784,
   "bug": 0,
   "great": 5,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1168
+   "count": 1169
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -5031,24 +5031,24 @@
   {
    "origin": "KUL",
    "dest": "NHA",
-   "price": 1021.0,
-   "depart": "2027-01-18",
-   "return": "2027-01-21",
+   "price": 1029.0,
+   "depart": "2027-01-05",
+   "return": "2027-01-11",
    "one_way": false,
    "trip_class": 0,
    "transfers": 0,
    "distance": 1319,
    "airline": null,
-   "gate": "Kupi.com",
-   "found_at": "2026-12-19T03:33:40",
+   "gate": "Kiwi.com",
+   "found_at": "2026-12-17T13:16:41",
    "source": "aviasales-latest",
    "id": "KUL-NHA|RT|0",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 1038.0,
-   "ratio": 0.984,
-   "per_km": 0.387,
+   "ratio": 0.991,
+   "per_km": 0.3901,
    "dest_name": "Nha Trang",
    "dest_name_zh": "芽庄",
    "country": "VN",
