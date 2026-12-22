@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T19:12:58.334703+08:00",
+ "updated_at": "2026-12-22T19:27:33.747122+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -5426,40 +5426,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "CSX",
-   "price": 1310.0,
-   "depart": "2027-01-18",
-   "return": "2027-01-22",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 0,
-   "distance": 3034,
-   "airline": "Batik Air Malaysia (OD)",
-   "flight_number": 642,
-   "found_at": null,
-   "source": "aviasales-cheap",
-   "gate": "Kiwi.com",
-   "id": "KUL-CSX|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 1540.0,
-   "ratio": 0.851,
-   "per_km": 0.2159,
-   "dest_name": "Changsha",
-   "dest_name_zh": "长沙",
-   "country": "CN",
-   "lat": 28.228209,
-   "lon": 112.938814,
-   "visa": {
-    "status": "free",
-    "label": "国内",
-    "note": "回国，不需要签证"
-   },
-   "visited": true
-  },
-  {
-   "origin": "KUL",
    "dest": "LOP",
    "price": 1313.0,
    "depart": "2027-01-28",
@@ -5589,6 +5555,39 @@
     "note": "落地签 30 天"
    },
    "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "CSX",
+   "price": 1347.0,
+   "depart": "2027-01-18",
+   "return": "2027-01-22",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 3080,
+   "airline": null,
+   "gate": "Kiwi.com",
+   "found_at": "2026-12-22T10:53:01",
+   "source": "aviasales-latest",
+   "id": "KUL-CSX|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1540.0,
+   "ratio": 0.875,
+   "per_km": 0.2187,
+   "dest_name": "Changsha",
+   "dest_name_zh": "长沙",
+   "country": "CN",
+   "lat": 28.228209,
+   "lon": 112.938814,
+   "visa": {
+    "status": "free",
+    "label": "国内",
+    "note": "回国，不需要签证"
+   },
+   "visited": true
   },
   {
    "origin": "KUL",
