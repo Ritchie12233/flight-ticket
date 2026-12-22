@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-22T20:25:34.043108+08:00",
+ "updated_at": "2026-12-22T20:40:01.513305+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1164,
-  "routes": 785,
+  "fares_scanned": 1165,
+  "routes": 786,
   "bug": 0,
   "great": 5,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1164
+   "count": 1165
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -388,6 +388,39 @@
     "note": "免签 60 天"
    },
    "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "BKI",
+   "price": 4251.0,
+   "depart": "2026-12-24",
+   "return": "2027-02-02",
+   "one_way": false,
+   "trip_class": 1,
+   "transfers": 0,
+   "distance": 1628,
+   "airline": null,
+   "gate": "Trip.com",
+   "found_at": "2026-12-22T12:13:54Z",
+   "source": "aviasales-latest",
+   "id": "KUL-BKI|RT|1",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 3447.0,
+   "ratio": 1.233,
+   "per_km": 1.3056,
+   "dest_name": "Kota-Kinabalu",
+   "dest_name_zh": "哥打基纳巴卢",
+   "country": "MY",
+   "lat": 5.980408,
+   "lon": 116.0734568,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
+   },
+   "visited": true
   },
   {
    "origin": "KUL",
