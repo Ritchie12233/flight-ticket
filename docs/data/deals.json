@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-22T20:10:53.728654+08:00",
+ "updated_at": "2026-12-22T20:25:34.043108+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1162,
-  "routes": 784,
+  "fares_scanned": 1164,
+  "routes": 785,
   "bug": 0,
   "great": 5,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1162
+   "count": 1164
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -16784,6 +16784,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "LWY",
+   "price": 1038.0,
+   "depart": "2026-12-31",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 1539,
+   "airline": null,
+   "gate": "Aviakassa",
+   "found_at": "2026-12-22T12:05:17",
+   "source": "aviasales-latest",
+   "id": "KUL-LWY|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 746.0,
+   "ratio": 1.392,
+   "per_km": 0.6745,
+   "dest_name": "Lawas",
+   "dest_name_zh": "拉瓦斯",
+   "country": "MY",
+   "lat": 4.916667,
+   "lon": 115.416664,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
+   },
+   "visited": true
+  },
+  {
+   "origin": "KUL",
    "dest": "MUR",
    "price": 1055.0,
    "depart": "2027-01-01",
@@ -26085,39 +26118,6 @@
    "country": "US",
    "lat": 34.05,
    "lon": -117.64,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "KTA",
-   "price": 3904.0,
-   "depart": "2027-02-07",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 3082,
-   "airline": null,
-   "gate": "Trip.com",
-   "found_at": "2026-12-20T17:41:10",
-   "source": "aviasales-latest",
-   "id": "KUL-KTA|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": null,
-   "ratio": null,
-   "per_km": 1.2667,
-   "dest_name": "Karratha",
-   "dest_name_zh": "卡拉特哈",
-   "country": "AU",
-   "lat": -20.70826,
-   "lon": 116.77006,
    "visa": {
     "status": "visa",
     "label": "需签证",
