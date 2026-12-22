@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-23T06:20:39.218989+08:00",
+ "updated_at": "2026-12-23T06:35:04.160709+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1147,
-  "routes": 776,
+  "fares_scanned": 1148,
+  "routes": 777,
   "bug": 0,
   "great": 5,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1147
+   "count": 1148
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -7684,6 +7684,39 @@
     "note": "回国，不需要签证"
    },
    "visited": true
+  },
+  {
+   "origin": "KUL",
+   "dest": "FUK",
+   "price": 2542.0,
+   "depart": "2027-01-29",
+   "return": "2027-02-03",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": null,
+   "distance": 4510,
+   "airline": "Philippine Airlines (PR)",
+   "flight_number": 530,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "id": "KUL-FUK|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 3208.0,
+   "ratio": 0.792,
+   "per_km": 0.2818,
+   "dest_name": "Fukuoka",
+   "dest_name_zh": "福冈",
+   "country": "JP",
+   "lat": 33.5901838,
+   "lon": 130.4016888,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
   },
   {
    "origin": "KUL",
