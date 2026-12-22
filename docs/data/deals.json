@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T08:35:00.461022+08:00",
+ "updated_at": "2026-12-22T08:49:22.829969+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -25,7 +25,7 @@
   },
   {
    "name": "Secret Flying · 错误票价",
-   "ok": true,
+   "ok": false,
    "count": 0
   },
   {
