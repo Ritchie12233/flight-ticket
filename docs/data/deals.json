@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-24T03:23:26.797756+08:00",
+ "updated_at": "2026-12-24T03:37:48.195297+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1147,
-  "routes": 773,
+  "fares_scanned": 1145,
+  "routes": 772,
   "bug": 0,
   "great": 5,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1147
+   "count": 1145
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -4422,40 +4422,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "PDG",
-   "price": 460.0,
-   "depart": "2027-01-13",
-   "return": "2027-01-26",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 0,
-   "distance": 476,
-   "airline": "AirAsia (AK)",
-   "flight_number": 405,
-   "found_at": null,
-   "source": "aviasales-cheap",
-   "gate": "Kiwi.com",
-   "id": "KUL-PDG|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 468.0,
-   "ratio": 0.983,
-   "per_km": 0.4834,
-   "dest_name": "Padang",
-   "dest_name_zh": "巴东",
-   "country": "ID",
-   "lat": -0.9470832,
-   "lon": 100.417181,
-   "visa": {
-    "status": "easy",
-    "label": "落地签/电子签",
-    "note": "落地签 30 天"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "MES",
    "price": 472.0,
    "depart": "2026-12-28",
@@ -4515,6 +4481,40 @@
    "country": "ID",
    "lat": 5.5482904,
    "lon": 95.3237559,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签 30 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "PDG",
+   "price": 538.0,
+   "depart": "2027-01-13",
+   "return": "2027-01-17",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 476,
+   "airline": "AirAsia (AK)",
+   "flight_number": 405,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "gate": "Trip.com",
+   "id": "KUL-PDG|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 468.0,
+   "ratio": 1.15,
+   "per_km": 0.5654,
+   "dest_name": "Padang",
+   "dest_name_zh": "巴东",
+   "country": "ID",
+   "lat": -0.9470832,
+   "lon": 100.417181,
    "visa": {
     "status": "easy",
     "label": "落地签/电子签",
@@ -11863,40 +11863,6 @@
     "note": "免签 14 天（试行，限指定机场入境）"
    },
    "visited": true
-  },
-  {
-   "origin": "KUL",
-   "dest": "HSA",
-   "price": 6215.0,
-   "depart": "2027-01-29",
-   "return": "2027-02-28",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 3,
-   "distance": 5549,
-   "airline": "Air Arabia (G9)",
-   "flight_number": 801,
-   "found_at": null,
-   "source": "aviasales-cheap",
-   "gate": "Kupi.com",
-   "id": "KUL-HSA|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 5185.0,
-   "ratio": 1.199,
-   "per_km": 0.56,
-   "dest_name": "Turkistan",
-   "dest_name_zh": "Turkistan",
-   "country": "KZ",
-   "lat": 43.301944,
-   "lon": 68.269167,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天"
-   },
-   "visited": false
   },
   {
    "origin": "KUL",
