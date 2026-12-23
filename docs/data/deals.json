@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-23T13:34:44.249863+08:00",
+ "updated_at": "2026-12-23T13:49:02.491119+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1159,
+  "fares_scanned": 1163,
   "routes": 785,
   "bug": 0,
-  "great": 6,
+  "great": 7,
   "target": 0
  },
  "channels": [
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1159
+   "count": 1163
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -250,6 +250,41 @@
    "country": "AU",
    "lat": -33.8689009,
    "lon": 151.2070914,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "FRA",
+   "price": 5449.0,
+   "depart": "2027-03-10",
+   "return": null,
+   "one_way": true,
+   "trip_class": 1,
+   "transfers": 1,
+   "distance": 9995,
+   "airline": null,
+   "gate": "ЧаБука",
+   "found_at": "2026-12-23T05:06:16Z",
+   "source": "aviasales-latest",
+   "id": "KUL-FRA|OW|1",
+   "type": "fare",
+   "level": "great",
+   "reasons": [
+    "比近期常规价低 35%"
+   ],
+   "baseline": 8429.0,
+   "ratio": 0.646,
+   "per_km": 0.5452,
+   "dest_name": "Frankfurt",
+   "dest_name_zh": "法兰克福",
+   "country": "DE",
+   "lat": 50.050735,
+   "lon": 8.570773,
    "visa": {
     "status": "visa",
     "label": "需签证",
@@ -16113,6 +16148,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "MUR",
+   "price": 871.0,
+   "depart": "2027-01-01",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 1408,
+   "airline": null,
+   "gate": "Aviakassa",
+   "found_at": "2026-12-23T05:40:13",
+   "source": "aviasales-latest",
+   "id": "KUL-MUR|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1070.0,
+   "ratio": 0.814,
+   "per_km": 0.6186,
+   "dest_name": "Marudi",
+   "dest_name_zh": "马鲁迪",
+   "country": "MY",
+   "lat": 4.183333,
+   "lon": 114.316666,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
+   },
+   "visited": true
+  },
+  {
+   "origin": "KUL",
    "dest": "PHS",
    "price": 876.0,
    "depart": "2026-12-26",
@@ -17230,39 +17298,6 @@
    "country": "MY",
    "lat": 4.916667,
    "lon": 115.416664,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天"
-   },
-   "visited": true
-  },
-  {
-   "origin": "KUL",
-   "dest": "MUR",
-   "price": 1068.0,
-   "depart": "2027-01-01",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 2,
-   "distance": 1408,
-   "airline": null,
-   "gate": "Aviakassa",
-   "found_at": "2026-12-20T03:53:09",
-   "source": "aviasales-latest",
-   "id": "KUL-MUR|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 1070.0,
-   "ratio": 0.999,
-   "per_km": 0.7585,
-   "dest_name": "Marudi",
-   "dest_name_zh": "马鲁迪",
-   "country": "MY",
-   "lat": 4.183333,
-   "lon": 114.316666,
    "visa": {
     "status": "free",
     "label": "免签",
@@ -26869,6 +26904,36 @@
    [
     "2026-12-23",
     10891.0
+   ]
+  ],
+  "KUL-FRA|OW|1": [
+   [
+    "2026-11-18",
+    7397.0
+   ],
+   [
+    "2026-12-16",
+    8429.0
+   ],
+   [
+    "2026-12-17",
+    8429.0
+   ],
+   [
+    "2026-12-18",
+    8429.0
+   ],
+   [
+    "2026-12-19",
+    8429.0
+   ],
+   [
+    "2026-12-20",
+    8429.0
+   ],
+   [
+    "2026-12-23",
+    5449.0
    ]
   ]
  },
