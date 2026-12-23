@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T08:16:53.237445+08:00",
+ "updated_at": "2026-12-23T08:31:19.477540+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -19652,7 +19652,7 @@
    "distance": 1476,
    "airline": null,
    "gate": "Aviakassa",
-   "found_at": "2026-12-22T23:56:03",
+   "found_at": "2026-12-23T00:10:59",
    "source": "aviasales-latest",
    "id": "KUL-UIH|OW|0",
    "type": "fare",
