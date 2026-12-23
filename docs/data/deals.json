@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-24T02:10:38.528662+08:00",
+ "updated_at": "2026-12-24T02:25:03.708476+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1147,
+  "fares_scanned": 1148,
   "routes": 774,
   "bug": 0,
   "great": 5,
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1147
+   "count": 1148
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -12042,12 +12042,13 @@
    "return": "2027-02-05",
    "one_way": false,
    "trip_class": 0,
-   "transfers": null,
+   "transfers": 2,
    "distance": 7078,
    "airline": "Oman Air (WY)",
    "flight_number": 822,
    "found_at": null,
    "source": "aviasales-cheap",
+   "gate": "City.Travel",
    "id": "KUL-GRV|RT|0",
    "type": "fare",
    "level": "normal",
