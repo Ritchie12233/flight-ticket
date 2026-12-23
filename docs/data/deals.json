@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T18:24:50.752983+08:00",
+ "updated_at": "2026-12-23T18:39:11.471659+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -26879,6 +26879,17 @@
   ]
  },
  "news": [
+  {
+   "id": "rss:390fe01fbeb06f4c",
+   "type": "news",
+   "level": "news",
+   "title": "PEAK SEASON 🌴 Turkish Airlines flights from Germany & Austria to South East Asia from €556",
+   "summary": "Fancy an exotic escape during peak season? Take advantage of Turkish Airlines affordable flights to Malaysia, Singapore and Indonesia, with fares starting at just €556 return. From the iconic Petronas Towers in Kuala Lumpur to Singapore's spectacular Gardens by the Bay and Indonesia's beautiful tropical landscapes, there's plenty to discover.",
+   "link": "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-germany-austria-to-south-east-asia-e556/",
+   "source": "Fly4free 全球特价",
+   "published": "2026-12-23T10:00:12+00:00",
+   "is_error_fare": false
+  },
   {
    "id": "rss:21acc0d23c85b24b",
    "type": "news",
