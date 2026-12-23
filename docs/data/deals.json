@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-24T05:18:46.143955+08:00",
+ "updated_at": "2026-12-24T05:33:11.396493+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1146,
-  "routes": 773,
+  "fares_scanned": 1144,
+  "routes": 772,
   "bug": 0,
   "great": 5,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1146
+   "count": 1144
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -4009,13 +4009,13 @@
     "return": "2027-03-20",
     "one_way": false,
     "trip_class": 0,
-    "transfers": 2,
+    "transfers": 1,
     "distance": 8726,
     "airline": "Scoot (TR)",
     "flight_number": 469,
     "found_at": null,
     "source": "aviasales-cheap",
-    "gate": "Tickets",
+    "gate": "Flightnetwork",
     "id": "KUL-AKL|RT|0",
     "type": "fare",
     "level": "normal",
@@ -4944,7 +4944,7 @@
    "flight_number": 5140,
    "found_at": null,
    "source": "aviasales-cheap",
-   "gate": "Kiwi.com",
+   "gate": "Tickets",
    "id": "KUL-BKI|RT|0",
    "type": "fare",
    "level": "normal",
@@ -11634,13 +11634,13 @@
    "return": "2027-03-20",
    "one_way": false,
    "trip_class": 0,
-   "transfers": 2,
+   "transfers": 1,
    "distance": 8726,
    "airline": "Scoot (TR)",
    "flight_number": 469,
    "found_at": null,
    "source": "aviasales-cheap",
-   "gate": "Tickets",
+   "gate": "Flightnetwork",
    "id": "KUL-AKL|RT|0",
    "type": "fare",
    "level": "normal",
