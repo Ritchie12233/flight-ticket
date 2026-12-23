@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-23T16:14:34.612705+08:00",
+ "updated_at": "2026-12-23T16:28:59.662170+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
   "fares_scanned": 1164,
   "routes": 784,
-  "bug": 1,
+  "bug": 0,
   "great": 7,
   "target": 0
  },
@@ -114,44 +114,6 @@
     "note": "回国，不需要签证"
    },
    "visited": true
-  },
-  {
-   "origin": "KUL",
-   "dest": "DPS",
-   "price": 293.0,
-   "depart": "2026-12-31",
-   "return": "2027-01-04",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 0,
-   "distance": 1993,
-   "airline": "Batik Air Malaysia (OD)",
-   "flight_number": 157,
-   "found_at": null,
-   "source": "aviasales-cheap",
-   "gate": "Flightnetwork",
-   "id": "KUL-DPS|RT|0",
-   "type": "fare",
-   "level": "bug",
-   "reasons": [
-    "仅为近期常规价的 34%",
-    "每公里仅 0.073，远低于正常水平",
-    "低于你设的往返目标价 710"
-   ],
-   "baseline": 854.0,
-   "ratio": 0.343,
-   "per_km": 0.0735,
-   "dest_name": "Denpasar (Bali)",
-   "dest_name_zh": "巴厘",
-   "country": "ID",
-   "lat": -8.6704582,
-   "lon": 115.2126293,
-   "visa": {
-    "status": "easy",
-    "label": "落地签/电子签",
-    "note": "落地签 30 天"
-   },
-   "visited": false
   },
   {
    "origin": "KUL",
@@ -2051,29 +2013,25 @@
    "current": {
     "origin": "KUL",
     "dest": "DPS",
-    "price": 293.0,
-    "depart": "2026-12-31",
-    "return": "2027-01-04",
+    "price": 791.0,
+    "depart": "2027-01-06",
+    "return": "2027-01-10",
     "one_way": false,
     "trip_class": 0,
     "transfers": 0,
     "distance": 1993,
     "airline": "Batik Air Malaysia (OD)",
-    "flight_number": 157,
+    "flight_number": 306,
     "found_at": null,
     "source": "aviasales-cheap",
     "gate": "Flightnetwork",
     "id": "KUL-DPS|RT|0",
     "type": "fare",
-    "level": "bug",
-    "reasons": [
-     "仅为近期常规价的 34%",
-     "每公里仅 0.073，远低于正常水平",
-     "低于你设的往返目标价 710"
-    ],
+    "level": "normal",
+    "reasons": [],
     "baseline": 854.0,
-    "ratio": 0.343,
-    "per_km": 0.0735,
+    "ratio": 0.927,
+    "per_km": 0.1984,
     "dest_name": "Denpasar (Bali)",
     "dest_name_zh": "巴厘",
     "country": "ID",
@@ -4379,44 +4337,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "DPS",
-   "price": 293.0,
-   "depart": "2026-12-31",
-   "return": "2027-01-04",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 0,
-   "distance": 1993,
-   "airline": "Batik Air Malaysia (OD)",
-   "flight_number": 157,
-   "found_at": null,
-   "source": "aviasales-cheap",
-   "gate": "Flightnetwork",
-   "id": "KUL-DPS|RT|0",
-   "type": "fare",
-   "level": "bug",
-   "reasons": [
-    "仅为近期常规价的 34%",
-    "每公里仅 0.073，远低于正常水平",
-    "低于你设的往返目标价 710"
-   ],
-   "baseline": 854.0,
-   "ratio": 0.343,
-   "per_km": 0.0735,
-   "dest_name": "Denpasar (Bali)",
-   "dest_name_zh": "巴厘",
-   "country": "ID",
-   "lat": -8.6704582,
-   "lon": 115.2126293,
-   "visa": {
-    "status": "easy",
-    "label": "落地签/电子签",
-    "note": "落地签 30 天"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "JHB",
    "price": 308.0,
    "depart": "2026-12-26",
@@ -4484,15 +4404,15 @@
   {
    "origin": "KUL",
    "dest": "LGK",
-   "price": 336.0,
-   "depart": "2027-01-21",
-   "return": "2027-01-26",
+   "price": 340.0,
+   "depart": "2027-01-16",
+   "return": "2027-01-19",
    "one_way": false,
    "trip_class": 0,
    "transfers": 0,
    "distance": 417,
    "airline": "AirAsia (AK)",
-   "flight_number": 6326,
+   "flight_number": 6331,
    "found_at": null,
    "source": "aviasales-cheap",
    "gate": "Kiwi.com",
@@ -4501,8 +4421,8 @@
    "level": "normal",
    "reasons": [],
    "baseline": 306.0,
-   "ratio": 1.098,
-   "per_km": 0.403,
+   "ratio": 1.111,
+   "per_km": 0.4078,
    "dest_name": "Langkawi",
    "dest_name_zh": "兰卡威",
    "country": "MY",
@@ -5083,6 +5003,40 @@
     "note": "免签 30 天"
    },
    "visited": true
+  },
+  {
+   "origin": "KUL",
+   "dest": "DPS",
+   "price": 791.0,
+   "depart": "2027-01-06",
+   "return": "2027-01-10",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 1993,
+   "airline": "Batik Air Malaysia (OD)",
+   "flight_number": 306,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "gate": "Flightnetwork",
+   "id": "KUL-DPS|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 854.0,
+   "ratio": 0.927,
+   "per_km": 0.1984,
+   "dest_name": "Denpasar (Bali)",
+   "dest_name_zh": "巴厘",
+   "country": "ID",
+   "lat": -8.6704582,
+   "lon": 115.2126293,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签 30 天"
+   },
+   "visited": false
   },
   {
    "origin": "KUL",
@@ -9728,25 +9682,24 @@
   {
    "origin": "KUL",
    "dest": "JED",
-   "price": 4064.0,
+   "price": 4067.0,
    "depart": "2026-12-23",
    "return": "2027-01-04",
    "one_way": false,
    "trip_class": 0,
    "transfers": 0,
-   "distance": 7040,
-   "airline": "AirAsia X (D7)",
-   "flight_number": 700,
-   "found_at": null,
-   "source": "aviasales-cheap",
+   "distance": 7064,
+   "airline": null,
    "gate": "Tickets",
+   "found_at": "2026-12-22T06:44:29",
+   "source": "aviasales-latest",
    "id": "KUL-JED|RT|0",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 3837.0,
-   "ratio": 1.059,
-   "per_km": 0.2886,
+   "ratio": 1.06,
+   "per_km": 0.2879,
    "dest_name": "Jeddah",
    "dest_name_zh": "吉达",
    "country": "SA",
@@ -26620,180 +26573,6 @@
    [
     "2026-12-23",
     948.0
-   ]
-  ],
-  "KUL-DPS|RT|0": [
-   [
-    "2026-11-11",
-    896.0
-   ],
-   [
-    "2026-11-12",
-    896.0
-   ],
-   [
-    "2026-11-13",
-    900.0
-   ],
-   [
-    "2026-11-14",
-    900.0
-   ],
-   [
-    "2026-11-15",
-    881.0
-   ],
-   [
-    "2026-11-16",
-    880.0
-   ],
-   [
-    "2026-11-17",
-    899.0
-   ],
-   [
-    "2026-11-18",
-    896.0
-   ],
-   [
-    "2026-11-19",
-    897.0
-   ],
-   [
-    "2026-11-20",
-    881.0
-   ],
-   [
-    "2026-11-21",
-    867.0
-   ],
-   [
-    "2026-11-22",
-    850.0
-   ],
-   [
-    "2026-11-23",
-    840.0
-   ],
-   [
-    "2026-11-24",
-    855.0
-   ],
-   [
-    "2026-11-25",
-    873.0
-   ],
-   [
-    "2026-11-26",
-    886.0
-   ],
-   [
-    "2026-11-27",
-    856.0
-   ],
-   [
-    "2026-11-28",
-    829.0
-   ],
-   [
-    "2026-11-29",
-    829.0
-   ],
-   [
-    "2026-11-30",
-    869.0
-   ],
-   [
-    "2026-12-01",
-    867.0
-   ],
-   [
-    "2026-12-02",
-    857.0
-   ],
-   [
-    "2026-12-03",
-    856.0
-   ],
-   [
-    "2026-12-04",
-    854.0
-   ],
-   [
-    "2026-12-05",
-    815.0
-   ],
-   [
-    "2026-12-06",
-    815.0
-   ],
-   [
-    "2026-12-07",
-    843.0
-   ],
-   [
-    "2026-12-08",
-    840.0
-   ],
-   [
-    "2026-12-09",
-    841.0
-   ],
-   [
-    "2026-12-10",
-    842.0
-   ],
-   [
-    "2026-12-11",
-    851.0
-   ],
-   [
-    "2026-12-12",
-    853.0
-   ],
-   [
-    "2026-12-13",
-    805.0
-   ],
-   [
-    "2026-12-14",
-    858.0
-   ],
-   [
-    "2026-12-15",
-    828.0
-   ],
-   [
-    "2026-12-16",
-    827.0
-   ],
-   [
-    "2026-12-17",
-    828.0
-   ],
-   [
-    "2026-12-18",
-    815.0
-   ],
-   [
-    "2026-12-19",
-    828.0
-   ],
-   [
-    "2026-12-20",
-    805.0
-   ],
-   [
-    "2026-12-21",
-    799.0
-   ],
-   [
-    "2026-12-22",
-    782.0
-   ],
-   [
-    "2026-12-23",
-    293.0
    ]
   ],
   "KUL-HUI|OW|0": [
