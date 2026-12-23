@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-23T10:26:31.485596+08:00",
+ "updated_at": "2026-12-23T10:40:57.183755+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1153,
-  "routes": 779,
+  "fares_scanned": 1154,
+  "routes": 780,
   "bug": 0,
   "great": 5,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1153
+   "count": 1154
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -12111,6 +12111,39 @@
     "status": "free",
     "label": "免签",
     "note": "免签 30 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "CEK",
+   "price": 6598.0,
+   "depart": "2027-04-04",
+   "return": "2027-05-01",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 6861,
+   "airline": null,
+   "gate": "Kupi.com",
+   "found_at": "2026-12-23T02:39:36",
+   "source": "aviasales-latest",
+   "id": "KUL-CEK|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 6005.0,
+   "ratio": 1.099,
+   "per_km": 0.4808,
+   "dest_name": "Chelyabinsk",
+   "dest_name_zh": "车里雅宾斯克",
+   "country": "RU",
+   "lat": 55.1644419,
+   "lon": 61.4368432,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天（据报道延至 2027 年底）"
    },
    "visited": false
   },
