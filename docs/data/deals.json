@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-24T00:13:48.725424+08:00",
+ "updated_at": "2026-12-24T00:28:11.594323+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1156,
+  "fares_scanned": 1153,
   "routes": 777,
   "bug": 0,
   "great": 6,
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1156
+   "count": 1153
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -148,12 +148,7 @@
     "label": "落地签/电子签",
     "note": "落地签 30 天"
    },
-   "visited": false,
-   "back": {
-    "price": 474.0,
-    "depart": "2027-07-02"
-   },
-   "rt_ref": 791.0
+   "visited": false
   },
   {
    "origin": "KUL",
@@ -632,7 +627,7 @@
   {
    "origin": "KUL",
    "dest": "PER",
-   "price": 6665.0,
+   "price": 6768.0,
    "depart": "2027-02-09",
    "return": "2027-02-16",
    "one_way": false,
@@ -640,16 +635,16 @@
    "transfers": 0,
    "distance": 4140,
    "airline": null,
-   "gate": "Trip.com",
-   "found_at": "2026-12-20T12:51:18Z",
+   "gate": "Turna.com",
+   "found_at": "2026-12-23T15:46:35Z",
    "source": "aviasales-latest",
    "id": "KUL-PER|RT|1",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 8228.0,
-   "ratio": 0.81,
-   "per_km": 0.805,
+   "ratio": 0.823,
+   "per_km": 0.8174,
    "dest_name": "Perth",
    "dest_name_zh": "佩斯",
    "country": "AU",
@@ -773,7 +768,7 @@
    "distance": 10020,
    "airline": null,
    "gate": "Turna.com",
-   "found_at": "2026-12-23T14:52:24Z",
+   "found_at": "2026-12-23T15:46:49Z",
    "source": "aviasales-latest",
    "id": "KUL-MIL|RT|1",
    "type": "fare",
@@ -2059,12 +2054,7 @@
      "label": "落地签/电子签",
      "note": "落地签 30 天"
     },
-    "visited": false,
-    "back": {
-     "price": 474.0,
-     "depart": "2027-07-02"
-    },
-    "rt_ref": 791.0
+    "visited": false
    },
    "target_ow": 391,
    "trend": [
@@ -14085,12 +14075,7 @@
     "label": "落地签/电子签",
     "note": "落地签 30 天"
    },
-   "visited": false,
-   "back": {
-    "price": 474.0,
-    "depart": "2027-07-02"
-   },
-   "rt_ref": 791.0
+   "visited": false
   },
   {
    "origin": "KUL",
