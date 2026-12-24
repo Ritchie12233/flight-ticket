@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-24T10:39:02.765194+08:00",
+ "updated_at": "2026-12-24T10:53:34.489312+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1138,
-  "routes": 766,
+  "fares_scanned": 1139,
+  "routes": 767,
   "bug": 0,
   "great": 5,
   "target": 2
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1138
+   "count": 1139
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -13566,7 +13566,7 @@
    "origin": "KUL",
    "dest": "PDG",
    "price": 209.0,
-   "depart": "2027-01-20",
+   "depart": "2027-01-23",
    "return": null,
    "one_way": true,
    "trip_class": 0,
@@ -13574,7 +13574,7 @@
    "distance": 424,
    "airline": null,
    "gate": "Kiwi.com",
-   "found_at": "2026-12-17T11:38:09",
+   "found_at": "2026-12-17T11:38:36",
    "source": "aviasales-latest",
    "id": "KUL-PDG|OW|0",
    "type": "fare",
@@ -18554,6 +18554,39 @@
     "note": "免签 30 天"
    },
    "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "KWE",
+   "price": 1418.0,
+   "depart": "2027-03-10",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 2700,
+   "airline": null,
+   "gate": "City.Travel",
+   "found_at": "2026-12-24T02:18:33",
+   "source": "aviasales-latest",
+   "id": "KUL-KWE|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1308.0,
+   "ratio": 1.085,
+   "per_km": 0.5252,
+   "dest_name": "Guiyang",
+   "dest_name_zh": "贵阳",
+   "country": "CN",
+   "lat": 26.647661,
+   "lon": 106.630153,
+   "visa": {
+    "status": "free",
+    "label": "国内",
+    "note": "回国，不需要签证"
+   },
+   "visited": true
   },
   {
    "origin": "KUL",
@@ -26501,39 +26534,6 @@
    "country": "US",
    "lat": 37.8043637,
    "lon": -122.2711137,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "PPT",
-   "price": 4625.0,
-   "depart": "2027-02-18",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 12079,
-   "airline": null,
-   "gate": "Trip.com",
-   "found_at": "2026-12-21T09:59:58",
-   "source": "aviasales-latest",
-   "id": "KUL-PPT|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 4952.0,
-   "ratio": 0.934,
-   "per_km": 0.3829,
-   "dest_name": "Papeete",
-   "dest_name_zh": "帕皮堤",
-   "country": "PF",
-   "lat": -17.55963,
-   "lon": -149.60938,
    "visa": {
     "status": "visa",
     "label": "需签证",
