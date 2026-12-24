@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T12:06:57.916914+08:00",
+ "updated_at": "2026-12-24T12:21:18.636762+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -35,7 +35,7 @@
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
-   "ok": false,
+   "ok": true,
    "count": 0
   },
   {
@@ -6220,14 +6220,14 @@
    "origin": "KUL",
    "dest": "BJS",
    "price": 1542.0,
-   "depart": "2027-03-02",
-   "return": "2027-03-29",
+   "depart": "2027-02-22",
+   "return": "2027-02-24",
    "one_way": false,
    "trip_class": 0,
    "transfers": 1,
    "distance": 4349,
    "airline": "China Southern Airlines (CZ)",
-   "flight_number": 5036,
+   "flight_number": 5032,
    "found_at": null,
    "source": "aviasales-cheap",
    "gate": "OneTwoTrip",
