@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-25T00:13:39.711746+08:00",
+ "updated_at": "2026-12-25T00:28:09.851704+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1113,
-  "routes": 747,
+  "fares_scanned": 1115,
+  "routes": 748,
   "bug": 0,
   "great": 5,
   "target": 2
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1113
+   "count": 1115
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -183,7 +183,12 @@
     "label": "落地签/电子签",
     "note": "落地签 30 天"
    },
-   "visited": false
+   "visited": false,
+   "back": {
+    "price": 469.0,
+    "depart": "2027-07-02"
+   },
+   "rt_ref": 781.0
   },
   {
    "origin": "KUL",
@@ -887,6 +892,39 @@
     "status": "visa",
     "label": "需签证",
     "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "KOS",
+   "price": 11157.0,
+   "depart": "2027-03-08",
+   "return": "2027-03-20",
+   "one_way": false,
+   "trip_class": 1,
+   "transfers": 2,
+   "distance": 896,
+   "airline": null,
+   "gate": "OneTwoTrip",
+   "found_at": "2026-12-24T16:04:15Z",
+   "source": "aviasales-latest",
+   "id": "KUL-KOS|RT|1",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 11476.0,
+   "ratio": 0.972,
+   "per_km": 6.226,
+   "dest_name": "Sihanoukville",
+   "dest_name_zh": "西哈努克城",
+   "country": "KH",
+   "lat": 10.633333,
+   "lon": 103.5,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签 30 天"
    },
    "visited": false
   },
@@ -2161,7 +2199,12 @@
      "label": "落地签/电子签",
      "note": "落地签 30 天"
     },
-    "visited": false
+    "visited": false,
+    "back": {
+     "price": 469.0,
+     "depart": "2027-07-02"
+    },
+    "rt_ref": 781.0
    },
    "target_ow": 391,
    "trend": [
@@ -13995,7 +14038,12 @@
     "label": "落地签/电子签",
     "note": "落地签 30 天"
    },
-   "visited": false
+   "visited": false,
+   "back": {
+    "price": 469.0,
+    "depart": "2027-07-02"
+   },
+   "rt_ref": 781.0
   },
   {
    "origin": "KUL",
@@ -27502,6 +27550,14 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-25T00:28:09.851704+08:00",
+   "title": "🎯 到达目标价 吉隆坡→巴厘 ¥384【落地签/电子签】",
+   "url": "https://www.aviasales.com/search/KUL0501DPS1",
+   "channels": [
+    "ntfy"
+   ]
+  },
   {
    "at": "2026-12-24T09:12:01.544349+08:00",
    "title": "🎯 到达目标价 吉隆坡→伊斯坦布尔 ¥1,084【免签】",
