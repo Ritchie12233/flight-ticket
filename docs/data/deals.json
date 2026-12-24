@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-25T06:00:49.251314+08:00",
+ "updated_at": "2026-12-25T06:15:10.695190+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1096,
-  "routes": 746,
+  "fares_scanned": 1099,
+  "routes": 748,
   "bug": 0,
   "great": 5,
   "target": 2
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1096
+   "count": 1099
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -13104,6 +13104,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "PNP",
+   "price": 11503.0,
+   "depart": "2027-01-11",
+   "return": "2027-01-17",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 3,
+   "distance": 5321,
+   "airline": null,
+   "gate": "Kupi.com",
+   "found_at": "2026-12-24T21:43:01",
+   "source": "aviasales-latest",
+   "id": "KUL-PNP|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": null,
+   "ratio": null,
+   "per_km": 1.0809,
+   "dest_name": "Popondetta",
+   "dest_name_zh": "Popondetta",
+   "country": "PG",
+   "lat": -8.807474,
+   "lon": 148.30873,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "RIO",
    "price": 11767.0,
    "depart": "2027-03-01",
@@ -18868,7 +18901,7 @@
    "distance": 8178,
    "airline": null,
    "gate": "Kupi.com",
-   "found_at": "2026-12-24T18:17:58",
+   "found_at": "2026-12-24T21:45:20",
    "source": "aviasales-latest",
    "id": "KUL-MOW|OW|0",
    "type": "fare",
