@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T03:36:28.477558+08:00",
+ "updated_at": "2026-12-25T03:50:53.925113+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -35,7 +35,7 @@
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
-   "ok": true,
+   "ok": false,
    "count": 0
   },
   {
@@ -6570,6 +6570,40 @@
   },
   {
    "origin": "KUL",
+   "dest": "CMB",
+   "price": 1591.0,
+   "depart": "2027-01-05",
+   "return": "2027-01-14",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 2455,
+   "airline": "Air India (AI)",
+   "flight_number": 2387,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "gate": "Trip.com",
+   "id": "KUL-CMB|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1570.0,
+   "ratio": 1.014,
+   "per_km": 0.3241,
+   "dest_name": "Colombo",
+   "dest_name_zh": "科伦坡",
+   "country": "LK",
+   "lat": 6.927468,
+   "lon": 79.848358,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "免费 ETA（2026-05 起）"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "LDU",
    "price": 1593.0,
    "depart": "2027-02-11",
@@ -6798,39 +6832,6 @@
     "note": "回国，不需要签证"
    },
    "visited": true
-  },
-  {
-   "origin": "KUL",
-   "dest": "CMB",
-   "price": 1638.0,
-   "depart": "2027-01-29",
-   "return": "2027-02-09",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 2465,
-   "airline": null,
-   "gate": "Trip.com",
-   "found_at": "2026-12-22T04:06:00",
-   "source": "aviasales-latest",
-   "id": "KUL-CMB|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 1570.0,
-   "ratio": 1.044,
-   "per_km": 0.3323,
-   "dest_name": "Colombo",
-   "dest_name_zh": "科伦坡",
-   "country": "LK",
-   "lat": 6.927468,
-   "lon": 79.848358,
-   "visa": {
-    "status": "easy",
-    "label": "落地签/电子签",
-    "note": "免费 ETA（2026-05 起）"
-   },
-   "visited": false
   },
   {
    "origin": "KUL",
