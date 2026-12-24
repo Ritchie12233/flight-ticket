@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-25T06:44:28.327300+08:00",
+ "updated_at": "2026-12-25T06:58:57.750867+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1099,
-  "routes": 748,
+  "fares_scanned": 1101,
+  "routes": 749,
   "bug": 0,
   "great": 5,
   "target": 2
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1099
+   "count": 1101
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -11751,6 +11751,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "HRE",
+   "price": 5974.0,
+   "depart": "2027-02-15",
+   "return": "2027-03-24",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 8061,
+   "airline": null,
+   "gate": "Vayama",
+   "found_at": "2026-12-24T22:33:58",
+   "source": "aviasales-latest",
+   "id": "KUL-HRE|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": null,
+   "ratio": null,
+   "per_km": 0.3705,
+   "dest_name": "Harare",
+   "dest_name_zh": "哈拉雷",
+   "country": "ZW",
+   "lat": -17.8251657,
+   "lon": 31.03351,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "OSS",
    "price": 6000.0,
    "depart": "2027-01-04",
@@ -13865,6 +13898,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "PQC",
+   "price": 350.0,
+   "depart": "2027-04-08",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 862,
+   "airline": null,
+   "gate": "Kiwi.com",
+   "found_at": "2026-12-24T22:27:48",
+   "source": "aviasales-latest",
+   "id": "KUL-PQC|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 380.0,
+   "ratio": 0.921,
+   "per_km": 0.406,
+   "dest_name": "Phu Quoc",
+   "dest_name_zh": "富国岛",
+   "country": "VN",
+   "lat": 10.223722,
+   "lon": 103.96324,
+   "visa": {
+    "status": "free_partial",
+    "label": "部分免签",
+    "note": "仅富国岛免签 30 天，其他地区需电子签"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "BKI",
    "price": 350.0,
    "depart": "2027-02-27",
@@ -13895,39 +13961,6 @@
     "note": "免签 30 天"
    },
    "visited": true
-  },
-  {
-   "origin": "KUL",
-   "dest": "PQC",
-   "price": 353.0,
-   "depart": "2027-04-05",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 0,
-   "distance": 866,
-   "airline": null,
-   "gate": "Tickets.kz",
-   "found_at": "2026-12-21T06:58:42",
-   "source": "aviasales-latest",
-   "id": "KUL-PQC|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 380.0,
-   "ratio": 0.929,
-   "per_km": 0.4076,
-   "dest_name": "Phu Quoc",
-   "dest_name_zh": "富国岛",
-   "country": "VN",
-   "lat": 10.223722,
-   "lon": 103.96324,
-   "visa": {
-    "status": "free_partial",
-    "label": "部分免签",
-    "note": "仅富国岛免签 30 天，其他地区需电子签"
-   },
-   "visited": false
   },
   {
    "origin": "KUL",
