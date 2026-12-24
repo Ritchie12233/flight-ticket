@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-25T00:42:31.944739+08:00",
+ "updated_at": "2026-12-25T00:57:08.452525+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1116,
-  "routes": 749,
+  "fares_scanned": 1117,
+  "routes": 750,
   "bug": 0,
   "great": 5,
   "target": 2
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1116
+   "count": 1117
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -353,6 +353,39 @@
    "country": "MY",
    "lat": 5.4356367,
    "lon": 100.3091,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
+   },
+   "visited": true
+  },
+  {
+   "origin": "KUL",
+   "dest": "KBR",
+   "price": 1213.0,
+   "depart": "2027-02-17",
+   "return": "2027-02-27",
+   "one_way": false,
+   "trip_class": 1,
+   "transfers": 0,
+   "distance": 386,
+   "airline": null,
+   "gate": "Trip.com",
+   "found_at": "2026-12-24T16:24:54Z",
+   "source": "aviasales-latest",
+   "id": "KUL-KBR|RT|1",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1328.0,
+   "ratio": 0.913,
+   "per_km": 1.5712,
+   "dest_name": "Kota Bharu",
+   "dest_name_zh": "哥达巴鲁",
+   "country": "MY",
+   "lat": 6.124785,
+   "lon": 102.2543825,
    "visa": {
     "status": "free",
     "label": "免签",
