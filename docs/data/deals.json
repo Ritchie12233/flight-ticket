@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T09:12:01.544349+08:00",
+ "updated_at": "2026-12-24T09:26:31.430635+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -78,12 +78,7 @@
     "label": "免签",
     "note": "免签（180 天内累计 90 天，2026-01 起）"
    },
-   "visited": false,
-   "back": {
-    "price": 1485.0,
-    "depart": "2027-05-09"
-   },
-   "rt_ref": 2757.0
+   "visited": false
   },
   {
    "origin": "KUL",
@@ -2837,12 +2832,7 @@
      "label": "免签",
      "note": "免签（180 天内累计 90 天，2026-01 起）"
     },
-    "visited": false,
-    "back": {
-     "price": 1485.0,
-     "depart": "2027-05-09"
-    },
-    "rt_ref": 2757.0
+    "visited": false
    },
    "target_ow": 1100,
    "trend": [
@@ -17405,12 +17395,7 @@
     "label": "免签",
     "note": "免签（180 天内累计 90 天，2026-01 起）"
    },
-   "visited": false,
-   "back": {
-    "price": 1485.0,
-    "depart": "2027-05-09"
-   },
-   "rt_ref": 2757.0
+   "visited": false
   },
   {
    "origin": "KUL",
