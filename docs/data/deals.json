@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-24T18:38:15.302071+08:00",
+ "updated_at": "2026-12-24T18:52:53.531476+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1131,
-  "routes": 760,
+  "fares_scanned": 1132,
+  "routes": 761,
   "bug": 0,
   "great": 5,
   "target": 2
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1131
+   "count": 1132
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -8500,6 +8500,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "USU",
+   "price": 2942.0,
+   "depart": "2027-01-24",
+   "return": "2027-02-02",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 2276,
+   "airline": null,
+   "gate": "Tickets",
+   "found_at": "2026-12-24T10:50:28",
+   "source": "aviasales-latest",
+   "id": "KUL-USU|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 2486.0,
+   "ratio": 1.183,
+   "per_km": 0.6463,
+   "dest_name": "Busuanga",
+   "dest_name_zh": "Busuanga",
+   "country": "PH",
+   "lat": 12.1,
+   "lon": 120.166664,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 14 天（试行，限指定机场入境）"
+   },
+   "visited": true
+  },
+  {
+   "origin": "KUL",
    "dest": "TTE",
    "price": 2953.0,
    "depart": "2027-01-01",
@@ -14489,39 +14522,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "HKG",
-   "price": 432.0,
-   "depart": "2027-03-23",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 0,
-   "distance": 2516,
-   "airline": null,
-   "gate": "Kupi.com",
-   "found_at": "2026-12-20T07:29:02",
-   "source": "aviasales-latest",
-   "id": "KUL-HKG|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 487.0,
-   "ratio": 0.887,
-   "per_km": 0.1717,
-   "dest_name": "Hong Kong",
-   "dest_name_zh": "香港",
-   "country": "HK",
-   "lat": 22.3193039,
-   "lon": 114.1693611,
-   "visa": {
-    "status": "easy",
-    "label": "通行证",
-    "note": "凭港澳通行证及有效签注入境"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "DAD",
    "price": 438.0,
    "depart": "2027-03-28",
@@ -14550,6 +14550,39 @@
     "status": "free_partial",
     "label": "部分免签",
     "note": "仅富国岛免签 30 天，其他地区需电子签"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "HKG",
+   "price": 440.0,
+   "depart": "2027-02-23",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 2516,
+   "airline": null,
+   "gate": "Kupi.com",
+   "found_at": "2026-12-19T12:27:26",
+   "source": "aviasales-latest",
+   "id": "KUL-HKG|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 487.0,
+   "ratio": 0.903,
+   "per_km": 0.1749,
+   "dest_name": "Hong Kong",
+   "dest_name_zh": "香港",
+   "country": "HK",
+   "lat": 22.3193039,
+   "lon": 114.1693611,
+   "visa": {
+    "status": "easy",
+    "label": "通行证",
+    "note": "凭港澳通行证及有效签注入境"
    },
    "visited": false
   },
