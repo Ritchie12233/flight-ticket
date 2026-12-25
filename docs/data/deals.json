@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-26T05:12:13.695713+08:00",
+ "updated_at": "2026-12-26T05:26:36.302669+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1054,
-  "routes": 722,
+  "fares_scanned": 1055,
+  "routes": 723,
   "bug": 0,
   "great": 9,
   "target": 2
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1054
+   "count": 1055
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -19326,7 +19326,7 @@
    "distance": 8716,
    "airline": null,
    "gate": "Авиасейлс",
-   "found_at": "2026-12-25T18:08:25",
+   "found_at": "2026-12-25T20:45:05",
    "source": "aviasales-latest",
    "id": "KUL-LED|OW|0",
    "type": "fare",
@@ -24629,6 +24629,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "YOW",
+   "price": 3652.0,
+   "depart": "2027-04-29",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 3,
+   "distance": 14663,
+   "airline": null,
+   "gate": "Vayama",
+   "found_at": "2026-12-25T21:04:44",
+   "source": "aviasales-latest",
+   "id": "KUL-YOW|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": null,
+   "ratio": null,
+   "per_km": 0.2491,
+   "dest_name": "Ottawa",
+   "dest_name_zh": "渥太华",
+   "country": "CA",
+   "lat": 45.411572,
+   "lon": -75.698194,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "WAS",
    "price": 3656.0,
    "depart": "2027-01-24",
@@ -26272,39 +26305,6 @@
    "country": "GB",
    "lat": 53.583378,
    "lon": -0.34851,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "CCK",
-   "price": 8251.0,
-   "depart": "2027-01-24",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 3,
-   "distance": 1741,
-   "airline": null,
-   "gate": "Kupi.com",
-   "found_at": "2026-12-23T00:53:03",
-   "source": "aviasales-latest",
-   "id": "KUL-CCK|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 5631.0,
-   "ratio": 1.465,
-   "per_km": 4.7392,
-   "dest_name": "Cocos Islands",
-   "dest_name_zh": "科科斯岛",
-   "country": "CC",
-   "lat": -12.166667,
-   "lon": 96.916664,
    "visa": {
     "status": "visa",
     "label": "需签证",
