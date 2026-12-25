@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-25T18:33:55.858249+08:00",
+ "updated_at": "2026-12-25T18:48:30.520205+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
   "fares_scanned": 1087,
   "routes": 742,
   "bug": 0,
-  "great": 6,
+  "great": 7,
   "target": 2
  },
  "channels": [
@@ -152,9 +152,44 @@
   },
   {
    "origin": "KUL",
+   "dest": "ALA",
+   "price": 1046.0,
+   "depart": "2026-12-29",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 5131,
+   "airline": null,
+   "gate": "Aviakassa",
+   "found_at": "2026-12-25T10:19:36",
+   "source": "aviasales-latest",
+   "id": "KUL-ALA|OW|0",
+   "type": "fare",
+   "level": "great",
+   "reasons": [
+    "比近期常规价低 37%"
+   ],
+   "baseline": 1670.0,
+   "ratio": 0.626,
+   "per_km": 0.2039,
+   "dest_name": "Almaty",
+   "dest_name_zh": "阿拉木图",
+   "country": "KZ",
+   "lat": 43.2220146,
+   "lon": 76.8512485,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "DPS",
    "price": 384.0,
-   "depart": "2027-01-22",
+   "depart": "2027-01-24",
    "return": null,
    "one_way": true,
    "trip_class": 0,
@@ -162,7 +197,7 @@
    "distance": 1963,
    "airline": null,
    "gate": "Kiwi.com",
-   "found_at": "2026-12-25T03:52:53",
+   "found_at": "2026-12-25T10:06:45",
    "source": "aviasales-latest",
    "id": "KUL-DPS|OW|0",
    "type": "fare",
@@ -2299,7 +2334,7 @@
     "origin": "KUL",
     "dest": "DPS",
     "price": 384.0,
-    "depart": "2027-01-22",
+    "depart": "2027-01-24",
     "return": null,
     "one_way": true,
     "trip_class": 0,
@@ -2307,7 +2342,7 @@
     "distance": 1963,
     "airline": null,
     "gate": "Kiwi.com",
-    "found_at": "2026-12-25T03:52:53",
+    "found_at": "2026-12-25T10:06:45",
     "source": "aviasales-latest",
     "id": "KUL-DPS|OW|0",
     "type": "fare",
@@ -14067,7 +14102,7 @@
    "origin": "KUL",
    "dest": "DPS",
    "price": 384.0,
-   "depart": "2027-01-22",
+   "depart": "2027-01-24",
    "return": null,
    "one_way": true,
    "trip_class": 0,
@@ -14075,7 +14110,7 @@
    "distance": 1963,
    "airline": null,
    "gate": "Kiwi.com",
-   "found_at": "2026-12-25T03:52:53",
+   "found_at": "2026-12-25T10:06:45",
    "source": "aviasales-latest",
    "id": "KUL-DPS|OW|0",
    "type": "fare",
@@ -17043,6 +17078,41 @@
   },
   {
    "origin": "KUL",
+   "dest": "ALA",
+   "price": 1046.0,
+   "depart": "2026-12-29",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 5131,
+   "airline": null,
+   "gate": "Aviakassa",
+   "found_at": "2026-12-25T10:19:36",
+   "source": "aviasales-latest",
+   "id": "KUL-ALA|OW|0",
+   "type": "fare",
+   "level": "great",
+   "reasons": [
+    "比近期常规价低 37%"
+   ],
+   "baseline": 1670.0,
+   "ratio": 0.626,
+   "per_km": 0.2039,
+   "dest_name": "Almaty",
+   "dest_name_zh": "阿拉木图",
+   "country": "KZ",
+   "lat": 43.2220146,
+   "lon": 76.8512485,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "KTM",
    "price": 1052.0,
    "depart": "2027-01-27",
@@ -17979,7 +18049,7 @@
    "distance": 5371,
    "airline": null,
    "gate": "Aviakassa",
-   "found_at": "2026-12-25T06:15:25",
+   "found_at": "2026-12-25T10:07:12",
    "source": "aviasales-latest",
    "id": "KUL-TAS|OW|0",
    "type": "fare",
@@ -18063,39 +18133,6 @@
     "status": "easy",
     "label": "落地签/电子签",
     "note": "落地签 30 天"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "ALA",
-   "price": 1367.0,
-   "depart": "2026-12-29",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 5131,
-   "airline": null,
-   "gate": "Aviakassa",
-   "found_at": "2026-12-24T13:19:02",
-   "source": "aviasales-latest",
-   "id": "KUL-ALA|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 1670.0,
-   "ratio": 0.818,
-   "per_km": 0.2664,
-   "dest_name": "Almaty",
-   "dest_name_zh": "阿拉木图",
-   "country": "KZ",
-   "lat": 43.2220146,
-   "lon": 76.8512485,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天"
    },
    "visited": false
   },
@@ -26771,6 +26808,188 @@
    [
     "2026-12-25",
     948.0
+   ]
+  ],
+  "KUL-ALA|OW|0": [
+   [
+    "2026-11-11",
+    1638.0
+   ],
+   [
+    "2026-11-12",
+    1634.0
+   ],
+   [
+    "2026-11-13",
+    1742.0
+   ],
+   [
+    "2026-11-14",
+    1742.0
+   ],
+   [
+    "2026-11-15",
+    1760.0
+   ],
+   [
+    "2026-11-16",
+    1790.0
+   ],
+   [
+    "2026-11-17",
+    1792.0
+   ],
+   [
+    "2026-11-18",
+    1731.0
+   ],
+   [
+    "2026-11-19",
+    1398.0
+   ],
+   [
+    "2026-11-20",
+    1392.0
+   ],
+   [
+    "2026-11-21",
+    1392.0
+   ],
+   [
+    "2026-11-22",
+    1730.0
+   ],
+   [
+    "2026-11-23",
+    1731.0
+   ],
+   [
+    "2026-11-24",
+    1743.0
+   ],
+   [
+    "2026-11-25",
+    1748.0
+   ],
+   [
+    "2026-11-26",
+    1560.0
+   ],
+   [
+    "2026-11-27",
+    1559.0
+   ],
+   [
+    "2026-11-28",
+    1648.0
+   ],
+   [
+    "2026-11-29",
+    1590.0
+   ],
+   [
+    "2026-11-30",
+    1601.0
+   ],
+   [
+    "2026-12-01",
+    1703.0
+   ],
+   [
+    "2026-12-02",
+    1720.0
+   ],
+   [
+    "2026-12-03",
+    1712.0
+   ],
+   [
+    "2026-12-04",
+    1713.0
+   ],
+   [
+    "2026-12-05",
+    1743.0
+   ],
+   [
+    "2026-12-06",
+    1734.0
+   ],
+   [
+    "2026-12-07",
+    1734.0
+   ],
+   [
+    "2026-12-08",
+    1738.0
+   ],
+   [
+    "2026-12-09",
+    1568.0
+   ],
+   [
+    "2026-12-10",
+    1624.0
+   ],
+   [
+    "2026-12-11",
+    1681.0
+   ],
+   [
+    "2026-12-12",
+    1715.0
+   ],
+   [
+    "2026-12-13",
+    1701.0
+   ],
+   [
+    "2026-12-14",
+    1491.0
+   ],
+   [
+    "2026-12-15",
+    1523.0
+   ],
+   [
+    "2026-12-16",
+    1699.0
+   ],
+   [
+    "2026-12-17",
+    1660.0
+   ],
+   [
+    "2026-12-18",
+    1448.0
+   ],
+   [
+    "2026-12-19",
+    1449.0
+   ],
+   [
+    "2026-12-20",
+    1541.0
+   ],
+   [
+    "2026-12-21",
+    1498.0
+   ],
+   [
+    "2026-12-22",
+    1397.0
+   ],
+   [
+    "2026-12-23",
+    1358.0
+   ],
+   [
+    "2026-12-24",
+    1364.0
+   ],
+   [
+    "2026-12-25",
+    1046.0
    ]
   ],
   "KUL-DPS|OW|0": [
