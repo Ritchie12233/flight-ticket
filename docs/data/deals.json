@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-25T19:03:03.393410+08:00",
+ "updated_at": "2026-12-25T19:17:19.608852+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1087,
-  "routes": 742,
+  "fares_scanned": 1088,
+  "routes": 743,
   "bug": 0,
   "great": 7,
   "target": 2
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1087
+   "count": 1088
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -11911,6 +11911,39 @@
    "country": "RU",
    "lat": 43.3168796,
    "lon": 45.6814856,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天（据报道延至 2027 年底）"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "OMS",
+   "price": 6147.0,
+   "depart": "2026-12-26",
+   "return": "2027-01-07",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": null,
+   "distance": 6304,
+   "airline": "Batik Air Malaysia (OD)",
+   "flight_number": 2106,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "id": "KUL-OMS|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 6162.0,
+   "ratio": 0.998,
+   "per_km": 0.4875,
+   "dest_name": "Omsk",
+   "dest_name_zh": "鄂木斯克",
+   "country": "RU",
+   "lat": 54.9913545,
+   "lon": 73.3645204,
    "visa": {
     "status": "free",
     "label": "免签",
