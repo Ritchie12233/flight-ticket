@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-25T20:44:35.290546+08:00",
+ "updated_at": "2026-12-25T20:59:15.845716+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1084,
-  "routes": 741,
+  "fares_scanned": 1083,
+  "routes": 740,
   "bug": 1,
   "great": 7,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1084
+   "count": 1083
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -1172,7 +1172,7 @@
    "distance": 5131,
    "airline": null,
    "gate": "Tickets",
-   "found_at": "2026-12-25T11:37:31Z",
+   "found_at": "2026-12-25T12:35:59Z",
    "source": "aviasales-latest",
    "id": "KUL-ALA|RT|1",
    "type": "fare",
@@ -11263,39 +11263,6 @@
     "status": "visa",
     "label": "需签证",
     "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "PKZ",
-   "price": 5412.0,
-   "depart": "2026-12-25",
-   "return": "2027-01-03",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": null,
-   "distance": 1407,
-   "airline": "Firefly (FY)",
-   "flight_number": 1348,
-   "found_at": null,
-   "source": "aviasales-cheap",
-   "id": "KUL-PKZ|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": null,
-   "ratio": null,
-   "per_km": 1.9237,
-   "dest_name": "Pakse",
-   "dest_name_zh": "Pakse",
-   "country": "LA",
-   "lat": 15.1171823,
-   "lon": 105.8159045,
-   "visa": {
-    "status": "easy",
-    "label": "落地签/电子签",
-    "note": "落地签 30 天"
    },
    "visited": false
   },
