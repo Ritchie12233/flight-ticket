@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T09:09:44.963130+08:00",
+ "updated_at": "2026-12-25T09:24:07.326874+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -78,7 +78,12 @@
     "label": "免签",
     "note": "免签（180 天内累计 90 天，2026-01 起）"
    },
-   "visited": false
+   "visited": false,
+   "back": {
+    "price": 1516.0,
+    "depart": "2027-05-09"
+   },
+   "rt_ref": 2728.0
   },
   {
    "origin": "KUL",
@@ -3015,7 +3020,12 @@
      "label": "免签",
      "note": "免签（180 天内累计 90 天，2026-01 起）"
     },
-    "visited": false
+    "visited": false,
+    "back": {
+     "price": 1516.0,
+     "depart": "2027-05-09"
+    },
+    "rt_ref": 2728.0
    },
    "target_ow": 1100,
    "trend": [
@@ -4657,24 +4667,24 @@
   {
    "origin": "KUL",
    "dest": "MES",
-   "price": 461.0,
-   "depart": "2026-12-25",
-   "return": "2026-12-29",
+   "price": 457.0,
+   "depart": "2027-01-12",
+   "return": "2027-01-22",
    "one_way": false,
    "trip_class": 0,
    "transfers": 0,
    "distance": 330,
    "airline": null,
    "gate": "Kiwi.com",
-   "found_at": "2026-12-24T11:05:04",
+   "found_at": "2026-12-25T01:02:51",
    "source": "aviasales-latest",
    "id": "KUL-MES|RT|0",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 528.0,
-   "ratio": 0.874,
-   "per_km": 0.6985,
+   "ratio": 0.866,
+   "per_km": 0.6924,
    "dest_name": "Medan",
    "dest_name_zh": "棉兰",
    "country": "ID",
@@ -13372,15 +13382,15 @@
    "origin": "KUL",
    "dest": "LGK",
    "price": 150.0,
-   "depart": "2027-02-21",
+   "depart": "2027-03-24",
    "return": null,
    "one_way": true,
    "trip_class": 0,
    "transfers": 0,
    "distance": 410,
    "airline": null,
-   "gate": "City.Travel",
-   "found_at": "2026-12-23T09:53:29",
+   "gate": "Авиасейлс",
+   "found_at": "2026-12-25T01:04:13",
    "source": "aviasales-latest",
    "id": "KUL-LGK|OW|0",
    "type": "fare",
@@ -17237,7 +17247,12 @@
     "label": "免签",
     "note": "免签（180 天内累计 90 天，2026-01 起）"
    },
-   "visited": false
+   "visited": false,
+   "back": {
+    "price": 1516.0,
+    "depart": "2027-05-09"
+   },
+   "rt_ref": 2728.0
   },
   {
    "origin": "KUL",
@@ -19815,6 +19830,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "BUH",
+   "price": 1883.0,
+   "depart": "2027-03-02",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 8658,
+   "airline": null,
+   "gate": "Kiwi.com",
+   "found_at": "2026-12-25T00:52:59",
+   "source": "aviasales-latest",
+   "id": "KUL-BUH|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1782.0,
+   "ratio": 1.057,
+   "per_km": 0.2175,
+   "dest_name": "Bucharest",
+   "dest_name_zh": "布加勒斯特",
+   "country": "RO",
+   "lat": 44.437711,
+   "lon": 26.097367,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "MDL",
    "price": 1885.0,
    "depart": "2027-01-14",
@@ -19843,39 +19891,6 @@
     "status": "easy",
     "label": "落地签/电子签",
     "note": "电子签"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "BUH",
-   "price": 1887.0,
-   "depart": "2027-03-02",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 2,
-   "distance": 8658,
-   "airline": null,
-   "gate": "Kiwi.com",
-   "found_at": "2026-12-24T12:44:56",
-   "source": "aviasales-latest",
-   "id": "KUL-BUH|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 1782.0,
-   "ratio": 1.059,
-   "per_km": 0.2179,
-   "dest_name": "Bucharest",
-   "dest_name_zh": "布加勒斯特",
-   "country": "RO",
-   "lat": 44.437711,
-   "lon": 26.097367,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
   },
@@ -25128,6 +25143,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "TNR",
+   "price": 3802.0,
+   "depart": "2027-01-19",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 6394,
+   "airline": null,
+   "gate": "Trip.com",
+   "found_at": "2026-12-25T00:43:29",
+   "source": "aviasales-latest",
+   "id": "KUL-TNR|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 4131.0,
+   "ratio": 0.92,
+   "per_km": 0.5946,
+   "dest_name": "Antananarivo",
+   "dest_name_zh": "塔那那利佛",
+   "country": "MG",
+   "lat": -18.8791902,
+   "lon": 47.5079055,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "DFW",
    "price": 3812.0,
    "depart": "2027-02-10",
@@ -25420,39 +25468,6 @@
     "status": "conditional",
     "label": "有条件免签",
     "note": "持有效美/加/日/英/申根签证可免签"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "TNR",
-   "price": 4135.0,
-   "depart": "2027-01-06",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 3,
-   "distance": 6394,
-   "airline": null,
-   "gate": "Tickets",
-   "found_at": "2026-12-18T08:18:06",
-   "source": "aviasales-latest",
-   "id": "KUL-TNR|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 4131.0,
-   "ratio": 1.001,
-   "per_km": 0.6467,
-   "dest_name": "Antananarivo",
-   "dest_name_zh": "塔那那利佛",
-   "country": "MG",
-   "lat": -18.8791902,
-   "lon": 47.5079055,
-   "visa": {
-    "status": "easy",
-    "label": "落地签/电子签",
-    "note": "落地签"
    },
    "visited": false
   },
@@ -27601,6 +27616,14 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-25T09:24:07.326874+08:00",
+   "title": "🎯 到达目标价 吉隆坡→伊斯坦布尔 ¥1,071【免签】",
+   "url": "https://www.aviasales.com/search/KUL0205IST1",
+   "channels": [
+    "ntfy"
+   ]
+  },
   {
    "at": "2026-12-25T00:28:09.851704+08:00",
    "title": "🎯 到达目标价 吉隆坡→巴厘 ¥384【落地签/电子签】",
