@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-25T13:15:08.927049+08:00",
+ "updated_at": "2026-12-25T13:29:30.701482+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1091,
-  "routes": 744,
+  "fares_scanned": 1092,
+  "routes": 745,
   "bug": 0,
   "great": 5,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1091
+   "count": 1092
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -19942,7 +19942,7 @@
   {
    "origin": "KUL",
    "dest": "WAW",
-   "price": 1911.0,
+   "price": 1906.0,
    "depart": "2027-02-15",
    "return": null,
    "one_way": true,
@@ -19951,15 +19951,15 @@
    "distance": 9160,
    "airline": null,
    "gate": "Kiwi.com",
-   "found_at": "2026-12-24T10:05:10",
+   "found_at": "2026-12-25T05:08:43",
    "source": "aviasales-latest",
    "id": "KUL-WAW|OW|0",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 1822.0,
-   "ratio": 1.049,
-   "per_km": 0.2086,
+   "ratio": 1.046,
+   "per_km": 0.2081,
    "dest_name": "Warsaw",
    "dest_name_zh": "华沙",
    "country": "PL",
@@ -24231,6 +24231,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "ADD",
+   "price": 3159.0,
+   "depart": "2027-08-01",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 6986,
+   "airline": null,
+   "gate": "Clickavia",
+   "found_at": "2026-12-25T05:02:04",
+   "source": "aviasales-latest",
+   "id": "KUL-ADD|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 2644.0,
+   "ratio": 1.195,
+   "per_km": 0.4522,
+   "dest_name": "Addis Ababa",
+   "dest_name_zh": "亚的斯亚贝巴",
+   "country": "ET",
+   "lat": 8.9806034,
+   "lon": 38.7577605,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "IGT",
    "price": 3167.0,
    "depart": "2026-12-30",
@@ -26404,39 +26437,6 @@
     "status": "free",
     "label": "免签",
     "note": "免签"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "TQO",
-   "price": 6322.0,
-   "depart": "2027-03-10",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 4,
-   "distance": 17267,
-   "airline": null,
-   "gate": "Kupi.com",
-   "found_at": "2026-12-22T18:47:46",
-   "source": "aviasales-latest",
-   "id": "KUL-TQO|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 5724.0,
-   "ratio": 1.104,
-   "per_km": 0.3661,
-   "dest_name": "Tulum",
-   "dest_name_zh": "图卢姆",
-   "country": "MX",
-   "lat": 20.211944,
-   "lon": -87.465833,
-   "visa": {
-    "status": "conditional",
-    "label": "有条件免签",
-    "note": "持有效美/加/日/英/申根签证可免签"
    },
    "visited": false
   }
