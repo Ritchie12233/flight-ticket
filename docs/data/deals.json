@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-25T18:19:35.267860+08:00",
+ "updated_at": "2026-12-25T18:33:55.858249+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1085,
-  "routes": 741,
+  "fares_scanned": 1087,
+  "routes": 742,
   "bug": 0,
   "great": 6,
   "target": 2
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1085
+   "count": 1087
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -4787,6 +4787,39 @@
     "note": "落地签 30 天"
    },
    "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "AOR",
+   "price": 480.0,
+   "depart": "2026-12-31",
+   "return": "2027-01-02",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 410,
+   "airline": null,
+   "gate": "Kiwi.com",
+   "found_at": "2026-12-25T10:14:26",
+   "source": "aviasales-latest",
+   "id": "KUL-AOR|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 372.0,
+   "ratio": 1.29,
+   "per_km": 0.5854,
+   "dest_name": "Alor Setar",
+   "dest_name_zh": "亚罗士打",
+   "country": "MY",
+   "lat": 6.1263074,
+   "lon": 100.3671695,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
+   },
+   "visited": true
   },
   {
    "origin": "KUL",
