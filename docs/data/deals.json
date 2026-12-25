@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-25T20:14:58.441302+08:00",
+ "updated_at": "2026-12-25T20:29:25.080540+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1084,
+  "fares_scanned": 1085,
   "routes": 741,
   "bug": 1,
   "great": 7,
@@ -16,16 +16,16 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1084
+   "count": 1085
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
-   "ok": true,
+   "ok": false,
    "count": 0
   },
   {
    "name": "Secret Flying · 错误票价",
-   "ok": true,
+   "ok": false,
    "count": 0
   },
   {
@@ -117,6 +117,41 @@
   },
   {
    "origin": "KUL",
+   "dest": "ALA",
+   "price": 1026.0,
+   "depart": "2026-12-29",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 5131,
+   "airline": null,
+   "gate": "Aviakassa",
+   "found_at": "2026-12-25T11:58:47",
+   "source": "aviasales-latest",
+   "id": "KUL-ALA|OW|0",
+   "type": "fare",
+   "level": "great",
+   "reasons": [
+    "比近期常规价低 39%"
+   ],
+   "baseline": 1670.0,
+   "ratio": 0.614,
+   "per_km": 0.2,
+   "dest_name": "Almaty",
+   "dest_name_zh": "阿拉木图",
+   "country": "KZ",
+   "lat": 43.2220146,
+   "lon": 76.8512485,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "ZUH",
    "price": 948.0,
    "depart": "2027-01-04",
@@ -149,41 +184,6 @@
     "note": "回国，不需要签证"
    },
    "visited": true
-  },
-  {
-   "origin": "KUL",
-   "dest": "ALA",
-   "price": 1046.0,
-   "depart": "2026-12-29",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 5131,
-   "airline": null,
-   "gate": "Aviakassa",
-   "found_at": "2026-12-25T10:19:36",
-   "source": "aviasales-latest",
-   "id": "KUL-ALA|OW|0",
-   "type": "fare",
-   "level": "great",
-   "reasons": [
-    "比近期常规价低 37%"
-   ],
-   "baseline": 1670.0,
-   "ratio": 0.626,
-   "per_km": 0.2039,
-   "dest_name": "Almaty",
-   "dest_name_zh": "阿拉木图",
-   "country": "KZ",
-   "lat": 43.2220146,
-   "lon": 76.8512485,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天"
-   },
-   "visited": false
   },
   {
    "origin": "KUL",
@@ -8793,6 +8793,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "SSH",
+   "price": 3273.0,
+   "depart": "2027-02-09",
+   "return": "2027-02-21",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 7644,
+   "airline": null,
+   "gate": "Wingie",
+   "found_at": "2026-12-25T11:55:24",
+   "source": "aviasales-latest",
+   "id": "KUL-SSH|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 3528.0,
+   "ratio": 0.928,
+   "per_km": 0.2141,
+   "dest_name": "Sharm el Sheikh",
+   "dest_name_zh": "沙姆沙伊赫",
+   "country": "EG",
+   "lat": 27.979357,
+   "lon": 34.385254,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "MOW",
    "price": 3293.0,
    "depart": "2026-12-30",
@@ -8821,39 +8854,6 @@
     "status": "free",
     "label": "免签",
     "note": "免签 30 天（据报道延至 2027 年底）"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "SSH",
-   "price": 3298.0,
-   "depart": "2027-02-09",
-   "return": "2027-02-21",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": null,
-   "distance": 7621,
-   "airline": "Turkish Airlines (TK)",
-   "flight_number": 63,
-   "found_at": null,
-   "source": "aviasales-cheap",
-   "id": "KUL-SSH|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 3528.0,
-   "ratio": 0.935,
-   "per_km": 0.2164,
-   "dest_name": "Sharm el Sheikh",
-   "dest_name_zh": "沙姆沙伊赫",
-   "country": "EG",
-   "lat": 27.979357,
-   "lon": 34.385254,
-   "visa": {
-    "status": "easy",
-    "label": "落地签/电子签",
-    "note": "落地签"
    },
    "visited": false
   },
@@ -17117,6 +17117,41 @@
   },
   {
    "origin": "KUL",
+   "dest": "ALA",
+   "price": 1026.0,
+   "depart": "2026-12-29",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 5131,
+   "airline": null,
+   "gate": "Aviakassa",
+   "found_at": "2026-12-25T11:58:47",
+   "source": "aviasales-latest",
+   "id": "KUL-ALA|OW|0",
+   "type": "fare",
+   "level": "great",
+   "reasons": [
+    "比近期常规价低 39%"
+   ],
+   "baseline": 1670.0,
+   "ratio": 0.614,
+   "per_km": 0.2,
+   "dest_name": "Almaty",
+   "dest_name_zh": "阿拉木图",
+   "country": "KZ",
+   "lat": 43.2220146,
+   "lon": 76.8512485,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "LWY",
    "price": 1039.0,
    "depart": "2026-12-31",
@@ -17147,41 +17182,6 @@
     "note": "免签 30 天"
    },
    "visited": true
-  },
-  {
-   "origin": "KUL",
-   "dest": "ALA",
-   "price": 1046.0,
-   "depart": "2026-12-29",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 5131,
-   "airline": null,
-   "gate": "Aviakassa",
-   "found_at": "2026-12-25T10:19:36",
-   "source": "aviasales-latest",
-   "id": "KUL-ALA|OW|0",
-   "type": "fare",
-   "level": "great",
-   "reasons": [
-    "比近期常规价低 37%"
-   ],
-   "baseline": 1670.0,
-   "ratio": 0.626,
-   "per_km": 0.2039,
-   "dest_name": "Almaty",
-   "dest_name_zh": "阿拉木图",
-   "country": "KZ",
-   "lat": 43.2220146,
-   "lon": 76.8512485,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天"
-   },
-   "visited": false
   },
   {
    "origin": "KUL",
@@ -18915,7 +18915,7 @@
    "distance": 8178,
    "airline": null,
    "gate": "Kupi.com",
-   "found_at": "2026-12-25T10:54:39",
+   "found_at": "2026-12-25T12:03:52",
    "source": "aviasales-latest",
    "id": "KUL-MOW|OW|0",
    "type": "fare",
@@ -19863,7 +19863,7 @@
   {
    "origin": "KUL",
    "dest": "KZN",
-   "price": 1880.0,
+   "price": 1878.0,
    "depart": "2026-12-28",
    "return": null,
    "one_way": true,
@@ -19872,7 +19872,7 @@
    "distance": 7498,
    "airline": null,
    "gate": "Kupi.com",
-   "found_at": "2026-12-24T17:59:53",
+   "found_at": "2026-12-25T12:06:23",
    "source": "aviasales-latest",
    "id": "KUL-KZN|OW|0",
    "type": "fare",
@@ -19880,7 +19880,7 @@
    "reasons": [],
    "baseline": 2221.0,
    "ratio": 0.846,
-   "per_km": 0.2507,
+   "per_km": 0.2505,
    "dest_name": "Kazan",
    "dest_name_zh": "喀山",
    "country": "RU",
@@ -20920,7 +20920,7 @@
    "origin": "KUL",
    "dest": "MRV",
    "price": 2119.0,
-   "depart": "2027-02-16",
+   "depart": "2027-02-17",
    "return": null,
    "one_way": true,
    "trip_class": 0,
@@ -20928,7 +20928,7 @@
    "distance": 7341,
    "airline": null,
    "gate": "Kupi.com",
-   "found_at": "2026-12-23T05:25:04",
+   "found_at": "2026-12-23T05:23:45",
    "source": "aviasales-latest",
    "id": "KUL-MRV|OW|0",
    "type": "fare",
@@ -21107,6 +21107,39 @@
    "country": "RU",
    "lat": 56.3268684,
    "lon": 44.0058793,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天（据报道延至 2027 年底）"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "OGZ",
+   "price": 2157.0,
+   "depart": "2026-12-30",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 7188,
+   "airline": null,
+   "gate": "Clickavia",
+   "found_at": "2026-12-25T12:13:35",
+   "source": "aviasales-latest",
+   "id": "KUL-OGZ|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 2388.0,
+   "ratio": 0.903,
+   "per_km": 0.3001,
+   "dest_name": "Vladikavkaz",
+   "dest_name_zh": "弗拉季高加索",
+   "country": "RU",
+   "lat": 43.0252344,
+   "lon": 44.6659759,
    "visa": {
     "status": "free",
     "label": "免签",
@@ -21342,39 +21375,6 @@
     "status": "visa",
     "label": "需签证",
     "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "OGZ",
-   "price": 2203.0,
-   "depart": "2026-12-30",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 7186,
-   "airline": null,
-   "gate": "Clickavia",
-   "found_at": "2026-12-22T23:12:09",
-   "source": "aviasales-latest",
-   "id": "KUL-OGZ|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 2388.0,
-   "ratio": 0.923,
-   "per_km": 0.3066,
-   "dest_name": "Vladikavkaz",
-   "dest_name_zh": "弗拉季高加索",
-   "country": "RU",
-   "lat": 43.0252344,
-   "lon": 44.6659759,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天（据报道延至 2027 年底）"
    },
    "visited": false
   },
@@ -26832,56 +26832,6 @@
     916.0
    ]
   ],
-  "KUL-ZUH|OW|0": [
-   [
-    "2026-12-01",
-    1524.0
-   ],
-   [
-    "2026-12-02",
-    1534.0
-   ],
-   [
-    "2026-12-03",
-    1525.0
-   ],
-   [
-    "2026-12-04",
-    1521.0
-   ],
-   [
-    "2026-12-05",
-    1526.0
-   ],
-   [
-    "2026-12-06",
-    1519.0
-   ],
-   [
-    "2026-12-07",
-    1519.0
-   ],
-   [
-    "2026-12-08",
-    1522.0
-   ],
-   [
-    "2026-12-09",
-    1555.0
-   ],
-   [
-    "2026-12-23",
-    948.0
-   ],
-   [
-    "2026-12-24",
-    950.0
-   ],
-   [
-    "2026-12-25",
-    948.0
-   ]
-  ],
   "KUL-ALA|OW|0": [
    [
     "2026-11-11",
@@ -27061,7 +27011,57 @@
    ],
    [
     "2026-12-25",
-    1046.0
+    1026.0
+   ]
+  ],
+  "KUL-ZUH|OW|0": [
+   [
+    "2026-12-01",
+    1524.0
+   ],
+   [
+    "2026-12-02",
+    1534.0
+   ],
+   [
+    "2026-12-03",
+    1525.0
+   ],
+   [
+    "2026-12-04",
+    1521.0
+   ],
+   [
+    "2026-12-05",
+    1526.0
+   ],
+   [
+    "2026-12-06",
+    1519.0
+   ],
+   [
+    "2026-12-07",
+    1519.0
+   ],
+   [
+    "2026-12-08",
+    1522.0
+   ],
+   [
+    "2026-12-09",
+    1555.0
+   ],
+   [
+    "2026-12-23",
+    948.0
+   ],
+   [
+    "2026-12-24",
+    950.0
+   ],
+   [
+    "2026-12-25",
+    948.0
    ]
   ],
   "KUL-DPS|RT|0": [
