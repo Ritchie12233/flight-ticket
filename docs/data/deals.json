@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-26T03:59:51.043612+08:00",
+ "updated_at": "2026-12-26T04:14:17.235365+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1051,
-  "routes": 719,
+  "fares_scanned": 1052,
+  "routes": 720,
   "bug": 0,
   "great": 9,
   "target": 2
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1051
+   "count": 1052
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -1275,7 +1275,7 @@
    "distance": 5131,
    "airline": null,
    "gate": "Gotogate",
-   "found_at": "2026-12-25T18:36:09Z",
+   "found_at": "2026-12-25T19:35:56Z",
    "source": "aviasales-latest",
    "id": "KUL-ALA|RT|1",
    "type": "fare",
@@ -1458,6 +1458,39 @@
     "status": "free",
     "label": "免签",
     "note": "免签 90 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "LED",
+   "price": 22499.0,
+   "depart": "2027-06-01",
+   "return": "2027-06-22",
+   "one_way": false,
+   "trip_class": 1,
+   "transfers": 1,
+   "distance": 8716,
+   "airline": null,
+   "gate": "Trip.com",
+   "found_at": "2026-12-25T19:48:26Z",
+   "source": "aviasales-latest",
+   "id": "KUL-LED|RT|1",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 19155.0,
+   "ratio": 1.175,
+   "per_km": 1.2907,
+   "dest_name": "Saint Petersburg",
+   "dest_name_zh": "圣彼得堡",
+   "country": "RU",
+   "lat": 59.9310584,
+   "lon": 30.3609096,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天（据报道延至 2027 年底）"
    },
    "visited": false
   },
