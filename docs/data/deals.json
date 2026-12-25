@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-25T20:59:15.845716+08:00",
+ "updated_at": "2026-12-25T21:13:51.602847+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1083,
+  "fares_scanned": 1084,
   "routes": 740,
   "bug": 1,
   "great": 7,
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1083
+   "count": 1084
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -18882,7 +18882,7 @@
    "distance": 8178,
    "airline": null,
    "gate": "Kupi.com",
-   "found_at": "2026-12-25T12:03:52",
+   "found_at": "2026-12-25T13:02:00",
    "source": "aviasales-latest",
    "id": "KUL-MOW|OW|0",
    "type": "fare",
@@ -19443,7 +19443,7 @@
    "distance": 8716,
    "airline": null,
    "gate": "Kupi.com",
-   "found_at": "2026-12-25T08:07:53",
+   "found_at": "2026-12-25T12:56:52",
    "source": "aviasales-latest",
    "id": "KUL-LED|OW|0",
    "type": "fare",
@@ -25307,39 +25307,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "AHB",
-   "price": 3889.0,
-   "depart": "2026-12-25",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 2,
-   "distance": 6651,
-   "airline": null,
-   "gate": "Mytrip.com",
-   "found_at": "2026-12-24T22:01:20",
-   "source": "aviasales-latest",
-   "id": "KUL-AHB|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": null,
-   "ratio": null,
-   "per_km": 0.5847,
-   "dest_name": "Abha",
-   "dest_name_zh": "Abha",
-   "country": "SA",
-   "lat": 18.2464685,
-   "lon": 42.5117238,
-   "visa": {
-    "status": "easy",
-    "label": "落地签/电子签",
-    "note": "落地签 / 电子签"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "KTA",
    "price": 3908.0,
    "depart": "2027-02-07",
@@ -25401,6 +25368,39 @@
     "status": "free",
     "label": "免签",
     "note": "免签 30 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "AHB",
+   "price": 3959.0,
+   "depart": "2026-12-25",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 6651,
+   "airline": null,
+   "gate": "Kiwi.com",
+   "found_at": "2026-12-24T22:01:20",
+   "source": "aviasales-latest",
+   "id": "KUL-AHB|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": null,
+   "ratio": null,
+   "per_km": 0.5952,
+   "dest_name": "Abha",
+   "dest_name_zh": "Abha",
+   "country": "SA",
+   "lat": 18.2464685,
+   "lon": 42.5117238,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签 / 电子签"
    },
    "visited": false
   },
