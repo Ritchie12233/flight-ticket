@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T00:22:53.408394+08:00",
+ "updated_at": "2026-12-26T00:37:11.614254+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -253,7 +253,12 @@
     "label": "落地签/电子签",
     "note": "落地签 30 天"
    },
-   "visited": false
+   "visited": false,
+   "back": {
+    "price": 468.0,
+    "depart": "2027-07-02"
+   },
+   "rt_ref": 779.0
   },
   {
    "origin": "KUL",
@@ -2447,7 +2452,12 @@
      "label": "落地签/电子签",
      "note": "落地签 30 天"
     },
-    "visited": false
+    "visited": false,
+    "back": {
+     "price": 468.0,
+     "depart": "2027-07-02"
+    },
+    "rt_ref": 779.0
    },
    "target_ow": 391,
    "trend": [
@@ -14053,7 +14063,12 @@
     "label": "落地签/电子签",
     "note": "落地签 30 天"
    },
-   "visited": false
+   "visited": false,
+   "back": {
+    "price": 468.0,
+    "depart": "2027-07-02"
+   },
+   "rt_ref": 779.0
   },
   {
    "origin": "KUL",
@@ -18765,7 +18780,7 @@
    "distance": 8178,
    "airline": null,
    "gate": "Kupi.com",
-   "found_at": "2026-12-25T15:24:45",
+   "found_at": "2026-12-25T16:12:15",
    "source": "aviasales-latest",
    "id": "KUL-MOW|OW|0",
    "type": "fare",
@@ -19679,6 +19694,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "KZN",
+   "price": 1875.0,
+   "depart": "2026-12-28",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 7498,
+   "airline": null,
+   "gate": "Aviakassa",
+   "found_at": "2026-12-25T16:06:00",
+   "source": "aviasales-latest",
+   "id": "KUL-KZN|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 2216.0,
+   "ratio": 0.846,
+   "per_km": 0.2501,
+   "dest_name": "Kazan",
+   "dest_name_zh": "喀山",
+   "country": "RU",
+   "lat": 55.7878944,
+   "lon": 49.1233294,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天（据报道延至 2027 年底）"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "LED",
    "price": 1876.0,
    "depart": "2026-12-28",
@@ -19703,39 +19751,6 @@
    "country": "RU",
    "lat": 59.9310584,
    "lon": 30.3609096,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天（据报道延至 2027 年底）"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "KZN",
-   "price": 1878.0,
-   "depart": "2026-12-28",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 7498,
-   "airline": null,
-   "gate": "Kupi.com",
-   "found_at": "2026-12-25T12:06:23",
-   "source": "aviasales-latest",
-   "id": "KUL-KZN|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 2216.0,
-   "ratio": 0.847,
-   "per_km": 0.2505,
-   "dest_name": "Kazan",
-   "dest_name_zh": "喀山",
-   "country": "RU",
-   "lat": 55.7878944,
-   "lon": 49.1233294,
    "visa": {
     "status": "free",
     "label": "免签",
@@ -27925,6 +27940,14 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-26T00:37:11.614254+08:00",
+   "title": "🎯 到达目标价 吉隆坡→巴厘 ¥384【落地签/电子签】",
+   "url": "https://www.aviasales.com/search/KUL2201DPS1",
+   "channels": [
+    "ntfy"
+   ]
+  },
   {
    "at": "2026-12-25T19:31:47.342132+08:00",
    "title": "🔥 疑似BUG价 吉隆坡→巴厘 ¥156【落地签/电子签】",
