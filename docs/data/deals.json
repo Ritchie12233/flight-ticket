@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-25T20:00:35.346755+08:00",
+ "updated_at": "2026-12-25T20:14:58.441302+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1083,
-  "routes": 740,
+  "fares_scanned": 1084,
+  "routes": 741,
   "bug": 1,
   "great": 7,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1083
+   "count": 1084
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -8826,6 +8826,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "SSH",
+   "price": 3298.0,
+   "depart": "2027-02-09",
+   "return": "2027-02-21",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": null,
+   "distance": 7621,
+   "airline": "Turkish Airlines (TK)",
+   "flight_number": 63,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "id": "KUL-SSH|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 3528.0,
+   "ratio": 0.935,
+   "per_km": 0.2164,
+   "dest_name": "Sharm el Sheikh",
+   "dest_name_zh": "沙姆沙伊赫",
+   "country": "EG",
+   "lat": 27.979357,
+   "lon": 34.385254,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "SPK",
    "price": 3318.0,
    "depart": "2027-03-12",
@@ -10245,40 +10278,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "PKZ",
-   "price": 4326.0,
-   "depart": "2026-12-25",
-   "return": "2027-01-03",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 2,
-   "distance": 1407,
-   "airline": "AirAsia (AK)",
-   "flight_number": 896,
-   "found_at": null,
-   "source": "aviasales-cheap",
-   "gate": "Kiwi.com",
-   "id": "KUL-PKZ|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": null,
-   "ratio": null,
-   "per_km": 1.5377,
-   "dest_name": "Pakse",
-   "dest_name_zh": "Pakse",
-   "country": "LA",
-   "lat": 15.1171823,
-   "lon": 105.8159045,
-   "visa": {
-    "status": "easy",
-    "label": "落地签/电子签",
-    "note": "落地签 30 天"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "CMN",
    "price": 4329.0,
    "depart": "2027-01-24",
@@ -11231,6 +11230,39 @@
     "status": "free",
     "label": "免签",
     "note": "免签"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "PKZ",
+   "price": 5355.0,
+   "depart": "2026-12-25",
+   "return": "2027-01-03",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 1412,
+   "airline": null,
+   "gate": "Kiwi.com",
+   "found_at": "2026-12-21T15:03:29",
+   "source": "aviasales-latest",
+   "id": "KUL-PKZ|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": null,
+   "ratio": null,
+   "per_km": 1.8962,
+   "dest_name": "Pakse",
+   "dest_name_zh": "Pakse",
+   "country": "LA",
+   "lat": 15.1171823,
+   "lon": 105.8159045,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签 30 天"
    },
    "visited": false
   },
