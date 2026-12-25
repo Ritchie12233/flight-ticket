@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-26T02:47:33.639362+08:00",
+ "updated_at": "2026-12-26T03:02:02.026777+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1055,
+  "fares_scanned": 1057,
   "routes": 723,
   "bug": 0,
   "great": 9,
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1055
+   "count": 1057
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -30,12 +30,12 @@
   },
   {
    "name": "Google 新闻 · KL 错误票价",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "count": 0
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
-   "ok": true,
+   "ok": false,
    "count": 0
   },
   {
@@ -330,26 +330,26 @@
   {
    "origin": "KUL",
    "dest": "FRA",
-   "price": 9583.0,
-   "depart": "2027-02-10",
-   "return": "2027-03-10",
+   "price": 9227.0,
+   "depart": "2027-03-10",
+   "return": "2027-03-24",
    "one_way": false,
    "trip_class": 1,
    "transfers": 1,
-   "distance": 9995,
+   "distance": 9997,
    "airline": null,
-   "gate": "ЧаБука",
-   "found_at": "2026-12-23T04:53:09Z",
+   "gate": "Ubfly",
+   "found_at": "2026-12-25T18:36:16Z",
    "source": "aviasales-latest",
    "id": "KUL-FRA|RT|1",
    "type": "fare",
    "level": "great",
    "reasons": [
-    "比近期常规价低 46%"
+    "比近期常规价低 48%"
    ],
    "baseline": 17638.0,
-   "ratio": 0.543,
-   "per_km": 0.4794,
+   "ratio": 0.523,
+   "per_km": 0.4615,
    "dest_name": "Frankfurt",
    "dest_name_zh": "法兰克福",
    "country": "DE",
@@ -998,26 +998,26 @@
   {
    "origin": "KUL",
    "dest": "FRA",
-   "price": 9583.0,
-   "depart": "2027-02-10",
-   "return": "2027-03-10",
+   "price": 9227.0,
+   "depart": "2027-03-10",
+   "return": "2027-03-24",
    "one_way": false,
    "trip_class": 1,
    "transfers": 1,
-   "distance": 9995,
+   "distance": 9997,
    "airline": null,
-   "gate": "ЧаБука",
-   "found_at": "2026-12-23T04:53:09Z",
+   "gate": "Ubfly",
+   "found_at": "2026-12-25T18:36:16Z",
    "source": "aviasales-latest",
    "id": "KUL-FRA|RT|1",
    "type": "fare",
    "level": "great",
    "reasons": [
-    "比近期常规价低 46%"
+    "比近期常规价低 48%"
    ],
    "baseline": 17638.0,
-   "ratio": 0.543,
-   "per_km": 0.4794,
+   "ratio": 0.523,
+   "per_km": 0.4615,
    "dest_name": "Frankfurt",
    "dest_name_zh": "法兰克福",
    "country": "DE",
@@ -1232,39 +1232,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "ALA",
-   "price": 13674.0,
-   "depart": "2027-01-13",
-   "return": "2027-01-24",
-   "one_way": false,
-   "trip_class": 1,
-   "transfers": 2,
-   "distance": 5131,
-   "airline": null,
-   "gate": "Tickets",
-   "found_at": "2026-12-25T17:36:24Z",
-   "source": "aviasales-latest",
-   "id": "KUL-ALA|RT|1",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 14012.0,
-   "ratio": 0.976,
-   "per_km": 1.3325,
-   "dest_name": "Almaty",
-   "dest_name_zh": "阿拉木图",
-   "country": "KZ",
-   "lat": 43.2220146,
-   "lon": 76.8512485,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "MUC",
    "price": 13997.0,
    "depart": "2027-03-11",
@@ -1293,6 +1260,39 @@
     "status": "visa",
     "label": "需签证",
     "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "ALA",
+   "price": 14124.0,
+   "depart": "2027-01-13",
+   "return": "2027-01-24",
+   "one_way": false,
+   "trip_class": 1,
+   "transfers": 2,
+   "distance": 5131,
+   "airline": null,
+   "gate": "Gotogate",
+   "found_at": "2026-12-25T18:36:09Z",
+   "source": "aviasales-latest",
+   "id": "KUL-ALA|RT|1",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 14012.0,
+   "ratio": 1.008,
+   "per_km": 1.3763,
+   "dest_name": "Almaty",
+   "dest_name_zh": "阿拉木图",
+   "country": "KZ",
+   "lat": 43.2220146,
+   "lon": 76.8512485,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
    },
    "visited": false
   },
@@ -10192,6 +10192,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "CPT",
+   "price": 4224.0,
+   "depart": "2027-01-27",
+   "return": "2027-02-08",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 9544,
+   "airline": null,
+   "gate": "Kupi.com",
+   "found_at": "2026-12-25T18:22:00",
+   "source": "aviasales-latest",
+   "id": "KUL-CPT|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 5612.0,
+   "ratio": 0.753,
+   "per_km": 0.2213,
+   "dest_name": "Cape Town",
+   "dest_name_zh": "开普敦",
+   "country": "ZA",
+   "lat": -33.9248685,
+   "lon": 18.4240553,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": true
+  },
+  {
+   "origin": "KUL",
    "dest": "TIA",
    "price": 4248.0,
    "depart": "2027-05-01",
@@ -10222,40 +10255,6 @@
     "note": "免签 90 天"
    },
    "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "CPT",
-   "price": 4257.0,
-   "depart": "2027-01-27",
-   "return": "2027-02-08",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 2,
-   "distance": 9583,
-   "airline": "Etihad Airways (EY)",
-   "flight_number": 487,
-   "found_at": null,
-   "source": "aviasales-cheap",
-   "gate": "Kupi.com",
-   "id": "KUL-CPT|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 5612.0,
-   "ratio": 0.759,
-   "per_km": 0.2221,
-   "dest_name": "Cape Town",
-   "dest_name_zh": "开普敦",
-   "country": "ZA",
-   "lat": -33.9248685,
-   "lon": 18.4240553,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": true
   },
   {
    "origin": "KUL",
@@ -27367,7 +27366,7 @@
    ],
    [
     "2026-12-26",
-    9583.0
+    9227.0
    ]
   ],
   "KUL-SPK|RT|1": [
