@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-25T13:58:22.453394+08:00",
+ "updated_at": "2026-12-25T14:12:42.975063+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1084,
+  "fares_scanned": 1085,
   "routes": 741,
   "bug": 0,
   "great": 5,
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1084
+   "count": 1085
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -12507,24 +12507,24 @@
   {
    "origin": "KUL",
    "dest": "YHZ",
-   "price": 8418.0,
+   "price": 8353.0,
    "depart": "2027-10-30",
    "return": "2027-11-18",
    "one_way": false,
    "trip_class": 0,
-   "transfers": null,
-   "distance": 14503,
-   "airline": "Emirates (EK)",
-   "flight_number": 343,
-   "found_at": null,
-   "source": "aviasales-cheap",
+   "transfers": 2,
+   "distance": 14519,
+   "airline": null,
+   "gate": "Gotogate",
+   "found_at": "2026-12-25T05:41:35",
+   "source": "aviasales-latest",
    "id": "KUL-YHZ|RT|0",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": null,
    "ratio": null,
-   "per_km": 0.2902,
+   "per_km": 0.2877,
    "dest_name": "Halifax",
    "dest_name_zh": "哈利法克斯",
    "country": "CA",
