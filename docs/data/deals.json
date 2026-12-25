@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-26T07:07:44.678110+08:00",
+ "updated_at": "2026-12-26T07:22:25.283335+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1058,
-  "routes": 725,
+  "fares_scanned": 1059,
+  "routes": 726,
   "bug": 0,
   "great": 9,
   "target": 2
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1058
+   "count": 1059
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -8500,6 +8500,39 @@
    "country": "AU",
    "lat": -33.8689009,
    "lon": 151.2070914,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "OKA",
+   "price": 2861.0,
+   "depart": "2027-04-23",
+   "return": "2027-05-13",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": null,
+   "distance": 3772,
+   "airline": "HK Express (UO)",
+   "flight_number": 717,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "id": "KUL-OKA|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 3040.0,
+   "ratio": 0.941,
+   "per_km": 0.3792,
+   "dest_name": "Okinawa",
+   "dest_name_zh": "冲绳",
+   "country": "JP",
+   "lat": 26.1201911,
+   "lon": 127.7025012,
    "visa": {
     "status": "visa",
     "label": "需签证",
