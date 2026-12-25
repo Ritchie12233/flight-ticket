@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-25T22:41:40.740856+08:00",
+ "updated_at": "2026-12-25T22:56:06.931258+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1071,
+  "fares_scanned": 1072,
   "routes": 734,
   "bug": 0,
   "great": 7,
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1071
+   "count": 1072
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -1170,7 +1170,7 @@
    "distance": 5131,
    "airline": null,
    "gate": "Tickets",
-   "found_at": "2026-12-25T13:36:12Z",
+   "found_at": "2026-12-25T14:35:59Z",
    "source": "aviasales-latest",
    "id": "KUL-ALA|RT|1",
    "type": "fare",
@@ -9346,40 +9346,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "PRG",
-   "price": 3714.0,
-   "depart": "2027-10-13",
-   "return": "2027-10-22",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 9544,
-   "airline": "Turkish Airlines (TK)",
-   "flight_number": 63,
-   "found_at": null,
-   "source": "aviasales-cheap",
-   "gate": "Gotogate",
-   "id": "KUL-PRG|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 4094.0,
-   "ratio": 0.907,
-   "per_km": 0.1946,
-   "dest_name": "Prague",
-   "dest_name_zh": "布拉格",
-   "country": "CZ",
-   "lat": 50.0755381,
-   "lon": 14.4378005,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "AER",
    "price": 3724.0,
    "depart": "2027-06-01",
@@ -9408,6 +9374,39 @@
     "status": "free",
     "label": "免签",
     "note": "免签 30 天（据报道延至 2027 年底）"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "PRG",
+   "price": 3725.0,
+   "depart": "2027-10-13",
+   "return": "2027-10-22",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 9591,
+   "airline": null,
+   "gate": "Gotogate",
+   "found_at": "2026-12-25T14:22:04",
+   "source": "aviasales-latest",
+   "id": "KUL-PRG|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 4094.0,
+   "ratio": 0.91,
+   "per_km": 0.1942,
+   "dest_name": "Prague",
+   "dest_name_zh": "布拉格",
+   "country": "CZ",
+   "lat": 50.0755381,
+   "lon": 14.4378005,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
   },
