@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T06:01:15.425851+08:00",
+ "updated_at": "2026-12-27T06:15:58.291359+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -30,8 +30,8 @@
   },
   {
    "name": "Google 新闻 · KL 错误票价",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 1
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
@@ -1094,39 +1094,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "ALA",
-   "price": 13701.0,
-   "depart": "2027-01-13",
-   "return": "2027-01-24",
-   "one_way": false,
-   "trip_class": 1,
-   "transfers": 2,
-   "distance": 5131,
-   "airline": null,
-   "gate": "Tickets",
-   "found_at": "2026-12-26T20:36:12Z",
-   "source": "aviasales-latest",
-   "id": "KUL-ALA|RT|1",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 14012.0,
-   "ratio": 0.978,
-   "per_km": 1.3351,
-   "dest_name": "Almaty",
-   "dest_name_zh": "阿拉木图",
-   "country": "KZ",
-   "lat": 43.2220146,
-   "lon": 76.8512485,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "MUC",
    "price": 13997.0,
    "depart": "2027-03-11",
@@ -1155,6 +1122,39 @@
     "status": "visa",
     "label": "需签证",
     "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "ALA",
+   "price": 14212.0,
+   "depart": "2027-01-13",
+   "return": "2027-01-24",
+   "one_way": false,
+   "trip_class": 1,
+   "transfers": 2,
+   "distance": 5131,
+   "airline": null,
+   "gate": "City.Travel",
+   "found_at": "2026-12-26T21:37:01Z",
+   "source": "aviasales-latest",
+   "id": "KUL-ALA|RT|1",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 14012.0,
+   "ratio": 1.014,
+   "per_km": 1.3849,
+   "dest_name": "Almaty",
+   "dest_name_zh": "阿拉木图",
+   "country": "KZ",
+   "lat": 43.2220146,
+   "lon": 76.8512485,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
    },
    "visited": false
   },
@@ -14297,39 +14297,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "BWN",
-   "price": 534.0,
-   "depart": "2027-04-02",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 0,
-   "distance": 1487,
-   "airline": null,
-   "gate": "Kupi.com",
-   "found_at": "2026-12-20T18:12:55",
-   "source": "aviasales-latest",
-   "id": "KUL-BWN|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 508.0,
-   "ratio": 1.052,
-   "per_km": 0.3591,
-   "dest_name": "Bandar Seri Begawan",
-   "dest_name_zh": "斯里巴加湾",
-   "country": "BN",
-   "lat": 4.9030522,
-   "lon": 114.939821,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 14 天"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "SHA",
    "price": 536.0,
    "depart": "2026-12-31",
@@ -14360,6 +14327,39 @@
     "note": "回国，不需要签证"
    },
    "visited": true
+  },
+  {
+   "origin": "KUL",
+   "dest": "BWN",
+   "price": 536.0,
+   "depart": "2027-04-02",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 1486,
+   "airline": null,
+   "gate": "Clickavia",
+   "found_at": "2026-12-26T21:52:55",
+   "source": "aviasales-latest",
+   "id": "KUL-BWN|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 508.0,
+   "ratio": 1.056,
+   "per_km": 0.3607,
+   "dest_name": "Bandar Seri Begawan",
+   "dest_name_zh": "斯里巴加湾",
+   "country": "BN",
+   "lat": 4.9030522,
+   "lon": 114.939821,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 14 天"
+   },
+   "visited": false
   },
   {
    "origin": "KUL",
