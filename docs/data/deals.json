@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-26T19:25:12.896264+08:00",
+ "updated_at": "2026-12-26T19:39:35.430310+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1066,
-  "routes": 727,
+  "fares_scanned": 1067,
+  "routes": 728,
   "bug": 0,
   "great": 9,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1066
+   "count": 1067
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -11800,6 +11800,39 @@
     "status": "free",
     "label": "免签",
     "note": "免签 30 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "BAX",
+   "price": 6083.0,
+   "depart": "2026-12-29",
+   "return": "2027-01-07",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": null,
+   "distance": 5819,
+   "airline": "Spring Airlines (9C)",
+   "flight_number": 6516,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "id": "KUL-BAX|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 6119.0,
+   "ratio": 0.994,
+   "per_km": 0.5227,
+   "dest_name": "Barnaul",
+   "dest_name_zh": "巴尔瑙尔",
+   "country": "RU",
+   "lat": 53.3497499,
+   "lon": 83.7835737,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天（据报道延至 2027 年底）"
    },
    "visited": false
   },
