@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T12:25:32.094265+08:00",
+ "updated_at": "2026-12-26T12:40:12.414315+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -14977,6 +14977,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "KWL",
+   "price": 635.0,
+   "depart": "2027-01-18",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 2654,
+   "airline": null,
+   "gate": "Kiwi.com",
+   "found_at": "2026-12-26T04:03:34",
+   "source": "aviasales-latest",
+   "id": "KUL-KWL|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 660.0,
+   "ratio": 0.962,
+   "per_km": 0.2393,
+   "dest_name": "Guilin",
+   "dest_name_zh": "桂林",
+   "country": "CN",
+   "lat": 25.234479,
+   "lon": 110.179953,
+   "visa": {
+    "status": "free",
+    "label": "国内",
+    "note": "回国，不需要签证"
+   },
+   "visited": true
+  },
+  {
+   "origin": "KUL",
    "dest": "CMB",
    "price": 640.0,
    "depart": "2027-01-29",
@@ -15007,39 +15040,6 @@
     "note": "免费 ETA（2026-05 起）"
    },
    "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "KWL",
-   "price": 646.0,
-   "depart": "2027-01-12",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 0,
-   "distance": 2653,
-   "airline": null,
-   "gate": "Kiwi.com",
-   "found_at": "2026-12-23T18:27:52",
-   "source": "aviasales-latest",
-   "id": "KUL-KWL|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 660.0,
-   "ratio": 0.979,
-   "per_km": 0.2435,
-   "dest_name": "Guilin",
-   "dest_name_zh": "桂林",
-   "country": "CN",
-   "lat": 25.234479,
-   "lon": 110.179953,
-   "visa": {
-    "status": "free",
-    "label": "国内",
-    "note": "回国，不需要签证"
-   },
-   "visited": true
   },
   {
    "origin": "KUL",
