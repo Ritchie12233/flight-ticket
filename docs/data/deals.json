@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T00:42:37.874645+08:00",
+ "updated_at": "2026-12-27T00:57:10.627874+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -183,12 +183,7 @@
     "label": "落地签/电子签",
     "note": "落地签 30 天"
    },
-   "visited": false,
-   "back": {
-    "price": 471.0,
-    "depart": "2027-07-02"
-   },
-   "rt_ref": 784.0
+   "visited": false
   },
   {
    "origin": "KUL",
@@ -1033,39 +1028,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "ALA",
-   "price": 12912.0,
-   "depart": "2027-01-13",
-   "return": "2027-01-24",
-   "one_way": false,
-   "trip_class": 1,
-   "transfers": 3,
-   "distance": 5131,
-   "airline": null,
-   "gate": "Trip.com",
-   "found_at": "2026-12-26T15:36:09Z",
-   "source": "aviasales-latest",
-   "id": "KUL-ALA|RT|1",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 14012.0,
-   "ratio": 0.921,
-   "per_km": 1.2582,
-   "dest_name": "Almaty",
-   "dest_name_zh": "阿拉木图",
-   "country": "KZ",
-   "lat": 43.2220146,
-   "lon": 76.8512485,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "AMS",
    "price": 13227.0,
    "depart": "2027-06-06",
@@ -1127,6 +1089,39 @@
     "status": "easy",
     "label": "落地签/电子签",
     "note": "落地签 / 电子签"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "ALA",
+   "price": 13701.0,
+   "depart": "2027-01-13",
+   "return": "2027-01-24",
+   "one_way": false,
+   "trip_class": 1,
+   "transfers": 2,
+   "distance": 5131,
+   "airline": null,
+   "gate": "Tickets",
+   "found_at": "2026-12-26T16:36:08Z",
+   "source": "aviasales-latest",
+   "id": "KUL-ALA|RT|1",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 14012.0,
+   "ratio": 0.978,
+   "per_km": 1.3351,
+   "dest_name": "Almaty",
+   "dest_name_zh": "阿拉木图",
+   "country": "KZ",
+   "lat": 43.2220146,
+   "lon": 76.8512485,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
    },
    "visited": false
   },
@@ -2359,12 +2354,7 @@
      "label": "落地签/电子签",
      "note": "落地签 30 天"
     },
-    "visited": false,
-    "back": {
-     "price": 471.0,
-     "depart": "2027-07-02"
-    },
-    "rt_ref": 784.0
+    "visited": false
    },
    "target_ow": 391,
    "trend": [
@@ -13973,12 +13963,7 @@
     "label": "落地签/电子签",
     "note": "落地签 30 天"
    },
-   "visited": false,
-   "back": {
-    "price": 471.0,
-    "depart": "2027-07-02"
-   },
-   "rt_ref": 784.0
+   "visited": false
   },
   {
    "origin": "KUL",
