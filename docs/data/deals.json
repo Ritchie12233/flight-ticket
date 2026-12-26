@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T07:13:36.146188+08:00",
+ "updated_at": "2026-12-27T07:28:03.584306+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -7297,39 +7297,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "NKG",
-   "price": 1850.0,
-   "depart": "2026-12-27",
-   "return": "2027-01-01",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 3689,
-   "airline": null,
-   "gate": "City.Travel",
-   "found_at": "2026-12-24T08:28:48",
-   "source": "aviasales-latest",
-   "id": "KUL-NKG|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 1840.0,
-   "ratio": 1.005,
-   "per_km": 0.2507,
-   "dest_name": "Nanjing",
-   "dest_name_zh": "南京",
-   "country": "CN",
-   "lat": 32.060255,
-   "lon": 118.796877,
-   "visa": {
-    "status": "free",
-    "label": "国内",
-    "note": "回国，不需要签证"
-   },
-   "visited": true
-  },
-  {
-   "origin": "KUL",
    "dest": "MAA",
    "price": 1909.0,
    "depart": "2027-04-02",
@@ -8185,6 +8152,39 @@
     "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "NKG",
+   "price": 2663.0,
+   "depart": "2026-12-27",
+   "return": "2027-01-01",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 3689,
+   "airline": null,
+   "gate": "Vayama",
+   "found_at": "2026-12-24T08:28:48",
+   "source": "aviasales-latest",
+   "id": "KUL-NKG|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1840.0,
+   "ratio": 1.447,
+   "per_km": 0.3609,
+   "dest_name": "Nanjing",
+   "dest_name_zh": "南京",
+   "country": "CN",
+   "lat": 32.060255,
+   "lon": 118.796877,
+   "visa": {
+    "status": "free",
+    "label": "国内",
+    "note": "回国，不需要签证"
+   },
+   "visited": true
   },
   {
    "origin": "KUL",
