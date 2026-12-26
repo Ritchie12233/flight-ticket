@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-27T03:36:56.945031+08:00",
+ "updated_at": "2026-12-27T03:51:21.709772+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1050,
-  "routes": 718,
+  "fares_scanned": 1049,
+  "routes": 717,
   "bug": 0,
   "great": 6,
   "target": 2
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1050
+   "count": 1049
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -1095,7 +1095,7 @@
   {
    "origin": "KUL",
    "dest": "ALA",
-   "price": 13714.0,
+   "price": 13701.0,
    "depart": "2027-01-13",
    "return": "2027-01-24",
    "one_way": false,
@@ -1104,15 +1104,15 @@
    "distance": 5131,
    "airline": null,
    "gate": "Tickets",
-   "found_at": "2026-12-26T18:37:16Z",
+   "found_at": "2026-12-26T19:36:03Z",
    "source": "aviasales-latest",
    "id": "KUL-ALA|RT|1",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 14012.0,
-   "ratio": 0.979,
-   "per_km": 1.3364,
+   "ratio": 0.978,
+   "per_km": 1.3351,
    "dest_name": "Almaty",
    "dest_name_zh": "阿拉木图",
    "country": "KZ",
