@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T09:32:33.481978+08:00",
+ "updated_at": "2026-12-26T09:46:58.696157+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -78,12 +78,7 @@
     "label": "免签",
     "note": "免签（180 天内累计 90 天，2026-01 起）"
    },
-   "visited": false,
-   "back": {
-    "price": 1524.0,
-    "depart": "2027-05-09"
-   },
-   "rt_ref": 2742.0
+   "visited": false
   },
   {
    "origin": "KUL",
@@ -3285,12 +3280,7 @@
      "label": "免签",
      "note": "免签（180 天内累计 90 天，2026-01 起）"
     },
-    "visited": false,
-    "back": {
-     "price": 1524.0,
-     "depart": "2027-05-09"
-    },
-    "rt_ref": 2742.0
+    "visited": false
    },
    "target_ow": 1100,
    "trend": [
@@ -5552,14 +5542,14 @@
    "dest": "TWU",
    "price": 850.0,
    "depart": "2027-05-01",
-   "return": "2027-05-08",
+   "return": "2027-05-09",
    "one_way": false,
    "trip_class": 0,
    "transfers": 0,
    "distance": 1803,
    "airline": null,
    "gate": "Biletix",
-   "found_at": "2026-12-23T18:39:01",
+   "found_at": "2026-12-23T18:20:05",
    "source": "aviasales-latest",
    "id": "KUL-TWU|RT|0",
    "type": "fare",
@@ -6978,7 +6968,7 @@
    "distance": 5331,
    "airline": null,
    "gate": "Turna.com",
-   "found_at": "2026-12-25T22:19:45",
+   "found_at": "2026-12-26T01:22:24",
    "source": "aviasales-latest",
    "id": "KUL-HRB|RT|0",
    "type": "fare",
@@ -17208,12 +17198,7 @@
     "label": "免签",
     "note": "免签（180 天内累计 90 天，2026-01 起）"
    },
-   "visited": false,
-   "back": {
-    "price": 1524.0,
-    "depart": "2027-05-09"
-   },
-   "rt_ref": 2742.0
+   "visited": false
   },
   {
    "origin": "KUL",
