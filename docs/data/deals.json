@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-27T00:13:22.916292+08:00",
+ "updated_at": "2026-12-27T00:28:13.126385+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1050,
-  "routes": 718,
+  "fares_scanned": 1049,
+  "routes": 717,
   "bug": 0,
   "great": 6,
   "target": 2
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1050
+   "count": 1049
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -9937,6 +9937,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "DJJ",
+   "price": 4187.0,
+   "depart": "2027-03-19",
+   "return": "2027-03-28",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 4352,
+   "airline": null,
+   "gate": "Trip.com",
+   "found_at": "2026-12-26T16:05:31",
+   "source": "aviasales-latest",
+   "id": "KUL-DJJ|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 4588.0,
+   "ratio": 0.913,
+   "per_km": 0.481,
+   "dest_name": "Jayapura",
+   "dest_name_zh": "查亚普拉",
+   "country": "ID",
+   "lat": -2.5916025,
+   "lon": 140.6689995,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签 30 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "HEK",
    "price": 4194.0,
    "depart": "2027-02-27",
@@ -12205,39 +12238,6 @@
    "country": "CA",
    "lat": 43.653524,
    "lon": -79.3839069,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "BUH",
-   "price": 7891.0,
-   "depart": "2026-12-26",
-   "return": "2027-01-01",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 8656,
-   "airline": null,
-   "gate": "Flightnetwork",
-   "found_at": "2026-12-23T08:47:53",
-   "source": "aviasales-latest",
-   "id": "KUL-BUH|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 4090.0,
-   "ratio": 1.929,
-   "per_km": 0.4558,
-   "dest_name": "Bucharest",
-   "dest_name_zh": "布加勒斯特",
-   "country": "RO",
-   "lat": 44.437711,
-   "lon": 26.097367,
    "visa": {
     "status": "visa",
     "label": "需签证",
