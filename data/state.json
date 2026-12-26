@@ -28052,7 +28052,7 @@
    "2026-12-23": 1631.0,
    "2026-12-24": 1631.0,
    "2026-12-25": 1666.0,
-   "2026-12-26": 1666.0
+   "2026-12-26": 1633.0
   },
   "KUL-HKT|OW|1": {
    "2026-11-11": 1998.0,
@@ -41155,6 +41155,17 @@
   }
  },
  "news": [
+  {
+   "id": "rss:23de1b7daeb7316b",
+   "type": "news",
+   "level": "news",
+   "title": "High Season Sale to South East Asia 😎 🌴 Cheap full-service flights from Amsterdam to many destinations from €496",
+   "summary": "Dreaming of sun-kissed beaches, vibrant street markets, and tropical adventures? Take advantage of this limited-time China Southern Airlines deal and fly to Denpasar, Jakarta, Surabaya, Bangkok, Kuala Lumpur, Manila, Hanoi, Ho Chi Minh, and Singapore starting at only €496 for a round trip.",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-south-east-asia-e496/",
+   "source": "Fly4free 全球特价",
+   "published": "2026-12-26T14:00:09+00:00",
+   "is_error_fare": false
+  },
   {
    "id": "rss:390fe01fbeb06f4c",
    "type": "news",
