@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T23:44:30.841720+08:00",
+ "updated_at": "2026-12-26T23:58:51.490039+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -1108,7 +1108,7 @@
    "distance": 5131,
    "airline": null,
    "gate": "Trip.com",
-   "found_at": "2026-12-26T14:36:17Z",
+   "found_at": "2026-12-26T15:36:09Z",
    "source": "aviasales-latest",
    "id": "KUL-ALA|RT|1",
    "type": "fare",
