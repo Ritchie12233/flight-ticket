@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-27T04:48:54.769322+08:00",
+ "updated_at": "2026-12-27T05:03:29.336319+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1056,
-  "routes": 719,
+  "fares_scanned": 1058,
+  "routes": 720,
   "bug": 0,
   "great": 6,
   "target": 2
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1056
+   "count": 1058
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -4945,6 +4945,39 @@
    "country": "ID",
    "lat": 5.5482904,
    "lon": 95.3237559,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签 30 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "PKU",
+   "price": 507.0,
+   "depart": "2027-01-11",
+   "return": "2027-01-14",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 255,
+   "airline": null,
+   "gate": "Kiwi.com",
+   "found_at": "2026-12-26T20:38:14",
+   "source": "aviasales-latest",
+   "id": "KUL-PKU|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 610.0,
+   "ratio": 0.832,
+   "per_km": 0.9941,
+   "dest_name": "Pekanbaru",
+   "dest_name_zh": "北干巴鲁",
+   "country": "ID",
+   "lat": 0.5070677,
+   "lon": 101.4477793,
    "visa": {
     "status": "easy",
     "label": "落地签/电子签",
@@ -12841,6 +12874,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "RIO",
+   "price": 11128.0,
+   "depart": "2027-05-10",
+   "return": "2027-05-16",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 3,
+   "distance": 15630,
+   "airline": null,
+   "gate": "Gotogate",
+   "found_at": "2026-12-26T20:47:58",
+   "source": "aviasales-latest",
+   "id": "KUL-RIO|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 11130.0,
+   "ratio": 1.0,
+   "per_km": 0.356,
+   "dest_name": "Rio de Janeiro",
+   "dest_name_zh": "里约热内卢",
+   "country": "BR",
+   "lat": -22.9068467,
+   "lon": -43.1728965,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天（2026-05 起，试行至 2026 年底）"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "ROR",
    "price": 11303.0,
    "depart": "2027-08-06",
@@ -12902,39 +12968,6 @@
     "status": "visa",
     "label": "需签证",
     "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "RIO",
-   "price": 11800.0,
-   "depart": "2027-03-01",
-   "return": "2027-03-22",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 2,
-   "distance": 15617,
-   "airline": null,
-   "gate": "Trip.com",
-   "found_at": "2026-12-21T10:58:19",
-   "source": "aviasales-latest",
-   "id": "KUL-RIO|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 11130.0,
-   "ratio": 1.06,
-   "per_km": 0.3778,
-   "dest_name": "Rio de Janeiro",
-   "dest_name_zh": "里约热内卢",
-   "country": "BR",
-   "lat": -22.9068467,
-   "lon": -43.1728965,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天（2026-05 起，试行至 2026 年底）"
    },
    "visited": false
   },
