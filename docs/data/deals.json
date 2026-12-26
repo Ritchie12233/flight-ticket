@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-27T04:34:28.956372+08:00",
+ "updated_at": "2026-12-27T04:48:54.769322+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1055,
+  "fares_scanned": 1056,
   "routes": 719,
   "bug": 0,
   "great": 6,
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1055
+   "count": 1056
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -18541,7 +18541,7 @@
    "distance": 8178,
    "airline": null,
    "gate": "Kupi.com",
-   "found_at": "2026-12-26T19:46:53",
+   "found_at": "2026-12-26T20:23:40",
    "source": "aviasales-latest",
    "id": "KUL-MOW|OW|0",
    "type": "fare",
@@ -22062,6 +22062,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "LIS",
+   "price": 2513.0,
+   "depart": "2027-02-28",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 11598,
+   "airline": null,
+   "gate": "Kiwi.com",
+   "found_at": "2026-12-26T20:29:45",
+   "source": "aviasales-latest",
+   "id": "KUL-LIS|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1861.0,
+   "ratio": 1.35,
+   "per_km": 0.2167,
+   "dest_name": "Lisbon",
+   "dest_name_zh": "里斯本",
+   "country": "PT",
+   "lat": 38.7222524,
+   "lon": -9.1393366,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "HEL",
    "price": 2520.0,
    "depart": "2027-02-24",
@@ -22387,39 +22420,6 @@
     "status": "free",
     "label": "免签",
     "note": "免签 30 天"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "LIS",
-   "price": 2611.0,
-   "depart": "2027-01-23",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 2,
-   "distance": 11596,
-   "airline": null,
-   "gate": "Aviakassa",
-   "found_at": "2026-12-22T02:29:02",
-   "source": "aviasales-latest",
-   "id": "KUL-LIS|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 1861.0,
-   "ratio": 1.403,
-   "per_km": 0.2252,
-   "dest_name": "Lisbon",
-   "dest_name_zh": "里斯本",
-   "country": "PT",
-   "lat": 38.7222524,
-   "lon": -9.1393366,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
   },
