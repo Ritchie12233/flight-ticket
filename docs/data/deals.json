@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-27T04:20:04.887597+08:00",
+ "updated_at": "2026-12-27T04:34:28.956372+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1053,
-  "routes": 718,
+  "fares_scanned": 1055,
+  "routes": 719,
   "bug": 0,
   "great": 6,
   "target": 2
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1053
+   "count": 1055
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -12836,6 +12836,39 @@
     "status": "free",
     "label": "免签",
     "note": "免签 30 天（2026-05 起，试行至 2026 年底）"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "ROR",
+   "price": 11303.0,
+   "depart": "2027-08-06",
+   "return": "2027-08-15",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 3669,
+   "airline": null,
+   "gate": "Kupi.com",
+   "found_at": "2026-12-26T20:01:16",
+   "source": "aviasales-latest",
+   "id": "KUL-ROR|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 5533.0,
+   "ratio": 2.043,
+   "per_km": 1.5403,
+   "dest_name": "Koror",
+   "dest_name_zh": "科罗尔",
+   "country": "PW",
+   "lat": 7.364122,
+   "lon": 134.5329,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
   },
