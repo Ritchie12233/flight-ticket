@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-26T09:18:14.996084+08:00",
+ "updated_at": "2026-12-26T09:32:33.481978+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1061,
+  "fares_scanned": 1062,
   "routes": 726,
   "bug": 0,
   "great": 9,
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1061
+   "count": 1062
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -78,7 +78,12 @@
     "label": "免签",
     "note": "免签（180 天内累计 90 天，2026-01 起）"
    },
-   "visited": false
+   "visited": false,
+   "back": {
+    "price": 1524.0,
+    "depart": "2027-05-09"
+   },
+   "rt_ref": 2742.0
   },
   {
    "origin": "KUL",
@@ -503,24 +508,24 @@
   {
    "origin": "KUL",
    "dest": "LGK",
-   "price": 1292.0,
-   "depart": "2027-03-05",
-   "return": "2027-03-20",
+   "price": 1216.0,
+   "depart": "2027-03-25",
+   "return": "2027-04-05",
    "one_way": false,
    "trip_class": 1,
    "transfers": 0,
    "distance": 456,
    "airline": null,
    "gate": "Trip.com",
-   "found_at": "2026-12-25T18:24:24Z",
+   "found_at": "2026-12-26T00:58:50Z",
    "source": "aviasales-latest",
    "id": "KUL-LGK|RT|1",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 1308.0,
-   "ratio": 0.988,
-   "per_km": 1.4167,
+   "ratio": 0.93,
+   "per_km": 1.3333,
    "dest_name": "Langkawi",
    "dest_name_zh": "兰卡威",
    "country": "MY",
@@ -3280,7 +3285,12 @@
      "label": "免签",
      "note": "免签（180 天内累计 90 天，2026-01 起）"
     },
-    "visited": false
+    "visited": false,
+    "back": {
+     "price": 1524.0,
+     "depart": "2027-05-09"
+    },
+    "rt_ref": 2742.0
    },
    "target_ow": 1100,
    "trend": [
@@ -9897,15 +9907,15 @@
    "origin": "KUL",
    "dest": "LHE",
    "price": 4030.0,
-   "depart": "2027-03-01",
-   "return": "2027-03-04",
+   "depart": "2027-03-09",
+   "return": "2027-03-31",
    "one_way": false,
    "trip_class": 0,
    "transfers": 1,
    "distance": 4289,
    "airline": null,
-   "gate": "Trip.com",
-   "found_at": "2026-12-19T00:35:26",
+   "gate": "City.Travel",
+   "found_at": "2026-12-21T09:43:24",
    "source": "aviasales-latest",
    "id": "KUL-LHE|RT|0",
    "type": "fare",
@@ -12074,24 +12084,24 @@
   {
    "origin": "KUL",
    "dest": "ONT",
-   "price": 6333.0,
-   "depart": "2027-04-01",
-   "return": "2027-04-08",
+   "price": 6331.0,
+   "depart": "2027-05-12",
+   "return": "2027-05-19",
    "one_way": false,
    "trip_class": 0,
    "transfers": 1,
    "distance": 14213,
    "airline": null,
-   "gate": "Trip.com",
-   "found_at": "2026-12-19T17:04:40",
+   "gate": "City.Travel",
+   "found_at": "2026-12-26T01:17:09",
    "source": "aviasales-latest",
    "id": "KUL-ONT|RT|0",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 6317.0,
-   "ratio": 1.003,
-   "per_km": 0.2228,
+   "ratio": 1.002,
+   "per_km": 0.2227,
    "dest_name": "Ontario",
    "dest_name_zh": "安大略",
    "country": "US",
@@ -17198,7 +17208,12 @@
     "label": "免签",
     "note": "免签（180 天内累计 90 天，2026-01 起）"
    },
-   "visited": false
+   "visited": false,
+   "back": {
+    "price": 1524.0,
+    "depart": "2027-05-09"
+   },
+   "rt_ref": 2742.0
   },
   {
    "origin": "KUL",
@@ -27958,6 +27973,14 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-26T09:32:33.481978+08:00",
+   "title": "🎯 到达目标价 吉隆坡→伊斯坦布尔 ¥1,078【免签】",
+   "url": "https://www.aviasales.com/search/KUL1305IST1",
+   "channels": [
+    "ntfy"
+   ]
+  },
   {
    "at": "2026-12-26T00:37:11.614254+08:00",
    "title": "🎯 到达目标价 吉隆坡→巴厘 ¥384【落地签/电子签】",
