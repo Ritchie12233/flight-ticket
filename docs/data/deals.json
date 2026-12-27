@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T09:37:32.901469+08:00",
+ "updated_at": "2026-12-27T09:51:54.908503+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -78,12 +78,7 @@
     "label": "免签",
     "note": "免签（180 天内累计 90 天，2026-01 起）"
    },
-   "visited": false,
-   "back": {
-    "price": 1514.0,
-    "depart": "2027-04-23"
-   },
-   "rt_ref": 2906.0
+   "visited": false
   },
   {
    "origin": "KUL",
@@ -3171,12 +3166,7 @@
      "label": "免签",
      "note": "免签（180 天内累计 90 天，2026-01 起）"
     },
-    "visited": false,
-    "back": {
-     "price": 1514.0,
-     "depart": "2027-04-23"
-    },
-    "rt_ref": 2906.0
+    "visited": false
    },
    "target_ow": 1100,
    "trend": [
@@ -9914,40 +9904,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "GVA",
-   "price": 4103.0,
-   "depart": "2027-05-14",
-   "return": "2027-05-23",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 10181,
-   "airline": "Etihad Airways (EY)",
-   "flight_number": 489,
-   "found_at": null,
-   "source": "aviasales-cheap",
-   "gate": "Mytrip.com",
-   "id": "KUL-GVA|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 3505.0,
-   "ratio": 1.171,
-   "per_km": 0.2015,
-   "dest_name": "Geneva",
-   "dest_name_zh": "日内瓦",
-   "country": "CH",
-   "lat": 46.1983922,
-   "lon": 6.1422961,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "YVR",
    "price": 4107.0,
    "depart": "2027-02-01",
@@ -11325,6 +11281,39 @@
    "country": "FI",
    "lat": 60.1698557,
    "lon": 24.9383791,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "GVA",
+   "price": 5716.0,
+   "depart": "2027-01-02",
+   "return": "2027-01-10",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 10215,
+   "airline": null,
+   "gate": "Mytrip.com",
+   "found_at": "2026-12-20T10:29:14",
+   "source": "aviasales-latest",
+   "id": "KUL-GVA|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 3505.0,
+   "ratio": 1.631,
+   "per_km": 0.2798,
+   "dest_name": "Geneva",
+   "dest_name_zh": "日内瓦",
+   "country": "CH",
+   "lat": 46.1983922,
+   "lon": 6.1422961,
    "visa": {
     "status": "visa",
     "label": "需签证",
@@ -17019,12 +17008,7 @@
     "label": "免签",
     "note": "免签（180 天内累计 90 天，2026-01 起）"
    },
-   "visited": false,
-   "back": {
-    "price": 1514.0,
-    "depart": "2027-04-23"
-   },
-   "rt_ref": 2906.0
+   "visited": false
   },
   {
    "origin": "KUL",
