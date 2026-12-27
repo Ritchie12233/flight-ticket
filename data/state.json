@@ -41871,6 +41871,9 @@
   },
   "KUL-OVD|OW|0": {
    "2026-12-27": 2633.0
+  },
+  "KUL-HTY|RT|0": {
+   "2026-12-27": 6415.0
   }
  },
  "alerted": {
@@ -41900,6 +41903,17 @@
   }
  },
  "news": [
+  {
+   "id": "rss:0df27bca6665b0c4",
+   "type": "news",
+   "level": "news",
+   "title": "Cheap full-service Hainan Airlines flights from London to Malaysia & Indonesia from £367",
+   "summary": "If Southeast Asia is on your bucket list, check the available dates and destinations to find a bargain for your next tropical getaway!",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-malaysia-indonesia-p367-2/",
+   "source": "Fly4free 全球特价",
+   "published": "2026-12-27T08:00:11+00:00",
+   "is_error_fare": false
+  },
   {
    "id": "rss:23de1b7daeb7316b",
    "type": "news",
