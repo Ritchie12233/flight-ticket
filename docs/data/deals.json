@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T02:02:44.653951+08:00",
+ "updated_at": "2026-12-28T02:17:06.354631+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -13528,7 +13528,7 @@
    "origin": "KUL",
    "dest": "PQC",
    "price": 351.0,
-   "depart": "2027-01-02",
+   "depart": "2027-01-03",
    "return": null,
    "one_way": true,
    "trip_class": 0,
@@ -13536,7 +13536,7 @@
    "distance": 862,
    "airline": null,
    "gate": "Kiwi.com",
-   "found_at": "2026-12-27T14:38:26",
+   "found_at": "2026-12-27T14:38:32",
    "source": "aviasales-latest",
    "id": "KUL-PQC|OW|0",
    "type": "fare",
