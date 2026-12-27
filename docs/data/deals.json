@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-27T16:23:07.591107+08:00",
+ "updated_at": "2026-12-27T16:37:30.470689+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1062,
-  "routes": 725,
+  "fares_scanned": 1063,
+  "routes": 726,
   "bug": 0,
   "great": 7,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1062
+   "count": 1063
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -12500,6 +12500,39 @@
    "country": "US",
    "lat": 39.1031182,
    "lon": -84.5120196,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "POM",
+   "price": 8780.0,
+   "depart": "2027-01-13",
+   "return": "2027-01-17",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 5218,
+   "airline": null,
+   "gate": "Clickavia",
+   "found_at": "2026-12-27T08:09:02",
+   "source": "aviasales-latest",
+   "id": "KUL-POM|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 5898.0,
+   "ratio": 1.489,
+   "per_km": 0.8413,
+   "dest_name": "Port Moresby",
+   "dest_name_zh": "泊特莫尔斯比港",
+   "country": "PG",
+   "lat": -9.4438004,
+   "lon": 147.1802671,
    "visa": {
     "status": "visa",
     "label": "需签证",
