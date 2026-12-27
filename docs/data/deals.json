@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-27T22:25:15.476126+08:00",
+ "updated_at": "2026-12-27T22:39:39.931539+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1065,
-  "routes": 721,
+  "fares_scanned": 1063,
+  "routes": 720,
   "bug": 1,
   "great": 7,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1065
+   "count": 1063
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -195,7 +195,7 @@
    "trip_class": 0,
    "transfers": 0,
    "distance": 1963,
-   "airline": null,
+   "airline": "Batik Air Malaysia (OD)",
    "gate": "Trip.com",
    "found_at": "2026-12-27T14:13:13",
    "source": "aviasales-latest",
@@ -341,7 +341,7 @@
    "distance": 5927,
    "airline": null,
    "gate": "Kiwi.com",
-   "found_at": "2026-12-27T12:00:25Z",
+   "found_at": "2026-12-27T14:19:58Z",
    "source": "aviasales-latest",
    "id": "KUL-SPK|RT|1",
    "type": "fare",
@@ -840,7 +840,7 @@
    "distance": 5927,
    "airline": null,
    "gate": "Kiwi.com",
-   "found_at": "2026-12-27T12:00:25Z",
+   "found_at": "2026-12-27T14:19:58Z",
    "source": "aviasales-latest",
    "id": "KUL-SPK|RT|1",
    "type": "fare",
@@ -2302,7 +2302,7 @@
     "trip_class": 0,
     "transfers": 0,
     "distance": 1963,
-    "airline": null,
+    "airline": "Batik Air Malaysia (OD)",
     "gate": "Trip.com",
     "found_at": "2026-12-27T14:13:13",
     "source": "aviasales-latest",
@@ -4704,7 +4704,7 @@
    "trip_class": 0,
    "transfers": 0,
    "distance": 1963,
-   "airline": null,
+   "airline": "Batik Air Malaysia (OD)",
    "gate": "Trip.com",
    "found_at": "2026-12-27T14:13:13",
    "source": "aviasales-latest",
@@ -8327,39 +8327,6 @@
     "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "NKG",
-   "price": 2805.0,
-   "depart": "2026-12-27",
-   "return": "2027-01-01",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": null,
-   "distance": 3679,
-   "airline": "Scoot (TR)",
-   "flight_number": 497,
-   "found_at": null,
-   "source": "aviasales-cheap",
-   "id": "KUL-NKG|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 1840.0,
-   "ratio": 1.524,
-   "per_km": 0.3812,
-   "dest_name": "Nanjing",
-   "dest_name_zh": "南京",
-   "country": "CN",
-   "lat": 32.060255,
-   "lon": 118.796877,
-   "visa": {
-    "status": "free",
-    "label": "国内",
-    "note": "回国，不需要签证"
-   },
-   "visited": true
   },
   {
    "origin": "KUL",
