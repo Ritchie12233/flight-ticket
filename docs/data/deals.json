@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T05:09:54.751903+08:00",
+ "updated_at": "2026-12-28T05:24:18.856956+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -22686,6 +22686,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "CPT",
+   "price": 2650.0,
+   "depart": "2027-01-27",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 9544,
+   "airline": null,
+   "gate": "Kiwi.com",
+   "found_at": "2026-12-27T20:45:44",
+   "source": "aviasales-latest",
+   "id": "KUL-CPT|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 3188.0,
+   "ratio": 0.831,
+   "per_km": 0.2777,
+   "dest_name": "Cape Town",
+   "dest_name_zh": "开普敦",
+   "country": "ZA",
+   "lat": -33.9248685,
+   "lon": 18.4240553,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": true
+  },
+  {
+   "origin": "KUL",
    "dest": "BIO",
    "price": 2659.0,
    "depart": "2027-02-27",
@@ -22815,39 +22848,6 @@
     "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "CPT",
-   "price": 2722.0,
-   "depart": "2027-01-25",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 2,
-   "distance": 9544,
-   "airline": null,
-   "gate": "Kupi.com",
-   "found_at": "2026-12-25T07:56:14",
-   "source": "aviasales-latest",
-   "id": "KUL-CPT|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 3188.0,
-   "ratio": 0.854,
-   "per_km": 0.2852,
-   "dest_name": "Cape Town",
-   "dest_name_zh": "开普敦",
-   "country": "ZA",
-   "lat": -33.9248685,
-   "lon": 18.4240553,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": true
   },
   {
    "origin": "KUL",
