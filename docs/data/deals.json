@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T13:57:50.653594+08:00",
+ "updated_at": "2026-12-27T14:13:13.928815+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -17867,39 +17867,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "HIA",
-   "price": 1355.0,
-   "depart": "2026-12-27",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 3895,
-   "airline": null,
-   "gate": "Mytrip.com",
-   "found_at": "2026-12-21T16:57:17",
-   "source": "aviasales-latest",
-   "id": "KUL-HIA|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 910.0,
-   "ratio": 1.489,
-   "per_km": 0.3479,
-   "dest_name": "Huai'an",
-   "dest_name_zh": "Huai'an",
-   "country": "CN",
-   "lat": 33.551052,
-   "lon": 119.113185,
-   "visa": {
-    "status": "free",
-    "label": "国内",
-    "note": "回国，不需要签证"
-   },
-   "visited": true
-  },
-  {
-   "origin": "KUL",
    "dest": "VTZ",
    "price": 1383.0,
    "depart": "2026-12-30",
@@ -18493,6 +18460,39 @@
     "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "HIA",
+   "price": 1629.0,
+   "depart": "2026-12-27",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 3895,
+   "airline": null,
+   "gate": "Kiwi.com",
+   "found_at": "2026-12-21T16:57:17",
+   "source": "aviasales-latest",
+   "id": "KUL-HIA|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 910.0,
+   "ratio": 1.79,
+   "per_km": 0.4182,
+   "dest_name": "Huai'an",
+   "dest_name_zh": "Huai'an",
+   "country": "CN",
+   "lat": 33.551052,
+   "lon": 119.113185,
+   "visa": {
+    "status": "free",
+    "label": "国内",
+    "note": "回国，不需要签证"
+   },
+   "visited": true
   },
   {
    "origin": "KUL",
