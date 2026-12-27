@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-28T06:07:33.153219+08:00",
+ "updated_at": "2026-12-28T06:21:57.827167+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1057,
+  "fares_scanned": 1058,
   "routes": 717,
   "bug": 1,
   "great": 6,
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1057
+   "count": 1058
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -12353,24 +12353,25 @@
   {
    "origin": "KUL",
    "dest": "MMK",
-   "price": 7231.0,
+   "price": 7229.0,
    "depart": "2027-01-03",
    "return": "2027-01-09",
    "one_way": false,
    "trip_class": 0,
    "transfers": 2,
-   "distance": 8890,
-   "airline": null,
+   "distance": 8843,
+   "airline": "Shanghai Airlines (FM)",
+   "flight_number": 8642,
+   "found_at": null,
+   "source": "aviasales-cheap",
    "gate": "Aviakassa",
-   "found_at": "2026-12-27T21:48:59",
-   "source": "aviasales-latest",
    "id": "KUL-MMK|RT|0",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 7383.0,
    "ratio": 0.979,
-   "per_km": 0.4067,
+   "per_km": 0.4088,
    "dest_name": "Murmansk",
    "dest_name_zh": "摩尔曼斯克",
    "country": "RU",
