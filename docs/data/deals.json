@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-28T01:04:21.164659+08:00",
+ "updated_at": "2026-12-28T01:19:06.313998+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1065,
-  "routes": 722,
+  "fares_scanned": 1066,
+  "routes": 723,
   "bug": 1,
   "great": 6,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1065
+   "count": 1066
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -18651,6 +18651,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "DED",
+   "price": 1658.0,
+   "depart": "2027-01-24",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 3950,
+   "airline": null,
+   "gate": "Trip.com",
+   "found_at": "2026-12-27T16:47:06",
+   "source": "aviasales-latest",
+   "id": "KUL-DED|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": null,
+   "ratio": null,
+   "per_km": 0.4197,
+   "dest_name": "Dehradun",
+   "dest_name_zh": "台拉登",
+   "country": "IN",
+   "lat": 30.316668,
+   "lon": 78.03333,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "STR",
    "price": 1686.0,
    "depart": "2027-03-25",
@@ -18859,7 +18892,7 @@
    "distance": 7005,
    "airline": null,
    "gate": "Aviakassa",
-   "found_at": "2026-12-27T16:08:16",
+   "found_at": "2026-12-27T16:48:25",
    "source": "aviasales-latest",
    "id": "KUL-SVX|OW|0",
    "type": "fare",
@@ -19420,7 +19453,7 @@
    "distance": 8658,
    "airline": null,
    "gate": "Kiwi.com",
-   "found_at": "2026-12-27T04:47:53",
+   "found_at": "2026-12-27T17:07:40",
    "source": "aviasales-latest",
    "id": "KUL-BUH|OW|0",
    "type": "fare",
@@ -26170,39 +26203,6 @@
     "status": "visa",
     "label": "需签证",
     "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "SJO",
-   "price": 6891.0,
-   "depart": "2027-01-11",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 2,
-   "distance": 18452,
-   "airline": null,
-   "gate": "City.Travel",
-   "found_at": "2026-12-26T01:36:38",
-   "source": "aviasales-latest",
-   "id": "KUL-SJO|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 5924.0,
-   "ratio": 1.163,
-   "per_km": 0.3735,
-   "dest_name": "San Jose",
-   "dest_name_zh": "圣何塞Juan Santamaria",
-   "country": "CR",
-   "lat": 9.9280694,
-   "lon": -84.0907246,
-   "visa": {
-    "status": "conditional",
-    "label": "有条件免签",
-    "note": "持有效美/加/申根签证可免签"
    },
    "visited": false
   }
