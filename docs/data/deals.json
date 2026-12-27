@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-27T22:54:08.133511+08:00",
+ "updated_at": "2026-12-27T23:08:29.188290+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1064,
-  "routes": 721,
+  "fares_scanned": 1065,
+  "routes": 722,
   "bug": 1,
   "great": 7,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1064
+   "count": 1065
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -6902,6 +6902,39 @@
    "country": "CN",
    "lat": 34.746611,
    "lon": 113.625328,
+   "visa": {
+    "status": "free",
+    "label": "国内",
+    "note": "回国，不需要签证"
+   },
+   "visited": true
+  },
+  {
+   "origin": "KUL",
+   "dest": "WUH",
+   "price": 1637.0,
+   "depart": "2027-04-05",
+   "return": "2027-04-06",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": null,
+   "distance": 3328,
+   "airline": "China Southern Airlines (CZ)",
+   "flight_number": 3048,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "id": "KUL-WUH|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1784.0,
+   "ratio": 0.918,
+   "per_km": 0.2459,
+   "dest_name": "Wuhan",
+   "dest_name_zh": "武汉",
+   "country": "CN",
+   "lat": 30.592849,
+   "lon": 114.305539,
    "visa": {
     "status": "free",
     "label": "国内",
