@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-27T20:43:52.984494+08:00",
+ "updated_at": "2026-12-27T20:58:32.918909+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
   "fares_scanned": 1077,
   "routes": 726,
   "bug": 0,
-  "great": 6,
+  "great": 7,
   "target": 1
  },
  "channels": [
@@ -30,8 +30,8 @@
   },
   {
    "name": "Google 新闻 · KL 错误票价",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "count": 0
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
@@ -79,6 +79,41 @@
     "note": "回国，不需要签证"
    },
    "visited": true
+  },
+  {
+   "origin": "KUL",
+   "dest": "NQZ",
+   "price": 1106.0,
+   "depart": "2026-12-29",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 6066,
+   "airline": null,
+   "gate": "Aviakassa",
+   "found_at": "2026-12-27T12:23:25",
+   "source": "aviasales-latest",
+   "id": "KUL-NQZ|OW|0",
+   "type": "fare",
+   "level": "great",
+   "reasons": [
+    "比近期常规价低 38%"
+   ],
+   "baseline": 1790.0,
+   "ratio": 0.618,
+   "per_km": 0.1823,
+   "dest_name": "Astana",
+   "dest_name_zh": "阿斯塔纳",
+   "country": "KZ",
+   "lat": 51.147222,
+   "lon": 71.422222,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
+   },
+   "visited": false
   },
   {
    "origin": "KUL",
@@ -17170,6 +17205,41 @@
   },
   {
    "origin": "KUL",
+   "dest": "NQZ",
+   "price": 1106.0,
+   "depart": "2026-12-29",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 6066,
+   "airline": null,
+   "gate": "Aviakassa",
+   "found_at": "2026-12-27T12:23:25",
+   "source": "aviasales-latest",
+   "id": "KUL-NQZ|OW|0",
+   "type": "fare",
+   "level": "great",
+   "reasons": [
+    "比近期常规价低 38%"
+   ],
+   "baseline": 1790.0,
+   "ratio": 0.618,
+   "per_km": 0.1823,
+   "dest_name": "Astana",
+   "dest_name_zh": "阿斯塔纳",
+   "country": "KZ",
+   "lat": 51.147222,
+   "lon": 71.422222,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "KOW",
    "price": 1106.0,
    "depart": "2027-01-16",
@@ -17557,39 +17627,6 @@
    "country": "KZ",
    "lat": 43.2220146,
    "lon": 76.8512485,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "NQZ",
-   "price": 1245.0,
-   "depart": "2026-12-30",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 6066,
-   "airline": null,
-   "gate": "Kupi.com",
-   "found_at": "2026-12-27T09:41:56",
-   "source": "aviasales-latest",
-   "id": "KUL-NQZ|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 1790.0,
-   "ratio": 0.696,
-   "per_km": 0.2052,
-   "dest_name": "Astana",
-   "dest_name_zh": "阿斯塔纳",
-   "country": "KZ",
-   "lat": 51.147222,
-   "lon": 71.422222,
    "visa": {
     "status": "free",
     "label": "免签",
@@ -21396,6 +21433,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "UUS",
+   "price": 2267.0,
+   "depart": "2026-12-30",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 6295,
+   "airline": null,
+   "gate": "Kupi.com",
+   "found_at": "2026-12-27T12:32:47",
+   "source": "aviasales-latest",
+   "id": "KUL-UUS|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 2507.0,
+   "ratio": 0.904,
+   "per_km": 0.3601,
+   "dest_name": "Yuzhno-Sakhalinsk",
+   "dest_name_zh": "南萨哈林斯克",
+   "country": "RU",
+   "lat": 46.9640949,
+   "lon": 142.7284716,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天（据报道延至 2027 年底）"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "HTA",
    "price": 2297.0,
    "depart": "2027-06-24",
@@ -24201,39 +24271,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "NYC",
-   "price": 3550.0,
-   "depart": "2027-02-07",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 15165,
-   "airline": null,
-   "gate": "Trip.com",
-   "found_at": "2026-12-24T06:30:42",
-   "source": "aviasales-latest",
-   "id": "KUL-NYC|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 3325.0,
-   "ratio": 1.068,
-   "per_km": 0.2341,
-   "dest_name": "New York",
-   "dest_name_zh": "纽约",
-   "country": "US",
-   "lat": 40.7143528,
-   "lon": -74.0059731,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "OOL",
    "price": 3552.0,
    "depart": "2027-01-10",
@@ -24493,6 +24530,39 @@
     "status": "free",
     "label": "免签",
     "note": "免签 30 天（据报道延至 2027 年底）"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "NYC",
+   "price": 3668.0,
+   "depart": "2027-02-25",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 15167,
+   "airline": null,
+   "gate": "Trip.com",
+   "found_at": "2026-12-20T18:07:12",
+   "source": "aviasales-latest",
+   "id": "KUL-NYC|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 3325.0,
+   "ratio": 1.103,
+   "per_km": 0.2418,
+   "dest_name": "New York",
+   "dest_name_zh": "纽约",
+   "country": "US",
+   "lat": 40.7143528,
+   "lon": -74.0059731,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
   },
@@ -25257,39 +25327,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "UUS",
-   "price": 4566.0,
-   "depart": "2027-01-07",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 3,
-   "distance": 6295,
-   "airline": null,
-   "gate": "Kupi.com",
-   "found_at": "2026-12-24T13:23:29",
-   "source": "aviasales-latest",
-   "id": "KUL-UUS|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 2507.0,
-   "ratio": 1.821,
-   "per_km": 0.7253,
-   "dest_name": "Yuzhno-Sakhalinsk",
-   "dest_name_zh": "南萨哈林斯克",
-   "country": "RU",
-   "lat": 46.9640949,
-   "lon": 142.7284716,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天（据报道延至 2027 年底）"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "PPT",
    "price": 4598.0,
    "depart": "2027-02-18",
@@ -25521,6 +25558,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "KRT",
+   "price": 4884.0,
+   "depart": "2027-01-28",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 7694,
+   "airline": null,
+   "gate": "Kiwi.com",
+   "found_at": "2026-12-27T12:29:48",
+   "source": "aviasales-latest",
+   "id": "KUL-KRT|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 4833.0,
+   "ratio": 1.011,
+   "per_km": 0.6348,
+   "dest_name": "Khartoum",
+   "dest_name_zh": "喀土穆",
+   "country": "SD",
+   "lat": 15.5006544,
+   "lon": 32.5598994,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "FLL",
    "price": 4898.0,
    "depart": "2027-02-16",
@@ -25615,39 +25685,6 @@
     "status": "conditional",
     "label": "有条件免签",
     "note": "持有效美/申根签证可申请电子签"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "KRT",
-   "price": 4951.0,
-   "depart": "2027-02-05",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 2,
-   "distance": 7694,
-   "airline": null,
-   "gate": "Gotogate",
-   "found_at": "2026-12-25T05:55:12",
-   "source": "aviasales-latest",
-   "id": "KUL-KRT|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 4833.0,
-   "ratio": 1.024,
-   "per_km": 0.6435,
-   "dest_name": "Khartoum",
-   "dest_name_zh": "喀土穆",
-   "country": "SD",
-   "lat": 15.5006544,
-   "lon": 32.5598994,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
   },
@@ -26408,6 +26445,196 @@
    [
     "2026-12-27",
     921.0
+   ]
+  ],
+  "KUL-NQZ|OW|0": [
+   [
+    "2026-11-11",
+    2100.0
+   ],
+   [
+    "2026-11-12",
+    2037.0
+   ],
+   [
+    "2026-11-13",
+    2027.0
+   ],
+   [
+    "2026-11-14",
+    2026.0
+   ],
+   [
+    "2026-11-15",
+    1994.0
+   ],
+   [
+    "2026-11-16",
+    2035.0
+   ],
+   [
+    "2026-11-17",
+    2046.0
+   ],
+   [
+    "2026-11-18",
+    2036.0
+   ],
+   [
+    "2026-11-19",
+    2050.0
+   ],
+   [
+    "2026-11-20",
+    2041.0
+   ],
+   [
+    "2026-11-21",
+    2042.0
+   ],
+   [
+    "2026-11-22",
+    2043.0
+   ],
+   [
+    "2026-11-23",
+    2020.0
+   ],
+   [
+    "2026-11-24",
+    2034.0
+   ],
+   [
+    "2026-11-25",
+    2078.0
+   ],
+   [
+    "2026-11-26",
+    2093.0
+   ],
+   [
+    "2026-11-27",
+    2025.0
+   ],
+   [
+    "2026-11-28",
+    2024.0
+   ],
+   [
+    "2026-11-29",
+    2022.0
+   ],
+   [
+    "2026-11-30",
+    2036.0
+   ],
+   [
+    "2026-12-01",
+    2029.0
+   ],
+   [
+    "2026-12-02",
+    1909.0
+   ],
+   [
+    "2026-12-03",
+    1894.0
+   ],
+   [
+    "2026-12-04",
+    1682.0
+   ],
+   [
+    "2026-12-05",
+    1682.0
+   ],
+   [
+    "2026-12-06",
+    1686.0
+   ],
+   [
+    "2026-12-07",
+    1671.0
+   ],
+   [
+    "2026-12-08",
+    1682.0
+   ],
+   [
+    "2026-12-09",
+    1447.0
+   ],
+   [
+    "2026-12-10",
+    1449.0
+   ],
+   [
+    "2026-12-11",
+    1454.0
+   ],
+   [
+    "2026-12-12",
+    1469.0
+   ],
+   [
+    "2026-12-13",
+    1460.0
+   ],
+   [
+    "2026-12-14",
+    1461.0
+   ],
+   [
+    "2026-12-15",
+    1463.0
+   ],
+   [
+    "2026-12-16",
+    1455.0
+   ],
+   [
+    "2026-12-17",
+    1518.0
+   ],
+   [
+    "2026-12-18",
+    1500.0
+   ],
+   [
+    "2026-12-19",
+    1501.0
+   ],
+   [
+    "2026-12-20",
+    1509.0
+   ],
+   [
+    "2026-12-21",
+    1322.0
+   ],
+   [
+    "2026-12-22",
+    1511.0
+   ],
+   [
+    "2026-12-23",
+    1396.0
+   ],
+   [
+    "2026-12-24",
+    1398.0
+   ],
+   [
+    "2026-12-25",
+    1339.0
+   ],
+   [
+    "2026-12-26",
+    1339.0
+   ],
+   [
+    "2026-12-27",
+    1106.0
    ]
   ],
   "KUL-ZUH|OW|0": [
