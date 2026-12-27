@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T00:35:25.648147+08:00",
+ "updated_at": "2026-12-28T00:49:53.251963+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -220,7 +220,12 @@
     "label": "落地签/电子签",
     "note": "落地签 30 天"
    },
-   "visited": false
+   "visited": false,
+   "back": {
+    "price": 483.0,
+    "depart": "2027-01-28"
+   },
+   "rt_ref": 153.0
   },
   {
    "origin": "KUL",
@@ -2339,7 +2344,12 @@
      "label": "落地签/电子签",
      "note": "落地签 30 天"
     },
-    "visited": false
+    "visited": false,
+    "back": {
+     "price": 483.0,
+     "depart": "2027-01-28"
+    },
+    "rt_ref": 153.0
    },
    "target_ow": 391,
    "trend": [
@@ -5374,25 +5384,24 @@
   {
    "origin": "KUL",
    "dest": "PQC",
-   "price": 748.0,
+   "price": 745.0,
    "depart": "2027-01-15",
    "return": "2027-02-05",
    "one_way": false,
    "trip_class": 0,
    "transfers": 0,
-   "distance": 827,
-   "airline": "AirAsia (AK)",
-   "flight_number": 545,
-   "found_at": null,
-   "source": "aviasales-cheap",
+   "distance": 862,
+   "airline": null,
    "gate": "Kiwi.com",
+   "found_at": "2026-12-27T16:16:30",
+   "source": "aviasales-latest",
    "id": "KUL-PQC|RT|0",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 781.0,
-   "ratio": 0.958,
-   "per_km": 0.4523,
+   "ratio": 0.954,
+   "per_km": 0.4321,
    "dest_name": "Phu Quoc",
    "dest_name_zh": "富国岛",
    "country": "VN",
@@ -7322,25 +7331,24 @@
   {
    "origin": "KUL",
    "dest": "TRZ",
-   "price": 1893.0,
+   "price": 1887.0,
    "depart": "2027-01-19",
    "return": "2027-01-31",
    "one_way": false,
    "trip_class": 0,
    "transfers": 0,
-   "distance": 2673,
-   "airline": "AirAsia (AK)",
-   "flight_number": 29,
-   "found_at": null,
-   "source": "aviasales-cheap",
+   "distance": 2690,
+   "airline": null,
    "gate": "Kiwi.com",
+   "found_at": "2026-12-27T16:27:48",
+   "source": "aviasales-latest",
    "id": "KUL-TRZ|RT|0",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 1885.0,
-   "ratio": 1.004,
-   "per_km": 0.354,
+   "ratio": 1.001,
+   "per_km": 0.3507,
    "dest_name": "Tiruchirappalli",
    "dest_name_zh": "蒂鲁吉拉伯利",
    "country": "IN",
@@ -9401,6 +9409,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "LON",
+   "price": 3798.0,
+   "depart": "2027-05-03",
+   "return": "2027-05-21",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 10605,
+   "airline": null,
+   "gate": "Gotogate",
+   "found_at": "2026-12-27T16:19:14",
+   "source": "aviasales-latest",
+   "id": "KUL-LON|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 3822.0,
+   "ratio": 0.994,
+   "per_km": 0.1791,
+   "dest_name": "London",
+   "dest_name_zh": "伦敦",
+   "country": "GB",
+   "lat": 51.5073509,
+   "lon": -0.1277583,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "TBS",
    "price": 3805.0,
    "depart": "2027-01-23",
@@ -9429,40 +9470,6 @@
     "status": "free",
     "label": "免签",
     "note": "免签 90 天"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "LON",
-   "price": 3811.0,
-   "depart": "2027-05-03",
-   "return": "2027-05-21",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 10546,
-   "airline": "Turkish Airlines (TK)",
-   "flight_number": 63,
-   "found_at": null,
-   "source": "aviasales-cheap",
-   "gate": "Flightnetwork",
-   "id": "KUL-LON|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 3822.0,
-   "ratio": 0.997,
-   "per_km": 0.1807,
-   "dest_name": "London",
-   "dest_name_zh": "伦敦",
-   "country": "GB",
-   "lat": 51.5073509,
-   "lon": -0.1277583,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
   },
@@ -11284,24 +11291,24 @@
   {
    "origin": "KUL",
    "dest": "MSQ",
-   "price": 5747.0,
-   "depart": "2026-12-28",
-   "return": "2027-01-07",
+   "price": 5784.0,
+   "depart": "2027-12-04",
+   "return": "2027-12-18",
    "one_way": false,
    "trip_class": 0,
-   "transfers": 2,
-   "distance": 8696,
+   "transfers": 1,
+   "distance": 8697,
    "airline": null,
-   "gate": "Aviakassa",
-   "found_at": "2026-12-23T15:33:21",
+   "gate": "Ubfly",
+   "found_at": "2026-12-26T08:08:02",
    "source": "aviasales-latest",
    "id": "KUL-MSQ|RT|0",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 5621.0,
-   "ratio": 1.022,
-   "per_km": 0.3304,
+   "ratio": 1.029,
+   "per_km": 0.3325,
    "dest_name": "Minsk",
    "dest_name_zh": "明斯克",
    "country": "BY",
@@ -13923,7 +13930,12 @@
     "label": "落地签/电子签",
     "note": "落地签 30 天"
    },
-   "visited": false
+   "visited": false,
+   "back": {
+    "price": 483.0,
+    "depart": "2027-01-28"
+   },
+   "rt_ref": 153.0
   },
   {
    "origin": "KUL",
@@ -27596,6 +27608,14 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-28T00:49:53.251963+08:00",
+   "title": "🎯 到达目标价 吉隆坡→巴厘 ¥387【落地签/电子签】",
+   "url": "https://www.aviasales.com/search/KUL2502DPS1",
+   "channels": [
+    "ntfy"
+   ]
+  },
   {
    "at": "2026-12-27T22:10:50.083374+08:00",
    "title": "🔥 疑似BUG价 吉隆坡→巴厘 ¥154【落地签/电子签】",
