@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T15:10:38.930714+08:00",
+ "updated_at": "2026-12-27T15:25:02.573730+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -4853,6 +4853,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "AOR",
+   "price": 400.0,
+   "depart": "2027-01-05",
+   "return": "2027-01-08",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 410,
+   "airline": "AirAsia (AK)",
+   "gate": "Kiwi.com",
+   "found_at": "2026-12-27T06:57:57",
+   "source": "aviasales-latest",
+   "id": "KUL-AOR|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 372.0,
+   "ratio": 1.075,
+   "per_km": 0.4878,
+   "dest_name": "Alor Setar",
+   "dest_name_zh": "亚罗士打",
+   "country": "MY",
+   "lat": 6.1263074,
+   "lon": 100.3671695,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
+   },
+   "visited": true
+  },
+  {
+   "origin": "KUL",
    "dest": "MES",
    "price": 460.0,
    "depart": "2027-01-12",
@@ -4883,39 +4916,6 @@
     "note": "落地签 30 天"
    },
    "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "AOR",
-   "price": 484.0,
-   "depart": "2026-12-31",
-   "return": "2027-01-02",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 0,
-   "distance": 410,
-   "airline": "AirAsia (AK)",
-   "gate": "Kiwi.com",
-   "found_at": "2026-12-25T10:14:26",
-   "source": "aviasales-latest",
-   "id": "KUL-AOR|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 372.0,
-   "ratio": 1.301,
-   "per_km": 0.5902,
-   "dest_name": "Alor Setar",
-   "dest_name_zh": "亚罗士打",
-   "country": "MY",
-   "lat": 6.1263074,
-   "lon": 100.3671695,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天"
-   },
-   "visited": true
   },
   {
    "origin": "KUL",
