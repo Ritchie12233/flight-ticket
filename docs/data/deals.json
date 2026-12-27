@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-28T02:45:48.572374+08:00",
+ "updated_at": "2026-12-28T03:00:11.138221+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1062,
-  "routes": 722,
+  "fares_scanned": 1063,
+  "routes": 723,
   "bug": 1,
   "great": 6,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1062
+   "count": 1063
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -1421,6 +1421,39 @@
     "status": "free",
     "label": "免签",
     "note": "免签 30 天（2026-05 起，试行至 2026 年底）"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "VAI",
+   "price": 40529.0,
+   "depart": "2027-01-03",
+   "return": "2027-01-10",
+   "one_way": false,
+   "trip_class": 1,
+   "transfers": 3,
+   "distance": 4440,
+   "airline": null,
+   "gate": "Kiwi.com",
+   "found_at": "2026-12-27T18:42:41Z",
+   "source": "aviasales-latest",
+   "id": "KUL-VAI|RT|1",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": null,
+   "ratio": null,
+   "per_km": 4.5641,
+   "dest_name": "Vanimo",
+   "dest_name_zh": "Vanimo",
+   "country": "PG",
+   "lat": -2.694722,
+   "lon": 141.30194,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
   }
@@ -27162,6 +27195,17 @@
   ]
  },
  "news": [
+  {
+   "id": "rss:d343b5b0a06b94ed",
+   "type": "news",
+   "level": "news",
+   "title": "Excellent High Season deal! ☀️ 🌴 Cheap full-service flights from Brussels to Thailand & Malaysia from €441",
+   "summary": "Looking for an exotic escape or an unforgettable adventure in Southeast Asia? Take advantage of this incredible flight deal: fly to Bangkok or Kuala Lumpur with Hainan Airlines for €441 roundtrip with checked bags included.",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-thailand-malaysia-e441/",
+   "source": "Fly4free 全球特价",
+   "published": "2026-12-27T19:00:11+00:00",
+   "is_error_fare": false
+  },
   {
    "id": "rss:0df27bca6665b0c4",
    "type": "news",
