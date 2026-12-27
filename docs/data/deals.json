@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-27T21:56:24.751124+08:00",
+ "updated_at": "2026-12-27T22:10:50.083374+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1064,
-  "routes": 720,
-  "bug": 0,
+  "fares_scanned": 1066,
+  "routes": 721,
+  "bug": 1,
   "great": 7,
   "target": 1
  },
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1064
+   "count": 1066
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -184,6 +184,43 @@
     "note": "免签 14 天（试行，限指定机场入境）"
    },
    "visited": true
+  },
+  {
+   "origin": "KUL",
+   "dest": "DPS",
+   "price": 154.0,
+   "depart": "2027-01-13",
+   "return": "2027-01-20",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 1963,
+   "airline": "Batik Air Malaysia (OD)",
+   "gate": "Trip.com",
+   "found_at": "2026-12-27T13:53:32",
+   "source": "aviasales-latest",
+   "id": "KUL-DPS|RT|0",
+   "type": "fare",
+   "level": "bug",
+   "reasons": [
+    "仅为近期常规价的 18%",
+    "每公里仅 0.039，远低于正常水平",
+    "低于你设的往返目标价 710"
+   ],
+   "baseline": 850.0,
+   "ratio": 0.181,
+   "per_km": 0.0392,
+   "dest_name": "Denpasar (Bali)",
+   "dest_name_zh": "巴厘",
+   "country": "ID",
+   "lat": -8.6704582,
+   "lon": 115.2126293,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签 30 天"
+   },
+   "visited": false
   },
   {
    "origin": "KUL",
@@ -2258,24 +2295,28 @@
    "current": {
     "origin": "KUL",
     "dest": "DPS",
-    "price": 783.0,
-    "depart": "2027-01-11",
-    "return": "2027-01-22",
+    "price": 154.0,
+    "depart": "2027-01-13",
+    "return": "2027-01-20",
     "one_way": false,
     "trip_class": 0,
     "transfers": 0,
     "distance": 1963,
     "airline": "Batik Air Malaysia (OD)",
-    "gate": "Gotogate",
-    "found_at": "2026-12-26T19:19:47",
+    "gate": "Trip.com",
+    "found_at": "2026-12-27T13:53:32",
     "source": "aviasales-latest",
     "id": "KUL-DPS|RT|0",
     "type": "fare",
-    "level": "normal",
-    "reasons": [],
+    "level": "bug",
+    "reasons": [
+     "仅为近期常规价的 18%",
+     "每公里仅 0.039，远低于正常水平",
+     "低于你设的往返目标价 710"
+    ],
     "baseline": 850.0,
-    "ratio": 0.921,
-    "per_km": 0.1994,
+    "ratio": 0.181,
+    "per_km": 0.0392,
     "dest_name": "Denpasar (Bali)",
     "dest_name_zh": "巴厘",
     "country": "ID",
@@ -2511,7 +2552,7 @@
     ],
     [
      "2026-12-27",
-     781.0
+     154.0
     ]
    ]
   },
@@ -4655,6 +4696,43 @@
  "all_routes": [
   {
    "origin": "KUL",
+   "dest": "DPS",
+   "price": 154.0,
+   "depart": "2027-01-13",
+   "return": "2027-01-20",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 1963,
+   "airline": "Batik Air Malaysia (OD)",
+   "gate": "Trip.com",
+   "found_at": "2026-12-27T13:53:32",
+   "source": "aviasales-latest",
+   "id": "KUL-DPS|RT|0",
+   "type": "fare",
+   "level": "bug",
+   "reasons": [
+    "仅为近期常规价的 18%",
+    "每公里仅 0.039，远低于正常水平",
+    "低于你设的往返目标价 710"
+   ],
+   "baseline": 850.0,
+   "ratio": 0.181,
+   "per_km": 0.0392,
+   "dest_name": "Denpasar (Bali)",
+   "dest_name_zh": "巴厘",
+   "country": "ID",
+   "lat": -8.6704582,
+   "lon": 115.2126293,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签 30 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "TGG",
    "price": 266.0,
    "depart": "2027-01-11",
@@ -5378,39 +5456,6 @@
     "note": "免签 30 天"
    },
    "visited": true
-  },
-  {
-   "origin": "KUL",
-   "dest": "DPS",
-   "price": 783.0,
-   "depart": "2027-01-11",
-   "return": "2027-01-22",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 0,
-   "distance": 1963,
-   "airline": "Batik Air Malaysia (OD)",
-   "gate": "Gotogate",
-   "found_at": "2026-12-26T19:19:47",
-   "source": "aviasales-latest",
-   "id": "KUL-DPS|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 850.0,
-   "ratio": 0.921,
-   "per_km": 0.1994,
-   "dest_name": "Denpasar (Bali)",
-   "dest_name_zh": "巴厘",
-   "country": "ID",
-   "lat": -8.6704582,
-   "lon": 115.2126293,
-   "visa": {
-    "status": "easy",
-    "label": "落地签/电子签",
-    "note": "落地签 30 天"
-   },
-   "visited": false
   },
   {
    "origin": "KUL",
@@ -6536,6 +6581,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "XMN",
+   "price": 1562.0,
+   "depart": "2027-01-30",
+   "return": "2027-03-20",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 2995,
+   "airline": null,
+   "gate": "Trip.com",
+   "found_at": "2026-12-27T13:39:47",
+   "source": "aviasales-latest",
+   "id": "KUL-XMN|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 2064.0,
+   "ratio": 0.757,
+   "per_km": 0.2608,
+   "dest_name": "Xiamen",
+   "dest_name_zh": "厦门",
+   "country": "CN",
+   "lat": 24.479833,
+   "lon": 118.089425,
+   "visa": {
+    "status": "free",
+    "label": "国内",
+    "note": "回国，不需要签证"
+   },
+   "visited": true
+  },
+  {
+   "origin": "KUL",
    "dest": "CTU",
    "price": 1580.0,
    "depart": "2027-06-28",
@@ -7394,6 +7472,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "JHG",
+   "price": 1939.0,
+   "depart": "2027-11-05",
+   "return": "2027-11-20",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 2140,
+   "airline": null,
+   "gate": "Flightnetwork",
+   "found_at": "2026-12-27T13:52:58",
+   "source": "aviasales-latest",
+   "id": "KUL-JHG|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": null,
+   "ratio": null,
+   "per_km": 0.453,
+   "dest_name": "Jinghong",
+   "dest_name_zh": "景洪西双版纳",
+   "country": "CN",
+   "lat": 22.000143,
+   "lon": 100.771678,
+   "visa": {
+    "status": "free",
+    "label": "国内",
+    "note": "回国，不需要签证"
+   },
+   "visited": true
+  },
+  {
+   "origin": "KUL",
    "dest": "HPH",
    "price": 1963.0,
    "depart": "2027-01-23",
@@ -7484,39 +7595,6 @@
    "country": "CN",
    "lat": 25.851667,
    "lon": 114.776665,
-   "visa": {
-    "status": "free",
-    "label": "国内",
-    "note": "回国，不需要签证"
-   },
-   "visited": true
-  },
-  {
-   "origin": "KUL",
-   "dest": "XMN",
-   "price": 1999.0,
-   "depart": "2027-01-21",
-   "return": "2027-01-23",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 2995,
-   "airline": null,
-   "gate": "Trip.com",
-   "found_at": "2026-12-26T21:22:49",
-   "source": "aviasales-latest",
-   "id": "KUL-XMN|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 2064.0,
-   "ratio": 0.969,
-   "per_km": 0.3337,
-   "dest_name": "Xiamen",
-   "dest_name_zh": "厦门",
-   "country": "CN",
-   "lat": 24.479833,
-   "lon": 118.089425,
    "visa": {
     "status": "free",
     "label": "国内",
@@ -10299,7 +10377,7 @@
   {
    "origin": "KUL",
    "dest": "AER",
-   "price": 4565.0,
+   "price": 4567.0,
    "depart": "2027-01-24",
    "return": "2027-02-11",
    "one_way": false,
@@ -10308,7 +10386,7 @@
    "distance": 7552,
    "airline": null,
    "gate": "Biletix",
-   "found_at": "2026-12-26T15:59:42",
+   "found_at": "2026-12-27T13:42:53",
    "source": "aviasales-latest",
    "id": "KUL-AER|RT|0",
    "type": "fare",
@@ -10316,7 +10394,7 @@
    "reasons": [],
    "baseline": 4598.0,
    "ratio": 0.993,
-   "per_km": 0.3022,
+   "per_km": 0.3024,
    "dest_name": "Adler/Sochi",
    "dest_name_zh": "索契",
    "country": "RU",
@@ -26676,6 +26754,196 @@
     754.0
    ]
   ],
+  "KUL-DPS|RT|0": [
+   [
+    "2026-11-11",
+    896.0
+   ],
+   [
+    "2026-11-12",
+    896.0
+   ],
+   [
+    "2026-11-13",
+    900.0
+   ],
+   [
+    "2026-11-14",
+    900.0
+   ],
+   [
+    "2026-11-15",
+    881.0
+   ],
+   [
+    "2026-11-16",
+    880.0
+   ],
+   [
+    "2026-11-17",
+    899.0
+   ],
+   [
+    "2026-11-18",
+    896.0
+   ],
+   [
+    "2026-11-19",
+    897.0
+   ],
+   [
+    "2026-11-20",
+    881.0
+   ],
+   [
+    "2026-11-21",
+    867.0
+   ],
+   [
+    "2026-11-22",
+    850.0
+   ],
+   [
+    "2026-11-23",
+    840.0
+   ],
+   [
+    "2026-11-24",
+    855.0
+   ],
+   [
+    "2026-11-25",
+    873.0
+   ],
+   [
+    "2026-11-26",
+    886.0
+   ],
+   [
+    "2026-11-27",
+    856.0
+   ],
+   [
+    "2026-11-28",
+    829.0
+   ],
+   [
+    "2026-11-29",
+    829.0
+   ],
+   [
+    "2026-11-30",
+    869.0
+   ],
+   [
+    "2026-12-01",
+    867.0
+   ],
+   [
+    "2026-12-02",
+    857.0
+   ],
+   [
+    "2026-12-03",
+    856.0
+   ],
+   [
+    "2026-12-04",
+    854.0
+   ],
+   [
+    "2026-12-05",
+    815.0
+   ],
+   [
+    "2026-12-06",
+    815.0
+   ],
+   [
+    "2026-12-07",
+    843.0
+   ],
+   [
+    "2026-12-08",
+    840.0
+   ],
+   [
+    "2026-12-09",
+    841.0
+   ],
+   [
+    "2026-12-10",
+    842.0
+   ],
+   [
+    "2026-12-11",
+    851.0
+   ],
+   [
+    "2026-12-12",
+    853.0
+   ],
+   [
+    "2026-12-13",
+    805.0
+   ],
+   [
+    "2026-12-14",
+    858.0
+   ],
+   [
+    "2026-12-15",
+    828.0
+   ],
+   [
+    "2026-12-16",
+    827.0
+   ],
+   [
+    "2026-12-17",
+    828.0
+   ],
+   [
+    "2026-12-18",
+    815.0
+   ],
+   [
+    "2026-12-19",
+    828.0
+   ],
+   [
+    "2026-12-20",
+    805.0
+   ],
+   [
+    "2026-12-21",
+    799.0
+   ],
+   [
+    "2026-12-22",
+    782.0
+   ],
+   [
+    "2026-12-23",
+    293.0
+   ],
+   [
+    "2026-12-24",
+    781.0
+   ],
+   [
+    "2026-12-25",
+    156.0
+   ],
+   [
+    "2026-12-26",
+    779.0
+   ],
+   [
+    "2026-12-27",
+    154.0
+   ]
+  ],
   "KUL-DPS|OW|0": [
    [
     "2026-11-11",
@@ -27505,6 +27773,14 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-27T22:10:50.083374+08:00",
+   "title": "🔥 疑似BUG价 吉隆坡→巴厘 ¥154【落地签/电子签】",
+   "url": "https://www.aviasales.com/search/KUL1301DPS20011",
+   "channels": [
+    "ntfy"
+   ]
+  },
   {
    "at": "2026-12-27T09:37:32.901469+08:00",
    "title": "🎯 到达目标价 吉隆坡→伊斯坦布尔 ¥1,080【免签】",
