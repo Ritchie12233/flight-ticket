@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-27T14:13:13.928815+08:00",
+ "updated_at": "2026-12-27T14:27:34.602975+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1058,
+  "fares_scanned": 1059,
   "routes": 723,
   "bug": 0,
   "great": 7,
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1058
+   "count": 1059
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -7461,24 +7461,24 @@
   {
    "origin": "KUL",
    "dest": "BDO",
-   "price": 1958.0,
-   "depart": "2027-01-18",
-   "return": "2027-01-21",
+   "price": 1929.0,
+   "depart": "2027-01-09",
+   "return": "2027-01-11",
    "one_way": false,
    "trip_class": 0,
    "transfers": 1,
-   "distance": 1256,
+   "distance": 1254,
    "airline": null,
-   "gate": "Trip.com",
-   "found_at": "2026-12-20T12:25:16",
+   "gate": "Kiwi.com",
+   "found_at": "2026-12-27T06:01:38",
    "source": "aviasales-latest",
    "id": "KUL-BDO|RT|0",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 2140.0,
-   "ratio": 0.915,
-   "per_km": 0.7795,
+   "ratio": 0.901,
+   "per_km": 0.7691,
    "dest_name": "Bandung",
    "dest_name_zh": "万隆",
    "country": "ID",
