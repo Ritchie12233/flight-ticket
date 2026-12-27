@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-28T05:53:13.201094+08:00",
+ "updated_at": "2026-12-28T06:07:33.153219+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1056,
-  "routes": 716,
+  "fares_scanned": 1057,
+  "routes": 717,
   "bug": 1,
   "great": 6,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1056
+   "count": 1057
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -12343,6 +12343,39 @@
    "country": "RU",
    "lat": 61.2559503,
    "lon": 73.3845471,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天（据报道延至 2027 年底）"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "MMK",
+   "price": 7231.0,
+   "depart": "2027-01-03",
+   "return": "2027-01-09",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 8890,
+   "airline": null,
+   "gate": "Aviakassa",
+   "found_at": "2026-12-27T21:48:59",
+   "source": "aviasales-latest",
+   "id": "KUL-MMK|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 7383.0,
+   "ratio": 0.979,
+   "per_km": 0.4067,
+   "dest_name": "Murmansk",
+   "dest_name_zh": "摩尔曼斯克",
+   "country": "RU",
+   "lat": 68.9733113,
+   "lon": 33.0855849,
    "visa": {
     "status": "free",
     "label": "免签",
