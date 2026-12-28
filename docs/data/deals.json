@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-28T17:10:03.620712+08:00",
+ "updated_at": "2026-12-28T17:24:29.052189+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1053,
-  "routes": 715,
+  "fares_scanned": 1054,
+  "routes": 716,
   "bug": 0,
   "great": 6,
   "target": 2
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1053
+   "count": 1054
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -30,8 +30,8 @@
   },
   {
    "name": "Google 新闻 · KL 错误票价",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 1
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
@@ -3742,7 +3742,39 @@
     "note": "落地签"
    },
    "visited": false,
-   "current": null,
+   "current": {
+    "origin": "KUL",
+    "dest": "CAI",
+    "price": 3329.0,
+    "depart": "2027-03-08",
+    "return": "2027-03-24",
+    "one_way": false,
+    "trip_class": 0,
+    "transfers": 1,
+    "distance": 7964,
+    "airline": null,
+    "gate": "Turna.com",
+    "found_at": "2026-12-28T08:56:03",
+    "source": "aviasales-latest",
+    "id": "KUL-CAI|RT|0",
+    "type": "fare",
+    "level": "normal",
+    "reasons": [],
+    "baseline": 3232.0,
+    "ratio": 1.03,
+    "per_km": 0.209,
+    "dest_name": "Cairo",
+    "dest_name_zh": "开罗",
+    "country": "EG",
+    "lat": 30.0444196,
+    "lon": 31.2357116,
+    "visa": {
+     "status": "easy",
+     "label": "落地签/电子签",
+     "note": "落地签"
+    },
+    "visited": false
+   },
    "current_ow": {
     "origin": "KUL",
     "dest": "CAI",
@@ -3968,7 +4000,7 @@
     ],
     [
      "2026-12-28",
-     3349.0
+     3329.0
     ]
    ]
   },
@@ -9035,25 +9067,24 @@
   {
    "origin": "KUL",
    "dest": "MOW",
-   "price": 3207.0,
+   "price": 3181.0,
    "depart": "2026-12-30",
    "return": "2027-01-12",
    "one_way": false,
    "trip_class": 0,
    "transfers": 1,
-   "distance": 8127,
-   "airline": "Sichuan Airlines (3U)",
-   "flight_number": 3994,
-   "found_at": null,
-   "source": "aviasales-cheap",
+   "distance": 8185,
+   "airline": null,
    "gate": "Turna.com",
+   "found_at": "2026-12-28T08:59:38",
+   "source": "aviasales-latest",
    "id": "KUL-MOW|RT|0",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 3301.0,
-   "ratio": 0.972,
-   "per_km": 0.1973,
+   "ratio": 0.964,
+   "per_km": 0.1943,
    "dest_name": "Moscow",
    "dest_name_zh": "莫斯科",
    "country": "RU",
@@ -9160,6 +9191,39 @@
    "country": "EG",
    "lat": 27.979357,
    "lon": 34.385254,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "CAI",
+   "price": 3329.0,
+   "depart": "2027-03-08",
+   "return": "2027-03-24",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 7964,
+   "airline": null,
+   "gate": "Turna.com",
+   "found_at": "2026-12-28T08:56:03",
+   "source": "aviasales-latest",
+   "id": "KUL-CAI|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 3232.0,
+   "ratio": 1.03,
+   "per_km": 0.209,
+   "dest_name": "Cairo",
+   "dest_name_zh": "开罗",
+   "country": "EG",
+   "lat": 30.0444196,
+   "lon": 31.2357116,
    "visa": {
     "status": "easy",
     "label": "落地签/电子签",
@@ -12550,13 +12614,13 @@
    "return": "2027-03-31",
    "one_way": false,
    "trip_class": 0,
-   "transfers": 2,
+   "transfers": 3,
    "distance": 6409,
    "airline": "Batik Air Malaysia (OD)",
    "flight_number": 215,
    "found_at": null,
    "source": "aviasales-cheap",
-   "gate": "Aviakassa",
+   "gate": "Keytravel.kz",
    "id": "KUL-TNR|RT|0",
    "type": "fare",
    "level": "normal",
