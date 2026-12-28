@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T04:27:51.478270+08:00",
+ "updated_at": "2026-12-29T04:42:31.879012+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -30,12 +30,12 @@
   },
   {
    "name": "Google 新闻 · KL 错误票价",
-   "ok": true,
+   "ok": false,
    "count": 0
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
-   "ok": true,
+   "ok": false,
    "count": 0
   },
   {
@@ -6670,6 +6670,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "CMB",
+   "price": 1572.0,
+   "depart": "2027-03-08",
+   "return": "2027-03-14",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 2467,
+   "airline": null,
+   "gate": "Wingie",
+   "found_at": "2026-12-28T20:24:58",
+   "source": "aviasales-latest",
+   "id": "KUL-CMB|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1570.0,
+   "ratio": 1.001,
+   "per_km": 0.3186,
+   "dest_name": "Colombo",
+   "dest_name_zh": "科伦坡",
+   "country": "LK",
+   "lat": 6.927468,
+   "lon": 79.848358,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "免费 ETA（2026-05 起）"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "CTU",
    "price": 1584.0,
    "depart": "2027-06-28",
@@ -6700,40 +6733,6 @@
     "note": "回国，不需要签证"
    },
    "visited": true
-  },
-  {
-   "origin": "KUL",
-   "dest": "CMB",
-   "price": 1586.0,
-   "depart": "2027-01-29",
-   "return": "2027-02-09",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 2455,
-   "airline": "Air India (AI)",
-   "flight_number": 2385,
-   "found_at": null,
-   "source": "aviasales-cheap",
-   "gate": "Trip.com",
-   "id": "KUL-CMB|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 1570.0,
-   "ratio": 1.01,
-   "per_km": 0.323,
-   "dest_name": "Colombo",
-   "dest_name_zh": "科伦坡",
-   "country": "LK",
-   "lat": 6.927468,
-   "lon": 79.848358,
-   "visa": {
-    "status": "easy",
-    "label": "落地签/电子签",
-    "note": "免费 ETA（2026-05 起）"
-   },
-   "visited": false
   },
   {
    "origin": "KUL",
