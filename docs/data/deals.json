@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T02:47:15.642490+08:00",
+ "updated_at": "2026-12-29T03:01:37.880242+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -31,7 +31,7 @@
   {
    "name": "Google 新闻 · KL 错误票价",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
@@ -4818,24 +4818,25 @@
   {
    "origin": "KUL",
    "dest": "PEN",
-   "price": 285.0,
+   "price": 269.0,
    "depart": "2027-02-20",
    "return": "2027-02-21",
    "one_way": false,
    "trip_class": 0,
    "transfers": 0,
-   "distance": 279,
-   "airline": "Firefly (FY)",
-   "gate": "City.Travel",
-   "found_at": "2026-12-23T15:51:01",
-   "source": "aviasales-latest",
+   "distance": 298,
+   "airline": "Malaysia Airlines (MH)",
+   "flight_number": 5376,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "gate": "Kiwi.com",
    "id": "KUL-PEN|RT|0",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 293.0,
-   "ratio": 0.973,
-   "per_km": 0.5108,
+   "ratio": 0.918,
+   "per_km": 0.452,
    "dest_name": "Penang",
    "dest_name_zh": "槟城",
    "country": "MY",
