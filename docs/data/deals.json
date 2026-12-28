@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-28T16:12:15.506856+08:00",
+ "updated_at": "2026-12-28T16:26:45.484918+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1050,
+  "fares_scanned": 1051,
   "routes": 714,
   "bug": 0,
   "great": 6,
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1050
+   "count": 1051
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -8322,12 +8322,13 @@
    "return": "2027-03-20",
    "one_way": false,
    "trip_class": 0,
-   "transfers": null,
+   "transfers": 1,
    "distance": 2579,
    "airline": "Garuda Indonesia (GA)",
    "flight_number": 819,
    "found_at": null,
    "source": "aviasales-cheap",
+   "gate": "Trip.com",
    "id": "KUL-MDC|RT|0",
    "type": "fare",
    "level": "normal",
