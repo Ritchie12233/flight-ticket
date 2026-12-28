@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T06:09:33.511892+08:00",
+ "updated_at": "2026-12-29T06:23:53.683922+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -31,7 +31,7 @@
   {
    "name": "Google 新闻 · KL 错误票价",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
@@ -8859,7 +8859,7 @@
   {
    "origin": "KUL",
    "dest": "MOW",
-   "price": 3175.0,
+   "price": 3172.0,
    "depart": "2026-12-30",
    "return": "2027-01-12",
    "one_way": false,
@@ -8876,8 +8876,8 @@
    "level": "normal",
    "reasons": [],
    "baseline": 3301.0,
-   "ratio": 0.962,
-   "per_km": 0.1953,
+   "ratio": 0.961,
+   "per_km": 0.1952,
    "dest_name": "Moscow",
    "dest_name_zh": "莫斯科",
    "country": "RU",
