@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T06:39:00.603635+08:00",
+ "updated_at": "2026-12-29T06:53:37.268600+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -31,7 +31,7 @@
   {
    "name": "Google 新闻 · KL 错误票价",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
@@ -15493,6 +15493,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "SYX",
+   "price": 871.0,
+   "depart": "2027-03-22",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 1922,
+   "airline": null,
+   "gate": "Turna.com",
+   "found_at": "2026-12-28T22:28:07",
+   "source": "aviasales-latest",
+   "id": "KUL-SYX|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 917.0,
+   "ratio": 0.95,
+   "per_km": 0.4532,
+   "dest_name": "Sanya",
+   "dest_name_zh": "三亚",
+   "country": "CN",
+   "lat": 18.252847,
+   "lon": 109.511909,
+   "visa": {
+    "status": "free",
+    "label": "国内",
+    "note": "回国，不需要签证"
+   },
+   "visited": true
+  },
+  {
+   "origin": "KUL",
    "dest": "XMN",
    "price": 871.0,
    "depart": "2027-05-08",
@@ -15622,39 +15655,6 @@
     "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "SYX",
-   "price": 885.0,
-   "depart": "2027-02-27",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 1922,
-   "airline": null,
-   "gate": "Mytrip.com",
-   "found_at": "2026-12-28T04:18:26",
-   "source": "aviasales-latest",
-   "id": "KUL-SYX|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 917.0,
-   "ratio": 0.965,
-   "per_km": 0.4605,
-   "dest_name": "Sanya",
-   "dest_name_zh": "三亚",
-   "country": "CN",
-   "lat": 18.252847,
-   "lon": 109.511909,
-   "visa": {
-    "status": "free",
-    "label": "国内",
-    "note": "回国，不需要签证"
-   },
-   "visited": true
   },
   {
    "origin": "KUL",
