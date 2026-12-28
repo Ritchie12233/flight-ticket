@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-29T07:36:57.216651+08:00",
+ "updated_at": "2026-12-29T07:51:22.060244+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1037,
-  "routes": 705,
+  "fares_scanned": 1036,
+  "routes": 704,
   "bug": 0,
   "great": 5,
-  "target": 1
+  "target": 2
  },
  "channels": [
   "ntfy"
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1037
+   "count": 1036
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -173,6 +173,41 @@
    "baseline": 846.0,
    "ratio": 0.729,
    "per_km": 0.1572,
+   "dest_name": "Denpasar (Bali)",
+   "dest_name_zh": "巴厘",
+   "country": "ID",
+   "lat": -8.6704582,
+   "lon": 115.2126293,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签 30 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "DPS",
+   "price": 389.0,
+   "depart": "2027-01-29",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 1963,
+   "airline": null,
+   "gate": "Kiwi.com",
+   "found_at": "2026-12-28T23:19:58",
+   "source": "aviasales-latest",
+   "id": "KUL-DPS|OW|0",
+   "type": "fare",
+   "level": "target",
+   "reasons": [
+    "低于你设的单程目标价 391"
+   ],
+   "baseline": 410.0,
+   "ratio": 0.948,
+   "per_km": 0.1982,
    "dest_name": "Denpasar (Bali)",
    "dest_name_zh": "巴厘",
    "country": "ID",
@@ -592,24 +627,24 @@
   {
    "origin": "KUL",
    "dest": "TYO",
-   "price": 7367.0,
-   "depart": "2027-04-05",
-   "return": "2027-04-12",
+   "price": 7497.0,
+   "depart": "2027-01-14",
+   "return": "2027-01-24",
    "one_way": false,
    "trip_class": 1,
    "transfers": 1,
    "distance": 5408,
    "airline": null,
-   "gate": "Gotogate",
-   "found_at": "2026-12-23T11:52:35Z",
+   "gate": "Wingie",
+   "found_at": "2026-12-25T02:59:05Z",
    "source": "aviasales-latest",
    "id": "KUL-TYO|RT|1",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 7842.0,
-   "ratio": 0.939,
-   "per_km": 0.6811,
+   "ratio": 0.956,
+   "per_km": 0.6931,
    "dest_name": "Tokyo",
    "dest_name_zh": "东京",
    "country": "JP",
@@ -2313,24 +2348,26 @@
    "current_ow": {
     "origin": "KUL",
     "dest": "DPS",
-    "price": 409.0,
-    "depart": "2027-01-07",
+    "price": 389.0,
+    "depart": "2027-01-29",
     "return": null,
     "one_way": true,
     "trip_class": 0,
     "transfers": 0,
     "distance": 1963,
     "airline": null,
-    "gate": "Trip.com",
-    "found_at": "2026-12-28T12:19:44",
+    "gate": "Kiwi.com",
+    "found_at": "2026-12-28T23:19:58",
     "source": "aviasales-latest",
     "id": "KUL-DPS|OW|0",
     "type": "fare",
-    "level": "normal",
-    "reasons": [],
+    "level": "target",
+    "reasons": [
+     "低于你设的单程目标价 391"
+    ],
     "baseline": 410.0,
-    "ratio": 0.996,
-    "per_km": 0.2084,
+    "ratio": 0.948,
+    "per_km": 0.1982,
     "dest_name": "Denpasar (Bali)",
     "dest_name_zh": "巴厘",
     "country": "ID",
@@ -13875,6 +13912,41 @@
   },
   {
    "origin": "KUL",
+   "dest": "DPS",
+   "price": 389.0,
+   "depart": "2027-01-29",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 1963,
+   "airline": null,
+   "gate": "Kiwi.com",
+   "found_at": "2026-12-28T23:19:58",
+   "source": "aviasales-latest",
+   "id": "KUL-DPS|OW|0",
+   "type": "fare",
+   "level": "target",
+   "reasons": [
+    "低于你设的单程目标价 391"
+   ],
+   "baseline": 410.0,
+   "ratio": 0.948,
+   "per_km": 0.1982,
+   "dest_name": "Denpasar (Bali)",
+   "dest_name_zh": "巴厘",
+   "country": "ID",
+   "lat": -8.6704582,
+   "lon": 115.2126293,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签 30 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "HDY",
    "price": 389.0,
    "depart": "2027-01-25",
@@ -13969,39 +14041,6 @@
     "status": "free_partial",
     "label": "部分免签",
     "note": "仅富国岛免签 30 天，其他地区需电子签"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "DPS",
-   "price": 409.0,
-   "depart": "2027-01-07",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 0,
-   "distance": 1963,
-   "airline": null,
-   "gate": "Trip.com",
-   "found_at": "2026-12-28T12:19:44",
-   "source": "aviasales-latest",
-   "id": "KUL-DPS|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 410.0,
-   "ratio": 0.996,
-   "per_km": 0.2084,
-   "dest_name": "Denpasar (Bali)",
-   "dest_name_zh": "巴厘",
-   "country": "ID",
-   "lat": -8.6704582,
-   "lon": 115.2126293,
-   "visa": {
-    "status": "easy",
-    "label": "落地签/电子签",
-    "note": "落地签 30 天"
    },
    "visited": false
   },
@@ -17775,39 +17814,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "URC",
-   "price": 1307.0,
-   "depart": "2027-01-05",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 4786,
-   "airline": null,
-   "gate": "Wowtickets",
-   "found_at": "2026-12-27T07:28:09",
-   "source": "aviasales-latest",
-   "id": "KUL-URC|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 1394.0,
-   "ratio": 0.938,
-   "per_km": 0.2731,
-   "dest_name": "Urumqi",
-   "dest_name_zh": "乌鲁木齐",
-   "country": "CN",
-   "lat": 43.825592,
-   "lon": 87.616848,
-   "visa": {
-    "status": "free",
-    "label": "国内",
-    "note": "回国，不需要签证"
-   },
-   "visited": true
-  },
-  {
-   "origin": "KUL",
    "dest": "MCT",
    "price": 1314.0,
    "depart": "2027-02-23",
@@ -17838,6 +17844,39 @@
     "note": "免签 14 天"
    },
    "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "URC",
+   "price": 1314.0,
+   "depart": "2026-12-31",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 4786,
+   "airline": null,
+   "gate": "Tickets.kz",
+   "found_at": "2026-12-25T08:17:11",
+   "source": "aviasales-latest",
+   "id": "KUL-URC|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1394.0,
+   "ratio": 0.943,
+   "per_km": 0.2746,
+   "dest_name": "Urumqi",
+   "dest_name_zh": "乌鲁木齐",
+   "country": "CN",
+   "lat": 43.825592,
+   "lon": 87.616848,
+   "visa": {
+    "status": "free",
+    "label": "国内",
+    "note": "回国，不需要签证"
+   },
+   "visited": true
   },
   {
    "origin": "KUL",
@@ -20610,39 +20649,6 @@
     "status": "free",
     "label": "免签",
     "note": "免签 30 天"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "SLL",
-   "price": 2157.0,
-   "depart": "2027-01-05",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 5431,
-   "airline": null,
-   "gate": "Wingie",
-   "found_at": "2026-12-21T22:12:08",
-   "source": "aviasales-latest",
-   "id": "KUL-SLL|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 2153.0,
-   "ratio": 1.002,
-   "per_km": 0.3972,
-   "dest_name": "Salalah",
-   "dest_name_zh": "塞拉莱",
-   "country": "OM",
-   "lat": 17.0193843,
-   "lon": 54.1107505,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 14 天"
    },
    "visited": false
   },
@@ -26773,6 +26779,204 @@
    [
     "2026-12-29",
     616.0
+   ]
+  ],
+  "KUL-DPS|OW|0": [
+   [
+    "2026-11-11",
+    445.0
+   ],
+   [
+    "2026-11-12",
+    441.0
+   ],
+   [
+    "2026-11-13",
+    432.0
+   ],
+   [
+    "2026-11-14",
+    428.0
+   ],
+   [
+    "2026-11-15",
+    428.0
+   ],
+   [
+    "2026-11-16",
+    427.0
+   ],
+   [
+    "2026-11-17",
+    425.0
+   ],
+   [
+    "2026-11-18",
+    423.0
+   ],
+   [
+    "2026-11-19",
+    409.0
+   ],
+   [
+    "2026-11-20",
+    407.0
+   ],
+   [
+    "2026-11-21",
+    407.0
+   ],
+   [
+    "2026-11-22",
+    411.0
+   ],
+   [
+    "2026-11-23",
+    416.0
+   ],
+   [
+    "2026-11-24",
+    419.0
+   ],
+   [
+    "2026-11-25",
+    396.0
+   ],
+   [
+    "2026-11-26",
+    411.0
+   ],
+   [
+    "2026-11-27",
+    401.0
+   ],
+   [
+    "2026-11-28",
+    400.0
+   ],
+   [
+    "2026-11-29",
+    400.0
+   ],
+   [
+    "2026-11-30",
+    410.0
+   ],
+   [
+    "2026-12-01",
+    415.0
+   ],
+   [
+    "2026-12-02",
+    417.0
+   ],
+   [
+    "2026-12-03",
+    414.0
+   ],
+   [
+    "2026-12-04",
+    410.0
+   ],
+   [
+    "2026-12-05",
+    407.0
+   ],
+   [
+    "2026-12-06",
+    403.0
+   ],
+   [
+    "2026-12-07",
+    403.0
+   ],
+   [
+    "2026-12-08",
+    408.0
+   ],
+   [
+    "2026-12-09",
+    404.0
+   ],
+   [
+    "2026-12-10",
+    404.0
+   ],
+   [
+    "2026-12-11",
+    406.0
+   ],
+   [
+    "2026-12-12",
+    421.0
+   ],
+   [
+    "2026-12-13",
+    419.0
+   ],
+   [
+    "2026-12-14",
+    412.0
+   ],
+   [
+    "2026-12-15",
+    412.0
+   ],
+   [
+    "2026-12-16",
+    417.0
+   ],
+   [
+    "2026-12-17",
+    419.0
+   ],
+   [
+    "2026-12-18",
+    412.0
+   ],
+   [
+    "2026-12-19",
+    228.0
+   ],
+   [
+    "2026-12-20",
+    415.0
+   ],
+   [
+    "2026-12-21",
+    415.0
+   ],
+   [
+    "2026-12-22",
+    390.0
+   ],
+   [
+    "2026-12-23",
+    390.0
+   ],
+   [
+    "2026-12-24",
+    384.0
+   ],
+   [
+    "2026-12-25",
+    383.0
+   ],
+   [
+    "2026-12-26",
+    384.0
+   ],
+   [
+    "2026-12-27",
+    386.0
+   ],
+   [
+    "2026-12-28",
+    218.0
+   ],
+   [
+    "2026-12-29",
+    389.0
    ]
   ],
   "KUL-KOJ|OW|0": [
