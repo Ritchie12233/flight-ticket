@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T22:41:28.363598+08:00",
+ "updated_at": "2026-12-28T22:55:53.784102+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -31,11 +31,11 @@
   {
    "name": "Google 新闻 · KL 错误票价",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
-   "ok": false,
+   "ok": true,
    "count": 0
   },
   {
@@ -8142,7 +8142,7 @@
   {
    "origin": "KUL",
    "dest": "TYO",
-   "price": 2271.0,
+   "price": 2258.0,
    "depart": "2027-02-11",
    "return": "2027-02-28",
    "one_way": false,
@@ -8159,8 +8159,8 @@
    "level": "normal",
    "reasons": [],
    "baseline": 2216.0,
-   "ratio": 1.025,
-   "per_km": 0.2135,
+   "ratio": 1.019,
+   "per_km": 0.2123,
    "dest_name": "Tokyo",
    "dest_name_zh": "东京",
    "country": "JP",
