@@ -6098,7 +6098,7 @@
    "2026-12-26": 4022.0,
    "2026-12-27": 4043.0,
    "2026-12-28": 4052.0,
-   "2026-12-29": 4065.0
+   "2026-12-29": 3499.0
   },
   "KUL-MED|RT|0": {
    "2026-11-11": 3887.0,
@@ -23556,7 +23556,7 @@
    "2026-12-26": 2121.0,
    "2026-12-27": 2132.0,
    "2026-12-28": 2136.0,
-   "2026-12-29": 2155.0
+   "2026-12-29": 2026.0
   },
   "KUL-KOJ|OW|0": {
    "2026-11-11": 2432.0,
@@ -43388,6 +43388,17 @@
   }
  },
  "news": [
+  {
+   "id": "rss:51d76ae79a846f11",
+   "type": "news",
+   "level": "news",
+   "title": "🌍 Four countries, three continents, one incredible adventure! Explore Greece, Ethiopia, Singapore & Malaysia in one trip from several European cities from €729",
+   "summary": "From ancient Greek temples and the vibrant streets of Ethiopia's fascinating capital to Singapore's futuristic skyline and Malaysia's tropical landscapes — this unusual itinerary combines four remarkably different cultures in a single spring adventure. You'll experience European history, African heritage and Southeast Asian city life, with enough time to discover each destination's individual char",
+   "link": "https://www.fly4free.com/flight-deals/europe/4-in-1-trip-from-europe/",
+   "source": "Fly4free 全球特价",
+   "published": "2026-12-28T17:00:04+00:00",
+   "is_error_fare": false
+  },
   {
    "id": "rss:51ad3e802a220e32",
    "type": "news",
