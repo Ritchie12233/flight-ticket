@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T11:17:15.689353+08:00",
+ "updated_at": "2026-12-29T11:31:59.416297+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -6643,7 +6643,7 @@
    "flight_number": 451,
    "found_at": null,
    "source": "aviasales-cheap",
-   "gate": "City.Travel",
+   "gate": "Kiwi.com",
    "id": "KUL-BPN|RT|0",
    "type": "fare",
    "level": "normal",
