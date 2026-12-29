@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T05:55:32.946437+08:00",
+ "updated_at": "2026-12-30T06:09:54.720429+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -791,7 +791,7 @@
   {
    "origin": "KUL",
    "dest": "MIL",
-   "price": 9268.0,
+   "price": 9269.0,
    "depart": "2027-01-28",
    "return": "2027-02-10",
    "one_way": false,
@@ -890,7 +890,7 @@
   {
    "origin": "KUL",
    "dest": "SYD",
-   "price": 11608.0,
+   "price": 11609.0,
    "depart": "2027-03-17",
    "return": "2027-03-27",
    "one_way": false,
@@ -1385,7 +1385,7 @@
   {
    "origin": "KUL",
    "dest": "TBU",
-   "price": 31227.0,
+   "price": 31228.0,
    "depart": "2027-01-04",
    "return": "2027-01-11",
    "one_way": false,
@@ -1402,7 +1402,7 @@
    "reasons": [],
    "baseline": null,
    "ratio": null,
-   "per_km": 1.6596,
+   "per_km": 1.6597,
    "dest_name": "Nuku'alofa",
    "dest_name_zh": "Nuku'alofa",
    "country": "TO",
@@ -9686,7 +9686,7 @@
   {
    "origin": "KUL",
    "dest": "AER",
-   "price": 3768.0,
+   "price": 3769.0,
    "depart": "2027-02-26",
    "return": "2027-03-01",
    "one_way": false,
@@ -12487,7 +12487,7 @@
   {
    "origin": "KUL",
    "dest": "LEN",
-   "price": 7662.0,
+   "price": 7663.0,
    "depart": "2027-08-21",
    "return": "2027-08-30",
    "one_way": false,
@@ -12925,7 +12925,7 @@
   {
    "origin": "KUL",
    "dest": "UIO",
-   "price": 10029.0,
+   "price": 10030.0,
    "depart": "2027-02-08",
    "return": "2027-02-26",
    "one_way": false,
@@ -12943,7 +12943,7 @@
    "reasons": [],
    "baseline": 14488.0,
    "ratio": 0.692,
-   "per_km": 0.2547,
+   "per_km": 0.2548,
    "dest_name": "Quito",
    "dest_name_zh": "基多",
    "country": "EC",
@@ -13125,7 +13125,7 @@
   {
    "origin": "KUL",
    "dest": "PAE",
-   "price": 10846.0,
+   "price": 10847.0,
    "depart": "2027-06-15",
    "return": "2027-07-04",
    "one_way": false,
@@ -13143,7 +13143,7 @@
    "reasons": [],
    "baseline": null,
    "ratio": null,
-   "per_km": 0.4198,
+   "per_km": 0.4199,
    "dest_name": "Everett",
    "dest_name_zh": "西雅图",
    "country": "US",
@@ -13328,7 +13328,7 @@
   {
    "origin": "KUL",
    "dest": "CIX",
-   "price": 14135.0,
+   "price": 14136.0,
    "depart": "2027-01-31",
    "return": "2027-02-10",
    "one_way": false,
