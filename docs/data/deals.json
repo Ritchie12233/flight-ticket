@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-29T23:11:20.507654+08:00",
+ "updated_at": "2026-12-29T23:25:47.547718+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1051,
-  "routes": 711,
+  "fares_scanned": 1058,
+  "routes": 716,
   "bug": 0,
   "great": 6,
   "target": 2
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1051
+   "count": 1058
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -45,6 +45,41 @@
   }
  ],
  "hot": [
+  {
+   "origin": "KUL",
+   "dest": "ALA",
+   "price": 884.0,
+   "depart": "2027-01-02",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 5131,
+   "airline": null,
+   "gate": "Kupi.com",
+   "found_at": "2026-12-29T14:51:35",
+   "source": "aviasales-latest",
+   "id": "KUL-ALA|OW|0",
+   "type": "fare",
+   "level": "great",
+   "reasons": [
+    "比近期常规价低 46%"
+   ],
+   "baseline": 1643.0,
+   "ratio": 0.538,
+   "per_km": 0.1723,
+   "dest_name": "Almaty",
+   "dest_name_zh": "阿拉木图",
+   "country": "KZ",
+   "lat": 43.2220146,
+   "lon": 76.8512485,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
+   },
+   "visited": false
+  },
   {
    "origin": "KUL",
    "dest": "ZUH",
@@ -114,41 +149,6 @@
     "note": "免签 14 天（试行，限指定机场入境）"
    },
    "visited": true
-  },
-  {
-   "origin": "KUL",
-   "dest": "ALA",
-   "price": 1056.0,
-   "depart": "2027-01-01",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 5131,
-   "airline": null,
-   "gate": "Aviakassa",
-   "found_at": "2026-12-28T17:27:34",
-   "source": "aviasales-latest",
-   "id": "KUL-ALA|OW|0",
-   "type": "fare",
-   "level": "great",
-   "reasons": [
-    "比近期常规价低 36%"
-   ],
-   "baseline": 1643.0,
-   "ratio": 0.643,
-   "per_km": 0.2058,
-   "dest_name": "Almaty",
-   "dest_name_zh": "阿拉木图",
-   "country": "KZ",
-   "lat": 43.2220146,
-   "lon": 76.8512485,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天"
-   },
-   "visited": false
   },
   {
    "origin": "KUL",
@@ -498,7 +498,7 @@
   {
    "origin": "KUL",
    "dest": "SEL",
-   "price": 6042.0,
+   "price": 6137.0,
    "depart": "2027-04-25",
    "return": "2027-05-08",
    "one_way": false,
@@ -506,16 +506,16 @@
    "transfers": 1,
    "distance": 4610,
    "airline": null,
-   "gate": "Wingie",
-   "found_at": "2026-12-26T08:00:47Z",
+   "gate": "Trip.com",
+   "found_at": "2026-12-29T14:01:38Z",
    "source": "aviasales-latest",
    "id": "KUL-SEL|RT|1",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 6484.0,
-   "ratio": 0.932,
-   "per_km": 0.6553,
+   "ratio": 0.946,
+   "per_km": 0.6656,
    "dest_name": "Seoul",
    "dest_name_zh": "首尔",
    "country": "KR",
@@ -696,7 +696,7 @@
   {
    "origin": "KUL",
    "dest": "TYO",
-   "price": 7497.0,
+   "price": 7504.0,
    "depart": "2027-01-14",
    "return": "2027-01-24",
    "one_way": false,
@@ -705,15 +705,15 @@
    "distance": 5408,
    "airline": null,
    "gate": "Wingie",
-   "found_at": "2026-12-25T02:59:05Z",
+   "found_at": "2026-12-29T15:01:07Z",
    "source": "aviasales-latest",
    "id": "KUL-TYO|RT|1",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 7842.0,
-   "ratio": 0.956,
-   "per_km": 0.6931,
+   "ratio": 0.957,
+   "per_km": 0.6938,
    "dest_name": "Tokyo",
    "dest_name_zh": "东京",
    "country": "JP",
@@ -4874,7 +4874,7 @@
    "flight_number": 6222,
    "found_at": null,
    "source": "aviasales-cheap",
-   "gate": "Kiwi.com",
+   "gate": "City.Travel",
    "id": "KUL-TGG|RT|0",
    "type": "fare",
    "level": "normal",
@@ -7215,13 +7215,12 @@
    "return": "2027-03-04",
    "one_way": false,
    "trip_class": 0,
-   "transfers": 1,
+   "transfers": null,
    "distance": 4814,
    "airline": "China Southern Airlines (CZ)",
    "flight_number": 3048,
    "found_at": null,
    "source": "aviasales-cheap",
-   "gate": "OneTwoTrip",
    "id": "KUL-SHE|RT|0",
    "type": "fare",
    "level": "normal",
@@ -10988,13 +10987,13 @@
    "return": "2027-01-30",
    "one_way": false,
    "trip_class": 0,
-   "transfers": 1,
+   "transfers": 2,
    "distance": 9928,
    "airline": "Turkish Airlines (TK)",
    "flight_number": 63,
    "found_at": null,
    "source": "aviasales-cheap",
-   "gate": "Trip.com",
+   "gate": "Kupi.com",
    "id": "KUL-STR|RT|0",
    "type": "fare",
    "level": "normal",
@@ -11396,13 +11395,12 @@
    "return": "2027-02-12",
    "one_way": false,
    "trip_class": 0,
-   "transfers": 2,
+   "transfers": null,
    "distance": 7323,
    "airline": "Qatar Airways (QR)",
    "flight_number": 845,
    "found_at": null,
    "source": "aviasales-cheap",
-   "gate": "Trip.com",
    "id": "KUL-BUS|RT|0",
    "type": "fare",
    "level": "normal",
@@ -12647,6 +12645,40 @@
   },
   {
    "origin": "KUL",
+   "dest": "LEN",
+   "price": 7657.0,
+   "depart": "2027-08-21",
+   "return": "2027-08-30",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 3,
+   "distance": 11167,
+   "airline": "Malaysia Airlines (MH)",
+   "flight_number": 780,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "gate": "Aviakassa",
+   "id": "KUL-LEN|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": null,
+   "ratio": null,
+   "per_km": 0.3428,
+   "dest_name": "Leon",
+   "dest_name_zh": "雷翁",
+   "country": "ES",
+   "lat": 42.5998764,
+   "lon": -5.571752,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "JNB",
    "price": 8140.0,
    "depart": "2026-12-30",
@@ -13016,6 +13048,74 @@
     "status": "visa",
     "label": "需签证",
     "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "LIM",
+   "price": 10003.0,
+   "depart": "2027-02-08",
+   "return": "2027-02-26",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 19015,
+   "airline": "Qatar Airways (QR)",
+   "flight_number": 853,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "gate": "Flightnetwork",
+   "id": "KUL-LIM|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 10992.0,
+   "ratio": 0.91,
+   "per_km": 0.263,
+   "dest_name": "Lima",
+   "dest_name_zh": "利马",
+   "country": "PE",
+   "lat": -12.0463731,
+   "lon": -77.042754,
+   "visa": {
+    "status": "conditional",
+    "label": "有条件免签",
+    "note": "持有效美/加/英/澳/申根签证可免签"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "UIO",
+   "price": 10022.0,
+   "depart": "2027-02-08",
+   "return": "2027-02-26",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 3,
+   "distance": 19686,
+   "airline": "Etihad Airways (EY)",
+   "flight_number": 489,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "gate": "Trip.com",
+   "id": "KUL-UIO|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 14489.0,
+   "ratio": 0.692,
+   "per_km": 0.2546,
+   "dest_name": "Quito",
+   "dest_name_zh": "基多",
+   "country": "EC",
+   "lat": -0.1806532,
+   "lon": -78.4678382,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 90 天"
    },
    "visited": false
   },
@@ -13533,15 +13633,15 @@
    "origin": "KUL",
    "dest": "PEN",
    "price": 151.0,
-   "depart": "2027-03-03",
+   "depart": "2027-02-15",
    "return": null,
    "one_way": true,
    "trip_class": 0,
    "transfers": 0,
    "distance": 279,
    "airline": null,
-   "gate": "City.Travel",
-   "found_at": "2026-12-28T15:41:25",
+   "gate": "Kiwi.com",
+   "found_at": "2026-12-27T21:07:06",
    "source": "aviasales-latest",
    "id": "KUL-PEN|OW|0",
    "type": "fare",
@@ -14656,7 +14756,7 @@
   {
    "origin": "KUL",
    "dest": "NHA",
-   "price": 497.0,
+   "price": 498.0,
    "depart": "2027-01-04",
    "return": null,
    "one_way": true,
@@ -14664,16 +14764,16 @@
    "transfers": 0,
    "distance": 1320,
    "airline": null,
-   "gate": "Авиасейлс",
-   "found_at": "2026-12-29T12:48:31",
+   "gate": "Biletix",
+   "found_at": "2026-12-29T14:02:46",
    "source": "aviasales-latest",
    "id": "KUL-NHA|OW|0",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 484.0,
-   "ratio": 1.026,
-   "per_km": 0.3765,
+   "ratio": 1.028,
+   "per_km": 0.3773,
    "dest_name": "Nha Trang",
    "dest_name_zh": "芽庄",
    "country": "VN",
@@ -14919,6 +15019,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "MNL",
+   "price": 593.0,
+   "depart": "2027-01-12",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 2489,
+   "airline": null,
+   "gate": "Trip.com",
+   "found_at": "2026-12-29T14:14:31",
+   "source": "aviasales-latest",
+   "id": "KUL-MNL|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 612.0,
+   "ratio": 0.97,
+   "per_km": 0.2382,
+   "dest_name": "Manila",
+   "dest_name_zh": "马尼拉",
+   "country": "PH",
+   "lat": 14.5995124,
+   "lon": 120.9842195,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 14 天（试行，限指定机场入境）"
+   },
+   "visited": true
+  },
+  {
+   "origin": "KUL",
    "dest": "KOS",
    "price": 606.0,
    "depart": "2027-03-01",
@@ -15013,39 +15146,6 @@
     "status": "free",
     "label": "国内",
     "note": "回国，不需要签证"
-   },
-   "visited": true
-  },
-  {
-   "origin": "KUL",
-   "dest": "MNL",
-   "price": 610.0,
-   "depart": "2027-01-27",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 2489,
-   "airline": null,
-   "gate": "Trip.com",
-   "found_at": "2026-12-28T07:26:47",
-   "source": "aviasales-latest",
-   "id": "KUL-MNL|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 612.0,
-   "ratio": 0.998,
-   "per_km": 0.2451,
-   "dest_name": "Manila",
-   "dest_name_zh": "马尼拉",
-   "country": "PH",
-   "lat": 14.5995124,
-   "lon": 120.9842195,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 14 天（试行，限指定机场入境）"
    },
    "visited": true
   },
@@ -16106,6 +16206,41 @@
     "note": "回国，不需要签证"
    },
    "visited": true
+  },
+  {
+   "origin": "KUL",
+   "dest": "ALA",
+   "price": 884.0,
+   "depart": "2027-01-02",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 5131,
+   "airline": null,
+   "gate": "Kupi.com",
+   "found_at": "2026-12-29T14:51:35",
+   "source": "aviasales-latest",
+   "id": "KUL-ALA|OW|0",
+   "type": "fare",
+   "level": "great",
+   "reasons": [
+    "比近期常规价低 46%"
+   ],
+   "baseline": 1643.0,
+   "ratio": 0.538,
+   "per_km": 0.1723,
+   "dest_name": "Almaty",
+   "dest_name_zh": "阿拉木图",
+   "country": "KZ",
+   "lat": 43.2220146,
+   "lon": 76.8512485,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
+   },
+   "visited": false
   },
   {
    "origin": "KUL",
@@ -17499,41 +17634,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "ALA",
-   "price": 1056.0,
-   "depart": "2027-01-01",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 5131,
-   "airline": null,
-   "gate": "Aviakassa",
-   "found_at": "2026-12-28T17:27:34",
-   "source": "aviasales-latest",
-   "id": "KUL-ALA|OW|0",
-   "type": "fare",
-   "level": "great",
-   "reasons": [
-    "比近期常规价低 36%"
-   ],
-   "baseline": 1643.0,
-   "ratio": 0.643,
-   "per_km": 0.2058,
-   "dest_name": "Almaty",
-   "dest_name_zh": "阿拉木图",
-   "country": "KZ",
-   "lat": 43.2220146,
-   "lon": 76.8512485,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "RGN",
    "price": 1057.0,
    "depart": "2027-01-08",
@@ -18491,39 +18591,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "TAS",
-   "price": 1402.0,
-   "depart": "2026-12-30",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 5371,
-   "airline": null,
-   "gate": "Aviakassa",
-   "found_at": "2026-12-29T11:14:06",
-   "source": "aviasales-latest",
-   "id": "KUL-TAS|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 1478.0,
-   "ratio": 0.949,
-   "per_km": 0.261,
-   "dest_name": "Tashkent",
-   "dest_name_zh": "塔什干",
-   "country": "UZ",
-   "lat": 41.2994958,
-   "lon": 69.2400734,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "LHE",
    "price": 1413.0,
    "depart": "2027-02-21",
@@ -18552,6 +18619,39 @@
     "status": "visa",
     "label": "需签证",
     "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "TAS",
+   "price": 1420.0,
+   "depart": "2026-12-30",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 5371,
+   "airline": null,
+   "gate": "Aviakassa",
+   "found_at": "2026-12-29T14:08:33",
+   "source": "aviasales-latest",
+   "id": "KUL-TAS|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1478.0,
+   "ratio": 0.961,
+   "per_km": 0.2644,
+   "dest_name": "Tashkent",
+   "dest_name_zh": "塔什干",
+   "country": "UZ",
+   "lat": 41.2994958,
+   "lon": 69.2400734,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
    },
    "visited": false
   },
@@ -19879,39 +19979,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "PAR",
-   "price": 1891.0,
-   "depart": "2027-01-10",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 10439,
-   "airline": null,
-   "gate": "Oman Air",
-   "found_at": "2026-12-22T13:51:35",
-   "source": "aviasales-latest",
-   "id": "KUL-PAR|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 1642.0,
-   "ratio": 1.152,
-   "per_km": 0.1811,
-   "dest_name": "Paris",
-   "dest_name_zh": "巴黎",
-   "country": "FR",
-   "lat": 48.856614,
-   "lon": 2.3522219,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "WAW",
    "price": 1892.0,
    "depart": "2027-02-15",
@@ -19936,6 +20003,39 @@
    "country": "PL",
    "lat": 52.2296756,
    "lon": 21.0122287,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "PAR",
+   "price": 1894.0,
+   "depart": "2027-05-30",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 10439,
+   "airline": null,
+   "gate": "Flightnetwork",
+   "found_at": "2026-12-23T07:35:58",
+   "source": "aviasales-latest",
+   "id": "KUL-PAR|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1642.0,
+   "ratio": 1.153,
+   "per_km": 0.1814,
+   "dest_name": "Paris",
+   "dest_name_zh": "巴黎",
+   "country": "FR",
+   "lat": 48.856614,
+   "lon": 2.3522219,
    "visa": {
     "status": "visa",
     "label": "需签证",
@@ -20440,39 +20540,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "UFA",
-   "price": 2022.0,
-   "depart": "2026-12-30",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 2,
-   "distance": 7086,
-   "airline": null,
-   "gate": "Aviakassa",
-   "found_at": "2026-12-28T16:54:35",
-   "source": "aviasales-latest",
-   "id": "KUL-UFA|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 2420.0,
-   "ratio": 0.836,
-   "per_km": 0.2854,
-   "dest_name": "Ufa",
-   "dest_name_zh": "乌法",
-   "country": "RU",
-   "lat": 54.7387621,
-   "lon": 55.9720554,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天（据报道延至 2027 年底）"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "KMJ",
    "price": 2048.0,
    "depart": "2027-04-30",
@@ -20770,39 +20837,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "KZN",
-   "price": 2117.0,
-   "depart": "2027-02-17",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 7498,
-   "airline": null,
-   "gate": "Авиасейлс",
-   "found_at": "2026-12-29T02:18:51",
-   "source": "aviasales-latest",
-   "id": "KUL-KZN|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 2212.0,
-   "ratio": 0.957,
-   "per_km": 0.2823,
-   "dest_name": "Kazan",
-   "dest_name_zh": "喀山",
-   "country": "RU",
-   "lat": 55.7878944,
-   "lon": 49.1233294,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天（据报道延至 2027 年底）"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "SKG",
    "price": 2120.0,
    "depart": "2027-04-14",
@@ -20864,6 +20898,39 @@
     "status": "free",
     "label": "免签",
     "note": "免签 30 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "KZN",
+   "price": 2144.0,
+   "depart": "2027-02-11",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 7498,
+   "airline": null,
+   "gate": "Emirates",
+   "found_at": "2026-12-29T12:57:15",
+   "source": "aviasales-latest",
+   "id": "KUL-KZN|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 2212.0,
+   "ratio": 0.969,
+   "per_km": 0.2859,
+   "dest_name": "Kazan",
+   "dest_name_zh": "喀山",
+   "country": "RU",
+   "lat": 55.7878944,
+   "lon": 49.1233294,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天（据报道延至 2027 年底）"
    },
    "visited": false
   },
@@ -21194,6 +21261,39 @@
     "status": "visa",
     "label": "需签证",
     "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "UFA",
+   "price": 2200.0,
+   "depart": "2027-01-28",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 7086,
+   "airline": null,
+   "gate": "OneTwoTrip",
+   "found_at": "2026-12-29T09:25:39",
+   "source": "aviasales-latest",
+   "id": "KUL-UFA|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 2420.0,
+   "ratio": 0.909,
+   "per_km": 0.3105,
+   "dest_name": "Ufa",
+   "dest_name_zh": "乌法",
+   "country": "RU",
+   "lat": 54.7387621,
+   "lon": 55.9720554,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天（据报道延至 2027 年底）"
    },
    "visited": false
   },
@@ -22420,6 +22520,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "RBA",
+   "price": 2570.0,
+   "depart": "2027-02-15",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 3,
+   "distance": 11520,
+   "airline": null,
+   "gate": "Kupi.com",
+   "found_at": "2026-12-29T14:11:20",
+   "source": "aviasales-latest",
+   "id": "KUL-RBA|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 2184.0,
+   "ratio": 1.177,
+   "per_km": 0.2231,
+   "dest_name": "Rabat",
+   "dest_name_zh": "拉巴特",
+   "country": "MA",
+   "lat": 33.9715904,
+   "lon": -6.8498129,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 90 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "STO",
    "price": 2574.0,
    "depart": "2027-03-20",
@@ -22945,39 +23078,6 @@
     "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "MKZ",
-   "price": 2802.0,
-   "depart": "2026-12-29",
-   "return": null,
-   "one_way": true,
-   "trip_class": 0,
-   "transfers": 2,
-   "distance": 79,
-   "airline": null,
-   "gate": "Kupi.com",
-   "found_at": "2026-12-27T09:26:31",
-   "source": "aviasales-latest",
-   "id": "KUL-MKZ|OW|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 908.0,
-   "ratio": 3.086,
-   "per_km": 35.4684,
-   "dest_name": "Malacca",
-   "dest_name_zh": "马六甲",
-   "country": "MY",
-   "lat": 2.189594,
-   "lon": 102.2500868,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天"
-   },
-   "visited": true
   },
   {
    "origin": "KUL",
@@ -25093,6 +25193,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "SLC",
+   "price": 4359.0,
+   "depart": "2027-04-27",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 3,
+   "distance": 14090,
+   "airline": null,
+   "gate": "Aviakassa",
+   "found_at": "2026-12-29T14:41:44",
+   "source": "aviasales-latest",
+   "id": "KUL-SLC|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": null,
+   "ratio": null,
+   "per_km": 0.3094,
+   "dest_name": "Salt Lake City",
+   "dest_name_zh": "盐湖城",
+   "country": "US",
+   "lat": 40.7607793,
+   "lon": -111.8910474,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "PHX",
    "price": 4394.0,
    "depart": "2027-05-04",
@@ -25852,6 +25985,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "YXE",
+   "price": 6187.0,
+   "depart": "2026-12-30",
+   "return": null,
+   "one_way": true,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 13350,
+   "airline": null,
+   "gate": "Gotogate",
+   "found_at": "2026-12-29T15:16:09",
+   "source": "aviasales-latest",
+   "id": "KUL-YXE|OW|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": null,
+   "ratio": null,
+   "per_km": 0.4634,
+   "dest_name": "Saskatoon",
+   "dest_name_zh": "萨斯卡通",
+   "country": "CA",
+   "lat": 52.1332144,
+   "lon": -106.6700458,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "MEC",
    "price": 6298.0,
    "depart": "2027-02-01",
@@ -26446,6 +26612,204 @@
   }
  ],
  "trend": {
+  "KUL-ALA|OW|0": [
+   [
+    "2026-11-11",
+    1638.0
+   ],
+   [
+    "2026-11-12",
+    1634.0
+   ],
+   [
+    "2026-11-13",
+    1742.0
+   ],
+   [
+    "2026-11-14",
+    1742.0
+   ],
+   [
+    "2026-11-15",
+    1760.0
+   ],
+   [
+    "2026-11-16",
+    1790.0
+   ],
+   [
+    "2026-11-17",
+    1792.0
+   ],
+   [
+    "2026-11-18",
+    1731.0
+   ],
+   [
+    "2026-11-19",
+    1398.0
+   ],
+   [
+    "2026-11-20",
+    1392.0
+   ],
+   [
+    "2026-11-21",
+    1392.0
+   ],
+   [
+    "2026-11-22",
+    1730.0
+   ],
+   [
+    "2026-11-23",
+    1731.0
+   ],
+   [
+    "2026-11-24",
+    1743.0
+   ],
+   [
+    "2026-11-25",
+    1748.0
+   ],
+   [
+    "2026-11-26",
+    1560.0
+   ],
+   [
+    "2026-11-27",
+    1559.0
+   ],
+   [
+    "2026-11-28",
+    1648.0
+   ],
+   [
+    "2026-11-29",
+    1590.0
+   ],
+   [
+    "2026-11-30",
+    1601.0
+   ],
+   [
+    "2026-12-01",
+    1703.0
+   ],
+   [
+    "2026-12-02",
+    1720.0
+   ],
+   [
+    "2026-12-03",
+    1712.0
+   ],
+   [
+    "2026-12-04",
+    1713.0
+   ],
+   [
+    "2026-12-05",
+    1743.0
+   ],
+   [
+    "2026-12-06",
+    1734.0
+   ],
+   [
+    "2026-12-07",
+    1734.0
+   ],
+   [
+    "2026-12-08",
+    1738.0
+   ],
+   [
+    "2026-12-09",
+    1568.0
+   ],
+   [
+    "2026-12-10",
+    1624.0
+   ],
+   [
+    "2026-12-11",
+    1681.0
+   ],
+   [
+    "2026-12-12",
+    1715.0
+   ],
+   [
+    "2026-12-13",
+    1701.0
+   ],
+   [
+    "2026-12-14",
+    1491.0
+   ],
+   [
+    "2026-12-15",
+    1523.0
+   ],
+   [
+    "2026-12-16",
+    1699.0
+   ],
+   [
+    "2026-12-17",
+    1660.0
+   ],
+   [
+    "2026-12-18",
+    1448.0
+   ],
+   [
+    "2026-12-19",
+    1449.0
+   ],
+   [
+    "2026-12-20",
+    1541.0
+   ],
+   [
+    "2026-12-21",
+    1498.0
+   ],
+   [
+    "2026-12-22",
+    1397.0
+   ],
+   [
+    "2026-12-23",
+    1358.0
+   ],
+   [
+    "2026-12-24",
+    1364.0
+   ],
+   [
+    "2026-12-25",
+    1026.0
+   ],
+   [
+    "2026-12-26",
+    1026.0
+   ],
+   [
+    "2026-12-27",
+    1239.0
+   ],
+   [
+    "2026-12-28",
+    1218.0
+   ],
+   [
+    "2026-12-29",
+    884.0
+   ]
+  ],
   "KUL-ZUH|OW|0": [
    [
     "2026-12-01",
@@ -26664,204 +27028,6 @@
    [
     "2026-12-29",
     756.0
-   ]
-  ],
-  "KUL-ALA|OW|0": [
-   [
-    "2026-11-11",
-    1638.0
-   ],
-   [
-    "2026-11-12",
-    1634.0
-   ],
-   [
-    "2026-11-13",
-    1742.0
-   ],
-   [
-    "2026-11-14",
-    1742.0
-   ],
-   [
-    "2026-11-15",
-    1760.0
-   ],
-   [
-    "2026-11-16",
-    1790.0
-   ],
-   [
-    "2026-11-17",
-    1792.0
-   ],
-   [
-    "2026-11-18",
-    1731.0
-   ],
-   [
-    "2026-11-19",
-    1398.0
-   ],
-   [
-    "2026-11-20",
-    1392.0
-   ],
-   [
-    "2026-11-21",
-    1392.0
-   ],
-   [
-    "2026-11-22",
-    1730.0
-   ],
-   [
-    "2026-11-23",
-    1731.0
-   ],
-   [
-    "2026-11-24",
-    1743.0
-   ],
-   [
-    "2026-11-25",
-    1748.0
-   ],
-   [
-    "2026-11-26",
-    1560.0
-   ],
-   [
-    "2026-11-27",
-    1559.0
-   ],
-   [
-    "2026-11-28",
-    1648.0
-   ],
-   [
-    "2026-11-29",
-    1590.0
-   ],
-   [
-    "2026-11-30",
-    1601.0
-   ],
-   [
-    "2026-12-01",
-    1703.0
-   ],
-   [
-    "2026-12-02",
-    1720.0
-   ],
-   [
-    "2026-12-03",
-    1712.0
-   ],
-   [
-    "2026-12-04",
-    1713.0
-   ],
-   [
-    "2026-12-05",
-    1743.0
-   ],
-   [
-    "2026-12-06",
-    1734.0
-   ],
-   [
-    "2026-12-07",
-    1734.0
-   ],
-   [
-    "2026-12-08",
-    1738.0
-   ],
-   [
-    "2026-12-09",
-    1568.0
-   ],
-   [
-    "2026-12-10",
-    1624.0
-   ],
-   [
-    "2026-12-11",
-    1681.0
-   ],
-   [
-    "2026-12-12",
-    1715.0
-   ],
-   [
-    "2026-12-13",
-    1701.0
-   ],
-   [
-    "2026-12-14",
-    1491.0
-   ],
-   [
-    "2026-12-15",
-    1523.0
-   ],
-   [
-    "2026-12-16",
-    1699.0
-   ],
-   [
-    "2026-12-17",
-    1660.0
-   ],
-   [
-    "2026-12-18",
-    1448.0
-   ],
-   [
-    "2026-12-19",
-    1449.0
-   ],
-   [
-    "2026-12-20",
-    1541.0
-   ],
-   [
-    "2026-12-21",
-    1498.0
-   ],
-   [
-    "2026-12-22",
-    1397.0
-   ],
-   [
-    "2026-12-23",
-    1358.0
-   ],
-   [
-    "2026-12-24",
-    1364.0
-   ],
-   [
-    "2026-12-25",
-    1026.0
-   ],
-   [
-    "2026-12-26",
-    1026.0
-   ],
-   [
-    "2026-12-27",
-    1239.0
-   ],
-   [
-    "2026-12-28",
-    1218.0
-   ],
-   [
-    "2026-12-29",
-    997.0
    ]
   ],
   "KUL-DPS|RT|0": [
