@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-29T15:10:29.960426+08:00",
+ "updated_at": "2026-12-29T15:24:55.447646+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
   "fares_scanned": 1063,
-  "routes": 719,
+  "routes": 720,
   "bug": 1,
   "great": 6,
   "target": 1
@@ -30,8 +30,8 @@
   },
   {
    "name": "Google 新闻 · KL 错误票价",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 1
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
