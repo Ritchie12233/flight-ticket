@@ -11522,7 +11522,7 @@
    "2026-12-26": 349.0,
    "2026-12-27": 351.0,
    "2026-12-28": 364.0,
-   "2026-12-29": 364.0
+   "2026-12-29": 356.0
   },
   "KUL-SGN|OW|0": {
    "2026-11-11": 441.0,
@@ -18964,7 +18964,7 @@
    "2026-12-26": 2342.0,
    "2026-12-27": 2355.0,
    "2026-12-28": 2413.0,
-   "2026-12-29": 2418.0
+   "2026-12-29": 2413.0
   },
   "KUL-BBI|OW|0": {
    "2026-11-11": 1806.0,
@@ -20527,7 +20527,8 @@
    "2026-12-24": 2194.0,
    "2026-12-25": 2188.0,
    "2026-12-26": 2253.0,
-   "2026-12-27": 2265.0
+   "2026-12-27": 2265.0,
+   "2026-12-29": 2504.0
   },
   "KUL-BRU|OW|0": {
    "2026-11-11": 1995.0,
@@ -23662,7 +23663,7 @@
    "2026-12-26": 2416.0,
    "2026-12-27": 2589.0,
    "2026-12-28": 2400.0,
-   "2026-12-29": 2392.0
+   "2026-12-29": 2299.0
   },
   "KUL-SCO|OW|0": {
    "2026-11-11": 2440.0,
@@ -43394,7 +43395,7 @@
    "2026-12-29": 6900.0
   },
   "KUL-MSP|OW|0": {
-   "2026-12-29": 5592.0
+   "2026-12-29": 5591.0
   }
  },
  "alerted": {
@@ -43428,6 +43429,17 @@
   }
  },
  "news": [
+  {
+   "id": "rss:76a6340191f03532",
+   "type": "news",
+   "level": "news",
+   "title": "😎 ✌️ Good deal from Luxembourg! High Season Etihad Airways flights to South East Asia from €516",
+   "summary": "A fantastic opportunity to explore the wonders of without breaking the bank! Take advantage of this Etihad Airways sale, with affordable flights starting at just €516 return. Whether you're planning to visit Indonesia, Malaysia, or Thailand these affordable fares make your next Asian adventure even more tempting.",
+   "link": "https://www.fly4free.com/flight-deals/europe/etihad-airways-flights-from-luxembourg-to-south-east-asia-e516/",
+   "source": "Fly4free 全球特价",
+   "published": "2026-12-29T07:00:05+00:00",
+   "is_error_fare": false
+  },
   {
    "id": "rss:51d76ae79a846f11",
    "type": "news",
