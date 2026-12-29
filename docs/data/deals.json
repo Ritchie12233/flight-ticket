@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-29T12:29:49.744602+08:00",
+ "updated_at": "2026-12-29T12:44:14.547230+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1052,
+  "fares_scanned": 1053,
   "routes": 713,
   "bug": 2,
   "great": 7,
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1052
+   "count": 1053
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -79,12 +79,7 @@
     "label": "免签",
     "note": "免签 30 天（据报道延至 2027 年底）"
    },
-   "visited": false,
-   "back": {
-    "price": 2239.0,
-    "depart": "2027-09-11"
-   },
-   "rt_ref": 5164.0
+   "visited": false
   },
   {
    "origin": "KUL",
@@ -120,12 +115,7 @@
     "label": "免签",
     "note": "免签 30 天（据报道延至 2027 年底）"
    },
-   "visited": false,
-   "back": {
-    "price": 2466.0,
-    "depart": "2027-04-02"
-   },
-   "rt_ref": 6046.0
+   "visited": false
   },
   {
    "origin": "KUL",
@@ -5033,40 +5023,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "LGK",
-   "price": 335.0,
-   "depart": "2027-02-16",
-   "return": "2027-02-20",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 0,
-   "distance": 417,
-   "airline": "Malaysia Airlines (MH)",
-   "flight_number": 5360,
-   "found_at": null,
-   "source": "aviasales-cheap",
-   "gate": "Trip.com",
-   "id": "KUL-LGK|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 314.0,
-   "ratio": 1.069,
-   "per_km": 0.4018,
-   "dest_name": "Langkawi",
-   "dest_name_zh": "兰卡威",
-   "country": "MY",
-   "lat": 6.342174,
-   "lon": 99.7314,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天"
-   },
-   "visited": true
-  },
-  {
-   "origin": "KUL",
    "dest": "JHB",
    "price": 341.0,
    "depart": "2027-12-04",
@@ -5091,6 +5047,39 @@
    "country": "MY",
    "lat": 1.492659,
    "lon": 103.7413591,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
+   },
+   "visited": true
+  },
+  {
+   "origin": "KUL",
+   "dest": "LGK",
+   "price": 343.0,
+   "depart": "2027-10-03",
+   "return": "2027-10-08",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 410,
+   "airline": "Firefly (FY)",
+   "gate": "Trip.com",
+   "found_at": "2026-12-23T08:47:39",
+   "source": "aviasales-latest",
+   "id": "KUL-LGK|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 314.0,
+   "ratio": 1.094,
+   "per_km": 0.4183,
+   "dest_name": "Langkawi",
+   "dest_name_zh": "兰卡威",
+   "country": "MY",
+   "lat": 6.342174,
+   "lon": 99.7314,
    "visa": {
     "status": "free",
     "label": "免签",
@@ -8346,24 +8335,25 @@
   {
    "origin": "KUL",
    "dest": "DTB",
-   "price": 2455.0,
+   "price": 2449.0,
    "depart": "2027-06-10",
    "return": "2027-06-13",
    "one_way": false,
    "trip_class": 0,
    "transfers": 1,
-   "distance": 307,
-   "airline": null,
+   "distance": 319,
+   "airline": "Indonesia AirAsia (QZ)",
+   "flight_number": 211,
+   "found_at": null,
+   "source": "aviasales-cheap",
    "gate": "Trip.com",
-   "found_at": "2026-12-29T04:12:12",
-   "source": "aviasales-latest",
    "id": "KUL-DTB|RT|0",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": null,
    "ratio": null,
-   "per_km": 3.9984,
+   "per_km": 3.8393,
    "dest_name": "Siborong-Borong",
    "dest_name_zh": "Siborong-Borong",
    "country": "ID",
@@ -11384,40 +11374,6 @@
   },
   {
    "origin": "KUL",
-   "dest": "BAH",
-   "price": 5631.0,
-   "depart": "2026-12-29",
-   "return": "2027-01-02",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 6013,
-   "airline": "Batik Air Malaysia (OD)",
-   "flight_number": 540,
-   "found_at": null,
-   "source": "aviasales-cheap",
-   "gate": "Trip.com",
-   "id": "KUL-BAH|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 5076.0,
-   "ratio": 1.109,
-   "per_km": 0.4682,
-   "dest_name": "Manama",
-   "dest_name_zh": "巴林",
-   "country": "BH",
-   "lat": 26.2235305,
-   "lon": 50.5875935,
-   "visa": {
-    "status": "easy",
-    "label": "落地签/电子签",
-    "note": "落地签 / 电子签"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
    "dest": "NYC",
    "price": 5651.0,
    "depart": "2027-02-07",
@@ -12148,6 +12104,40 @@
    "country": "TZ",
    "lat": -6.165193,
    "lon": 39.1989144,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签 / 电子签"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "BAH",
+   "price": 6494.0,
+   "depart": "2026-12-29",
+   "return": "2027-01-02",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 6013,
+   "airline": "Gulf Air (GF)",
+   "flight_number": 166,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "gate": "Trip.com",
+   "id": "KUL-BAH|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 5076.0,
+   "ratio": 1.279,
+   "per_km": 0.54,
+   "dest_name": "Manama",
+   "dest_name_zh": "巴林",
+   "country": "BH",
+   "lat": 26.2235305,
+   "lon": 50.5875935,
    "visa": {
     "status": "easy",
     "label": "落地签/电子签",
@@ -14418,12 +14408,7 @@
     "label": "免签",
     "note": "免签 30 天（据报道延至 2027 年底）"
    },
-   "visited": false,
-   "back": {
-    "price": 2239.0,
-    "depart": "2027-09-11"
-   },
-   "rt_ref": 5164.0
+   "visited": false
   },
   {
    "origin": "KUL",
@@ -15682,12 +15667,7 @@
     "label": "免签",
     "note": "免签 30 天（据报道延至 2027 年底）"
    },
-   "visited": false,
-   "back": {
-    "price": 2466.0,
-    "depart": "2027-04-02"
-   },
-   "rt_ref": 6046.0
+   "visited": false
   },
   {
    "origin": "KUL",
