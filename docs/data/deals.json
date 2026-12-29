@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T20:32:34.165343+08:00",
+ "updated_at": "2026-12-29T20:47:17.220878+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -31,7 +31,7 @@
   {
    "name": "Google 新闻 · KL 错误票价",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
@@ -7581,6 +7581,40 @@
   },
   {
    "origin": "KUL",
+   "dest": "UTP",
+   "price": 1912.0,
+   "depart": "2027-03-14",
+   "return": "2027-03-21",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 1,
+   "distance": 1092,
+   "airline": "AirAsia (AK)",
+   "flight_number": 818,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "gate": "Trip.com",
+   "id": "KUL-UTP|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 2437.0,
+   "ratio": 0.785,
+   "per_km": 0.8758,
+   "dest_name": "Pattaya",
+   "dest_name_zh": "乌塔保",
+   "country": "TH",
+   "lat": 12.9235557,
+   "lon": 100.8824551,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 60 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "LPQ",
    "price": 1922.0,
    "depart": "2027-06-20",
@@ -8190,40 +8224,6 @@
     "note": "回国，不需要签证"
    },
    "visited": true
-  },
-  {
-   "origin": "KUL",
-   "dest": "UTP",
-   "price": 2240.0,
-   "depart": "2027-01-23",
-   "return": "2027-01-29",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 1,
-   "distance": 1092,
-   "airline": "AirAsia (AK)",
-   "flight_number": 818,
-   "found_at": null,
-   "source": "aviasales-cheap",
-   "gate": "Trip.com",
-   "id": "KUL-UTP|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 2437.0,
-   "ratio": 0.919,
-   "per_km": 1.026,
-   "dest_name": "Pattaya",
-   "dest_name_zh": "乌塔保",
-   "country": "TH",
-   "lat": 12.9235557,
-   "lon": 100.8824551,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 60 天"
-   },
-   "visited": false
   },
   {
    "origin": "KUL",
