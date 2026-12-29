@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T14:41:47.640143+08:00",
+ "updated_at": "2026-12-29T14:56:08.263880+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -31,7 +31,7 @@
   {
    "name": "Google 新闻 · KL 错误票价",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
@@ -5915,24 +5915,25 @@
   {
    "origin": "KUL",
    "dest": "NHA",
-   "price": 1048.0,
-   "depart": "2027-01-18",
-   "return": "2027-01-21",
+   "price": 1057.0,
+   "depart": "2027-01-07",
+   "return": "2027-01-14",
    "one_way": false,
    "trip_class": 0,
    "transfers": 0,
-   "distance": 1320,
-   "airline": null,
-   "gate": "Trip.com",
-   "found_at": "2026-12-26T15:30:43",
-   "source": "aviasales-latest",
+   "distance": 1307,
+   "airline": "AirAsia (AK)",
+   "flight_number": 204,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "gate": "Kiwi.com",
    "id": "KUL-NHA|RT|0",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 1039.0,
-   "ratio": 1.009,
-   "per_km": 0.397,
+   "ratio": 1.017,
+   "per_km": 0.4045,
    "dest_name": "Nha Trang",
    "dest_name_zh": "芽庄",
    "country": "VN",
