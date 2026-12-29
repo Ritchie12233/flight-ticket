@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-29T20:03:40.865457+08:00",
+ "updated_at": "2026-12-29T20:18:09.427437+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1053,
-  "routes": 714,
+  "fares_scanned": 1054,
+  "routes": 715,
   "bug": 0,
   "great": 6,
   "target": 2
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1053
+   "count": 1054
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -7207,6 +7207,40 @@
   },
   {
    "origin": "KUL",
+   "dest": "MAA",
+   "price": 1687.0,
+   "depart": "2027-02-20",
+   "return": "2027-03-03",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 2601,
+   "airline": "Scoot (TR)",
+   "flight_number": 497,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "gate": "City.Travel",
+   "id": "KUL-MAA|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1751.0,
+   "ratio": 0.963,
+   "per_km": 0.3243,
+   "dest_name": "Chennai",
+   "dest_name_zh": "金奈",
+   "country": "IN",
+   "lat": 13.0826802,
+   "lon": 80.2707184,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "SHE",
    "price": 1690.0,
    "depart": "2027-03-01",
@@ -7406,40 +7440,6 @@
     "status": "easy",
     "label": "通行证",
     "note": "凭港澳通行证及有效签注入境"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "MAA",
-   "price": 1754.0,
-   "depart": "2027-03-02",
-   "return": "2027-03-20",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 0,
-   "distance": 2601,
-   "airline": "AirAsia (AK)",
-   "flight_number": 11,
-   "found_at": null,
-   "source": "aviasales-cheap",
-   "gate": "City.Travel",
-   "id": "KUL-MAA|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 1751.0,
-   "ratio": 1.002,
-   "per_km": 0.3372,
-   "dest_name": "Chennai",
-   "dest_name_zh": "金奈",
-   "country": "IN",
-   "lat": 13.0826802,
-   "lon": 80.2707184,
-   "visa": {
-    "status": "visa",
-    "label": "需签证",
-    "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
   },
@@ -10499,6 +10499,39 @@
     "status": "free",
     "label": "免签",
     "note": "免签 90 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "BER",
+   "price": 4392.0,
+   "depart": "2027-02-01",
+   "return": "2027-02-22",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": null,
+   "distance": 9614,
+   "airline": "AirAsia X (D7)",
+   "flight_number": 604,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "id": "KUL-BER|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 5813.0,
+   "ratio": 0.756,
+   "per_km": 0.2284,
+   "dest_name": "Berlin",
+   "dest_name_zh": "勃兰登堡国际机场",
+   "country": "DE",
+   "lat": 52.5234051,
+   "lon": 13.4113999,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
   },
