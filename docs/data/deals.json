@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-29T15:39:37.212489+08:00",
+ "updated_at": "2026-12-29T15:54:06.181523+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1056,
-  "routes": 716,
+  "fares_scanned": 1057,
+  "routes": 717,
   "bug": 1,
   "great": 6,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1056
+   "count": 1057
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -31,7 +31,7 @@
   {
    "name": "Google 新闻 · KL 错误票价",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
@@ -7456,7 +7456,7 @@
    "flight_number": 348,
    "found_at": null,
    "source": "aviasales-cheap",
-   "gate": "Kiwi.com",
+   "gate": "City.Travel",
    "id": "KUL-BPN|RT|0",
    "type": "fare",
    "level": "normal",
@@ -12771,6 +12771,39 @@
    "country": "PG",
    "lat": -9.4438004,
    "lon": 147.1802671,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "HOU",
+   "price": 9201.0,
+   "depart": "2027-01-08",
+   "return": "2027-01-25",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 3,
+   "distance": 15948,
+   "airline": null,
+   "gate": "Kiwi.com",
+   "found_at": "2026-12-29T07:53:04",
+   "source": "aviasales-latest",
+   "id": "KUL-HOU|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 8853.0,
+   "ratio": 1.039,
+   "per_km": 0.2885,
+   "dest_name": "Houston",
+   "dest_name_zh": "休斯敦",
+   "country": "US",
+   "lat": 29.762778,
+   "lon": -95.383056,
    "visa": {
     "status": "visa",
     "label": "需签证",
