@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-29T16:08:31.057862+08:00",
+ "updated_at": "2026-12-29T16:22:53.930498+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1058,
-  "routes": 717,
+  "fares_scanned": 1059,
+  "routes": 718,
   "bug": 1,
   "great": 6,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1058
+   "count": 1059
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -31,7 +31,7 @@
   {
    "name": "Google 新闻 · KL 错误票价",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
@@ -531,6 +531,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "DAC",
+   "price": 6380.0,
+   "depart": "2027-01-20",
+   "return": "2027-03-02",
+   "one_way": false,
+   "trip_class": 1,
+   "transfers": 1,
+   "distance": 2642,
+   "airline": null,
+   "gate": "Gotogate",
+   "found_at": "2026-12-29T07:41:56Z",
+   "source": "aviasales-latest",
+   "id": "KUL-DAC|RT|1",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 5483.0,
+   "ratio": 1.164,
+   "per_km": 1.2074,
+   "dest_name": "Dhaka",
+   "dest_name_zh": "达卡",
+   "country": "BD",
+   "lat": 23.810332,
+   "lon": 90.4125181,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "KBV",
    "price": 6601.0,
    "depart": "2027-02-15",
@@ -831,7 +864,7 @@
   {
    "origin": "KUL",
    "dest": "MIL",
-   "price": 9232.0,
+   "price": 9233.0,
    "depart": "2027-01-28",
    "return": "2027-02-10",
    "one_way": false,
@@ -840,7 +873,7 @@
    "distance": 10022,
    "airline": null,
    "gate": "Ubfly",
-   "found_at": "2026-12-29T03:08:32Z",
+   "found_at": "2026-12-29T07:58:44Z",
    "source": "aviasales-latest",
    "id": "KUL-MIL|RT|1",
    "type": "fare",
