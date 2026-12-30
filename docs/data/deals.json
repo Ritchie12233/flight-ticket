@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-30T10:30:04.252535+08:00",
+ "updated_at": "2026-12-30T10:44:30.836049+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1053,
-  "routes": 711,
+  "fares_scanned": 1054,
+  "routes": 712,
   "bug": 0,
   "great": 6,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1053
+   "count": 1054
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -756,7 +756,7 @@
   {
    "origin": "KUL",
    "dest": "MIL",
-   "price": 9268.0,
+   "price": 9254.0,
    "depart": "2027-01-28",
    "return": "2027-02-10",
    "one_way": false,
@@ -765,15 +765,15 @@
    "distance": 10022,
    "airline": null,
    "gate": "Wingie",
-   "found_at": "2026-12-29T17:37:12Z",
+   "found_at": "2026-12-30T01:36:34Z",
    "source": "aviasales-latest",
    "id": "KUL-MIL|RT|1",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 9158.0,
-   "ratio": 1.012,
-   "per_km": 0.4624,
+   "ratio": 1.01,
+   "per_km": 0.4617,
    "dest_name": "Milan",
    "dest_name_zh": "米兰",
    "country": "IT",
@@ -911,6 +911,39 @@
    "country": "JP",
    "lat": 43.0620958,
    "lon": 141.3543763,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "ROM",
+   "price": 13213.0,
+   "depart": "2027-10-07",
+   "return": "2027-10-21",
+   "one_way": false,
+   "trip_class": 1,
+   "transfers": 1,
+   "distance": 9759,
+   "airline": null,
+   "gate": "Mytrip.com",
+   "found_at": "2026-12-30T02:25:03Z",
+   "source": "aviasales-latest",
+   "id": "KUL-ROM|RT|1",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 14364.0,
+   "ratio": 0.92,
+   "per_km": 0.677,
+   "dest_name": "Rome",
+   "dest_name_zh": "罗马",
+   "country": "IT",
+   "lat": 41.8905198,
+   "lon": 12.4942486,
    "visa": {
     "status": "visa",
     "label": "需签证",
