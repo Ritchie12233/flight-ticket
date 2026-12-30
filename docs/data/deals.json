@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-31T01:40:32.334757+08:00",
+ "updated_at": "2026-12-31T01:54:59.623434+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1040,
+  "fares_scanned": 1039,
   "routes": 717,
   "bug": 0,
   "great": 8,
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1040
+   "count": 1039
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -2547,7 +2547,7 @@
     "flight_number": 171,
     "found_at": null,
     "source": "aviasales-cheap",
-    "gate": "Flightnetwork",
+    "gate": "Gotogate",
     "id": "KUL-DPS|RT|0",
     "type": "fare",
     "level": "normal",
@@ -5809,7 +5809,7 @@
    "flight_number": 171,
    "found_at": null,
    "source": "aviasales-cheap",
-   "gate": "Flightnetwork",
+   "gate": "Gotogate",
    "id": "KUL-DPS|RT|0",
    "type": "fare",
    "level": "normal",
@@ -7945,13 +7945,12 @@
    "return": "2027-01-18",
    "one_way": false,
    "trip_class": 0,
-   "transfers": 1,
+   "transfers": null,
    "distance": 2887,
    "airline": "Sichuan Airlines (3U)",
    "flight_number": 3996,
    "found_at": null,
    "source": "aviasales-cheap",
-   "gate": "Mytrip.com",
    "id": "KUL-KOW|RT|0",
    "type": "fare",
    "level": "normal",
