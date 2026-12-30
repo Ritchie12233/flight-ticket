@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-31T06:43:52.712368+08:00",
+ "updated_at": "2026-12-31T06:58:14.300785+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1051,
-  "routes": 723,
+  "fares_scanned": 1052,
+  "routes": 724,
   "bug": 0,
   "great": 8,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1051
+   "count": 1052
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -3396,25 +3396,24 @@
    "current": {
     "origin": "KUL",
     "dest": "IST",
-    "price": 2939.0,
-    "depart": "2027-05-26",
-    "return": "2027-05-30",
+    "price": 2804.0,
+    "depart": "2027-03-29",
+    "return": "2027-04-11",
     "one_way": false,
     "trip_class": 0,
     "transfers": 0,
-    "distance": 8333,
-    "airline": "AirAsia X (D7)",
-    "flight_number": 604,
-    "found_at": null,
-    "source": "aviasales-cheap",
-    "gate": "Tickets",
+    "distance": 8334,
+    "airline": null,
+    "gate": "Vayama",
+    "found_at": "2026-12-30T22:47:38",
+    "source": "aviasales-latest",
     "id": "KUL-IST|RT|0",
     "type": "fare",
     "level": "normal",
     "reasons": [],
     "baseline": 2905.0,
-    "ratio": 1.012,
-    "per_km": 0.1764,
+    "ratio": 0.965,
+    "per_km": 0.1682,
     "dest_name": "Istanbul",
     "dest_name_zh": "伊斯坦布尔",
     "country": "TR",
@@ -3664,7 +3663,7 @@
     ],
     [
      "2026-12-31",
-     2939.0
+     2804.0
     ]
    ]
   },
@@ -8755,6 +8754,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "IST",
+   "price": 2804.0,
+   "depart": "2027-03-29",
+   "return": "2027-04-11",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 8334,
+   "airline": null,
+   "gate": "Vayama",
+   "found_at": "2026-12-30T22:47:38",
+   "source": "aviasales-latest",
+   "id": "KUL-IST|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 2905.0,
+   "ratio": 0.965,
+   "per_km": 0.1682,
+   "dest_name": "Istanbul",
+   "dest_name_zh": "伊斯坦布尔",
+   "country": "TR",
+   "lat": 41.0082376,
+   "lon": 28.9783589,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签（180 天内累计 90 天，2026-01 起）"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "OKA",
    "price": 2861.0,
    "depart": "2027-04-23",
@@ -8888,40 +8920,6 @@
     "note": "免签 14 天（试行，限指定机场入境）"
    },
    "visited": true
-  },
-  {
-   "origin": "KUL",
-   "dest": "IST",
-   "price": 2939.0,
-   "depart": "2027-05-26",
-   "return": "2027-05-30",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 0,
-   "distance": 8333,
-   "airline": "AirAsia X (D7)",
-   "flight_number": 604,
-   "found_at": null,
-   "source": "aviasales-cheap",
-   "gate": "Tickets",
-   "id": "KUL-IST|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 2905.0,
-   "ratio": 1.012,
-   "per_km": 0.1764,
-   "dest_name": "Istanbul",
-   "dest_name_zh": "伊斯坦布尔",
-   "country": "TR",
-   "lat": 41.0082376,
-   "lon": 28.9783589,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签（180 天内累计 90 天，2026-01 起）"
-   },
-   "visited": false
   },
   {
    "origin": "KUL",
@@ -10449,6 +10447,39 @@
     "status": "easy",
     "label": "落地签/电子签",
     "note": "落地签 / 电子签"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "BUD",
+   "price": 4226.0,
+   "depart": "2027-02-05",
+   "return": "2027-02-09",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 2,
+   "distance": 9215,
+   "airline": null,
+   "gate": "Vayama",
+   "found_at": "2026-12-30T22:37:17",
+   "source": "aviasales-latest",
+   "id": "KUL-BUD|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 4273.0,
+   "ratio": 0.989,
+   "per_km": 0.2293,
+   "dest_name": "Budapest",
+   "dest_name_zh": "布达佩斯",
+   "country": "HU",
+   "lat": 47.4984056,
+   "lon": 19.0407578,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
    },
    "visited": false
   },
