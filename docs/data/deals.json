@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-31T03:07:15.204166+08:00",
+ "updated_at": "2026-12-31T03:21:38.321442+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1044,
+  "fares_scanned": 1045,
   "routes": 718,
   "bug": 0,
   "great": 9,
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1044
+   "count": 1045
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -9713,12 +9713,13 @@
    "return": "2027-01-13",
    "one_way": false,
    "trip_class": 0,
-   "transfers": null,
+   "transfers": 1,
    "distance": 4819,
    "airline": "Cathay Pacific (CX)",
    "flight_number": 5717,
    "found_at": null,
    "source": "aviasales-cheap",
+   "gate": "Kiwi.com",
    "id": "KUL-TAK|RT|0",
    "type": "fare",
    "level": "normal",
@@ -13075,13 +13076,13 @@
    "return": "2027-01-05",
    "one_way": false,
    "trip_class": 0,
-   "transfers": 2,
+   "transfers": 3,
    "distance": 12971,
    "airline": "Qatar Airways (QR)",
    "flight_number": 4992,
    "found_at": null,
    "source": "aviasales-cheap",
-   "gate": "Gotogate",
+   "gate": "Flightnetwork",
    "id": "KUL-BJL|RT|0",
    "type": "fare",
    "level": "normal",
