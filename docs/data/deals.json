@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-31T15:37:30.267548+08:00",
+ "updated_at": "2026-12-31T15:51:51.460504+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1054,
-  "routes": 724,
+  "fares_scanned": 1055,
+  "routes": 725,
   "bug": 0,
   "great": 7,
   "target": 0
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1054
+   "count": 1055
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -5662,6 +5662,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "BTU",
+   "price": 758.0,
+   "depart": "2027-01-06",
+   "return": "2027-01-07",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 1256,
+   "airline": null,
+   "gate": "Kiwi.com",
+   "found_at": "2026-12-31T07:36:43",
+   "source": "aviasales-latest",
+   "id": "KUL-BTU|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1024.0,
+   "ratio": 0.74,
+   "per_km": 0.3018,
+   "dest_name": "Bintulu",
+   "dest_name_zh": "宾图卢",
+   "country": "MY",
+   "lat": 3.171772,
+   "lon": 113.04346,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
+   },
+   "visited": true
+  },
+  {
+   "origin": "KUL",
    "dest": "DPS",
    "price": 795.0,
    "depart": "2027-01-06",
@@ -6796,7 +6829,7 @@
    "flight_number": 552,
    "found_at": null,
    "source": "aviasales-cheap",
-   "gate": "Clickavia",
+   "gate": "Trip.com",
    "id": "KUL-VTE|RT|0",
    "type": "fare",
    "level": "normal",
@@ -11481,13 +11514,13 @@
    "return": "2027-02-14",
    "one_way": false,
    "trip_class": 0,
-   "transfers": 1,
+   "transfers": 2,
    "distance": 15119,
    "airline": "Etihad Airways (EY)",
    "flight_number": 489,
    "found_at": null,
    "source": "aviasales-cheap",
-   "gate": "City.Travel",
+   "gate": "Turna.com",
    "id": "KUL-NYC|RT|0",
    "type": "fare",
    "level": "normal",
