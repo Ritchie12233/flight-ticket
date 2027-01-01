@@ -1,10 +1,10 @@
 {
- "updated_at": "2027-01-01T20:09:10.427311+08:00",
+ "updated_at": "2027-01-01T20:23:29.033053+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1043,
-  "routes": 710,
+  "fares_scanned": 1044,
+  "routes": 712,
   "bug": 0,
   "great": 4,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1043
+   "count": 1044
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -282,6 +282,39 @@
    "country": "ID",
    "lat": -7.2574719,
    "lon": 112.7520883,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签 30 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "DPS",
+   "price": 3198.0,
+   "depart": "2027-01-07",
+   "return": "2027-01-10",
+   "one_way": false,
+   "trip_class": 1,
+   "transfers": 0,
+   "distance": 1963,
+   "airline": null,
+   "gate": "Trip.com",
+   "found_at": "2027-01-01T11:27:33Z",
+   "source": "aviasales-latest",
+   "id": "KUL-DPS|RT|1",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 3457.0,
+   "ratio": 0.925,
+   "per_km": 0.8146,
+   "dest_name": "Denpasar (Bali)",
+   "dest_name_zh": "巴厘",
+   "country": "ID",
+   "lat": -8.6704582,
+   "lon": 115.2126293,
    "visa": {
     "status": "easy",
     "label": "落地签/电子签",
