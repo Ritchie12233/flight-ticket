@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T22:03:23.805932+08:00",
+ "updated_at": "2027-01-01T22:18:08.487993+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -30,12 +30,12 @@
   },
   {
    "name": "Google 新闻 · KL 错误票价",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "count": 0
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
-   "ok": true,
+   "ok": false,
    "count": 0
   },
   {
@@ -218,12 +218,7 @@
     "label": "落地签/电子签",
     "note": "落地签 30 天"
    },
-   "visited": false,
-   "back": {
-    "price": 392.0,
-    "depart": "2027-02-05"
-   },
-   "rt_ref": 795.0
+   "visited": false
   },
   {
    "origin": "KUL",
@@ -2383,12 +2378,7 @@
      "label": "落地签/电子签",
      "note": "落地签 30 天"
     },
-    "visited": false,
-    "back": {
-     "price": 392.0,
-     "depart": "2027-02-05"
-    },
-    "rt_ref": 795.0
+    "visited": false
    },
    "target_ow": 391,
    "trend": [
@@ -13531,12 +13521,7 @@
     "label": "落地签/电子签",
     "note": "落地签 30 天"
    },
-   "visited": false,
-   "back": {
-    "price": 392.0,
-    "depart": "2027-02-05"
-   },
-   "rt_ref": 795.0
+   "visited": false
   },
   {
    "origin": "KUL",
