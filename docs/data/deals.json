@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T21:34:52.010949+08:00",
+ "updated_at": "2027-01-01T21:49:09.154486+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -664,7 +664,7 @@
    "distance": 10022,
    "airline": null,
    "gate": "Ubfly",
-   "found_at": "2027-01-01T10:32:57Z",
+   "found_at": "2027-01-01T12:37:06Z",
    "source": "aviasales-latest",
    "id": "KUL-MIL|RT|1",
    "type": "fare",
@@ -697,7 +697,7 @@
    "distance": 9997,
    "airline": null,
    "gate": "Wingie",
-   "found_at": "2027-01-01T05:06:37Z",
+   "found_at": "2027-01-01T12:37:10Z",
    "source": "aviasales-latest",
    "id": "KUL-FRA|RT|1",
    "type": "fare",
