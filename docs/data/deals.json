@@ -1,9 +1,9 @@
 {
- "updated_at": "2027-01-01T18:43:27.360411+08:00",
+ "updated_at": "2027-01-01T18:57:43.779771+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1044,
+  "fares_scanned": 1043,
   "routes": 709,
   "bug": 0,
   "great": 4,
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1044
+   "count": 1043
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -667,7 +667,7 @@
    "distance": 10022,
    "airline": null,
    "gate": "Ubfly",
-   "found_at": "2027-01-01T05:06:42Z",
+   "found_at": "2027-01-01T10:32:57Z",
    "source": "aviasales-latest",
    "id": "KUL-MIL|RT|1",
    "type": "fare",
