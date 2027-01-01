@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T08:11:25.669305+08:00",
+ "updated_at": "2027-01-01T08:25:47.388581+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
@@ -218,12 +218,7 @@
     "label": "落地签/电子签",
     "note": "落地签 30 天"
    },
-   "visited": false,
-   "back": {
-    "price": 477.0,
-    "depart": "2027-02-18"
-   },
-   "rt_ref": 795.0
+   "visited": false
   },
   {
    "origin": "KUL",
@@ -2416,12 +2411,7 @@
      "label": "落地签/电子签",
      "note": "落地签 30 天"
     },
-    "visited": false,
-    "back": {
-     "price": 477.0,
-     "depart": "2027-02-18"
-    },
-    "rt_ref": 795.0
+    "visited": false
    },
    "target_ow": 391,
    "trend": [
@@ -14094,12 +14084,7 @@
     "label": "落地签/电子签",
     "note": "落地签 30 天"
    },
-   "visited": false,
-   "back": {
-    "price": 477.0,
-    "depart": "2027-02-18"
-   },
-   "rt_ref": 795.0
+   "visited": false
   },
   {
    "origin": "KUL",
