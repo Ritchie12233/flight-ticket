@@ -1,10 +1,10 @@
 {
- "updated_at": "2027-01-02T00:13:03.193499+08:00",
+ "updated_at": "2027-01-02T00:27:22.850460+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1038,
-  "routes": 708,
+  "fares_scanned": 1033,
+  "routes": 707,
   "bug": 0,
   "great": 6,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1038
+   "count": 1033
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -593,7 +593,7 @@
   {
    "origin": "KUL",
    "dest": "TAS",
-   "price": 7255.0,
+   "price": 7285.0,
    "depart": "2027-03-01",
    "return": "2027-03-24",
    "one_way": false,
@@ -602,15 +602,15 @@
    "distance": 5371,
    "airline": null,
    "gate": "Ubfly",
-   "found_at": "2026-12-31T20:20:11Z",
+   "found_at": "2027-01-01T15:22:26Z",
    "source": "aviasales-latest",
    "id": "KUL-TAS|RT|1",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 10858.0,
-   "ratio": 0.668,
-   "per_km": 0.6754,
+   "ratio": 0.671,
+   "per_km": 0.6782,
    "dest_name": "Tashkent",
    "dest_name_zh": "塔什干",
    "country": "UZ",
@@ -734,7 +734,7 @@
    "distance": 10022,
    "airline": null,
    "gate": "Ubfly",
-   "found_at": "2027-01-01T12:37:06Z",
+   "found_at": "2027-01-01T15:37:47Z",
    "source": "aviasales-latest",
    "id": "KUL-MIL|RT|1",
    "type": "fare",
