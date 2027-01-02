@@ -1,10 +1,10 @@
 {
- "updated_at": "2027-01-02T22:13:18.863464+08:00",
+ "updated_at": "2027-01-02T22:27:39.322227+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1040,
-  "routes": 710,
+  "fares_scanned": 1043,
+  "routes": 711,
   "bug": 0,
   "great": 6,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1040
+   "count": 1043
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -218,12 +218,7 @@
     "label": "落地签/电子签",
     "note": "落地签 30 天"
    },
-   "visited": false,
-   "back": {
-    "price": 480.0,
-    "depart": "2027-01-20"
-   },
-   "rt_ref": 794.0
+   "visited": false
   },
   {
    "origin": "KUL",
@@ -333,6 +328,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "TGG",
+   "price": 2116.0,
+   "depart": "2027-01-10",
+   "return": "2027-01-11",
+   "one_way": false,
+   "trip_class": 1,
+   "transfers": 0,
+   "distance": 330,
+   "airline": null,
+   "gate": "Gotogate",
+   "found_at": "2027-01-02T13:20:53Z",
+   "source": "aviasales-latest",
+   "id": "KUL-TGG|RT|1",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": null,
+   "ratio": null,
+   "per_km": 3.2061,
+   "dest_name": "Kuala Terengganu",
+   "dest_name_zh": "瓜拉丁加奴",
+   "country": "MY",
+   "lat": 5.329624,
+   "lon": 103.1370142,
+   "visa": {
+    "status": "free",
+    "label": "免签",
+    "note": "免签 30 天"
+   },
+   "visited": true
+  },
+  {
+   "origin": "KUL",
    "dest": "SUB",
    "price": 2641.0,
    "depart": "2027-05-10",
@@ -427,6 +455,39 @@
     "status": "free",
     "label": "免签",
     "note": "免签 60 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "LBJ",
+   "price": 5809.0,
+   "depart": "2027-08-03",
+   "return": "2027-08-13",
+   "one_way": false,
+   "trip_class": 1,
+   "transfers": 1,
+   "distance": 2370,
+   "airline": null,
+   "gate": "Trip.com",
+   "found_at": "2027-01-02T13:54:28Z",
+   "source": "aviasales-latest",
+   "id": "KUL-LBJ|RT|1",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 5057.0,
+   "ratio": 1.149,
+   "per_km": 1.2255,
+   "dest_name": "Labuan Bajo",
+   "dest_name_zh": "下拉布安",
+   "country": "ID",
+   "lat": -8.4538484,
+   "lon": 119.8728421,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签 30 天"
    },
    "visited": false
   },
@@ -2326,12 +2387,7 @@
      "label": "落地签/电子签",
      "note": "落地签 30 天"
     },
-    "visited": false,
-    "back": {
-     "price": 480.0,
-     "depart": "2027-01-20"
-    },
-    "rt_ref": 794.0
+    "visited": false
    },
    "target_ow": 391,
    "trend": [
@@ -13627,12 +13683,7 @@
     "label": "落地签/电子签",
     "note": "落地签 30 天"
    },
-   "visited": false,
-   "back": {
-    "price": 480.0,
-    "depart": "2027-01-20"
-   },
-   "rt_ref": 794.0
+   "visited": false
   },
   {
    "origin": "KUL",
