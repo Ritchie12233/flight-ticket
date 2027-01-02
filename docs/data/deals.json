@@ -1,9 +1,9 @@
 {
- "updated_at": "2027-01-02T10:02:34.097670+08:00",
+ "updated_at": "2027-01-02T10:17:13.639242+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1037,
+  "fares_scanned": 1035,
   "routes": 704,
   "bug": 0,
   "great": 6,
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1037
+   "count": 1035
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -296,24 +296,24 @@
   {
    "origin": "KUL",
    "dest": "LGK",
-   "price": 1216.0,
-   "depart": "2027-03-25",
-   "return": "2027-04-05",
+   "price": 1243.0,
+   "depart": "2027-02-17",
+   "return": "2027-02-26",
    "one_way": false,
    "trip_class": 1,
    "transfers": 0,
    "distance": 456,
    "airline": null,
    "gate": "Trip.com",
-   "found_at": "2026-12-26T00:58:50Z",
+   "found_at": "2026-12-26T19:38:16Z",
    "source": "aviasales-latest",
    "id": "KUL-LGK|RT|1",
    "type": "fare",
    "level": "normal",
    "reasons": [],
    "baseline": 1305.0,
-   "ratio": 0.932,
-   "per_km": 1.3333,
+   "ratio": 0.952,
+   "per_km": 1.3629,
    "dest_name": "Langkawi",
    "dest_name_zh": "兰卡威",
    "country": "MY",
