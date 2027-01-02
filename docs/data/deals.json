@@ -1,10 +1,10 @@
 {
- "updated_at": "2027-01-02T21:00:05.803863+08:00",
+ "updated_at": "2027-01-02T21:14:52.195389+08:00",
  "origin": "KUL",
  "currency": "CNY",
  "stats": {
-  "fares_scanned": 1035,
-  "routes": 706,
+  "fares_scanned": 1036,
+  "routes": 707,
   "bug": 0,
   "great": 6,
   "target": 1
@@ -16,7 +16,7 @@
   {
    "name": "Aviasales 实时低价",
    "ok": true,
-   "count": 1035
+   "count": 1036
   },
   {
    "name": "Secret Flying · 吉隆坡出发",
@@ -30,12 +30,12 @@
   },
   {
    "name": "Google 新闻 · KL 错误票价",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "count": 0
   },
   {
    "name": "Google 新闻 · 中文 bug 价",
-   "ok": true,
+   "ok": false,
    "count": 0
   },
   {
@@ -5134,6 +5134,40 @@
   },
   {
    "origin": "KUL",
+   "dest": "PDG",
+   "price": 482.0,
+   "depart": "2027-04-08",
+   "return": "2027-04-11",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": 0,
+   "distance": 476,
+   "airline": "AirAsia (AK)",
+   "flight_number": 405,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "gate": "Kiwi.com",
+   "id": "KUL-PDG|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 470.0,
+   "ratio": 1.024,
+   "per_km": 0.5066,
+   "dest_name": "Padang",
+   "dest_name_zh": "巴东",
+   "country": "ID",
+   "lat": -0.9470832,
+   "lon": 100.417181,
+   "visa": {
+    "status": "easy",
+    "label": "落地签/电子签",
+    "note": "落地签 30 天"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "BTJ",
    "price": 512.0,
    "depart": "2027-04-22",
@@ -5158,39 +5192,6 @@
    "country": "ID",
    "lat": 5.5482904,
    "lon": 95.3237559,
-   "visa": {
-    "status": "easy",
-    "label": "落地签/电子签",
-    "note": "落地签 30 天"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "PDG",
-   "price": 525.0,
-   "depart": "2027-03-20",
-   "return": "2027-03-23",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": 0,
-   "distance": 423,
-   "airline": null,
-   "gate": "Kiwi.com",
-   "found_at": "2026-12-27T09:19:05",
-   "source": "aviasales-latest",
-   "id": "KUL-PDG|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 470.0,
-   "ratio": 1.116,
-   "per_km": 0.6206,
-   "dest_name": "Padang",
-   "dest_name_zh": "巴东",
-   "country": "ID",
-   "lat": -0.9470832,
-   "lon": 100.417181,
    "visa": {
     "status": "easy",
     "label": "落地签/电子签",
@@ -7840,6 +7841,39 @@
   },
   {
    "origin": "KUL",
+   "dest": "BLR",
+   "price": 2140.0,
+   "depart": "2027-01-14",
+   "return": "2027-01-18",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": null,
+   "distance": 2865,
+   "airline": "Batik Air Malaysia (OD)",
+   "flight_number": 241,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "id": "KUL-BLR|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1939.0,
+   "ratio": 1.104,
+   "per_km": 0.3734,
+   "dest_name": "Bengaluru",
+   "dest_name_zh": "班加罗尔",
+   "country": "IN",
+   "lat": 12.9715987,
+   "lon": 77.5945627,
+   "visa": {
+    "status": "visa",
+    "label": "需签证",
+    "note": "需提前办签证，抢到特价票也可能来不及"
+   },
+   "visited": false
+  },
+  {
+   "origin": "KUL",
    "dest": "ZUH",
    "price": 2184.0,
    "depart": "2027-05-27",
@@ -8134,6 +8168,39 @@
     "note": "落地签 30 天"
    },
    "visited": false
+  },
+  {
+   "origin": "KUL",
+   "dest": "KOW",
+   "price": 2457.0,
+   "depart": "2027-03-26",
+   "return": "2027-03-28",
+   "one_way": false,
+   "trip_class": 0,
+   "transfers": null,
+   "distance": 2887,
+   "airline": "Sichuan Airlines (3U)",
+   "flight_number": 3996,
+   "found_at": null,
+   "source": "aviasales-cheap",
+   "id": "KUL-KOW|RT|0",
+   "type": "fare",
+   "level": "normal",
+   "reasons": [],
+   "baseline": 1997.0,
+   "ratio": 1.23,
+   "per_km": 0.4256,
+   "dest_name": "Ganzhou",
+   "dest_name_zh": "赣州",
+   "country": "CN",
+   "lat": 25.851667,
+   "lon": 114.776665,
+   "visa": {
+    "status": "free",
+    "label": "国内",
+    "note": "回国，不需要签证"
+   },
+   "visited": true
   },
   {
    "origin": "KUL",
@@ -12026,39 +12093,6 @@
     "status": "visa",
     "label": "需签证",
     "note": "需提前办签证，抢到特价票也可能来不及"
-   },
-   "visited": false
-  },
-  {
-   "origin": "KUL",
-   "dest": "UGC",
-   "price": 7674.0,
-   "depart": "2027-01-02",
-   "return": "2027-01-04",
-   "one_way": false,
-   "trip_class": 0,
-   "transfers": null,
-   "distance": 5909,
-   "airline": "AirAsia (AK)",
-   "flight_number": 118,
-   "found_at": null,
-   "source": "aviasales-cheap",
-   "id": "KUL-UGC|RT|0",
-   "type": "fare",
-   "level": "normal",
-   "reasons": [],
-   "baseline": 5951.0,
-   "ratio": 1.29,
-   "per_km": 0.6494,
-   "dest_name": "Urgench",
-   "dest_name_zh": "乌尔根奇",
-   "country": "UZ",
-   "lat": 41.5345323,
-   "lon": 60.6248891,
-   "visa": {
-    "status": "free",
-    "label": "免签",
-    "note": "免签 30 天"
    },
    "visited": false
   },
