@@ -31642,7 +31642,7 @@
    "2026-12-30": 1394.0,
    "2026-12-31": 1396.0,
    "2027-01-01": 1396.0,
-   "2027-01-02": 1512.0
+   "2027-01-02": 1505.0
   },
   "KUL-DEL|OW|1": {
    "2026-11-11": 2561.0,
@@ -46979,6 +46979,17 @@
    "source": "Fly4free 全球特价",
    "published": "2026-11-10T08:00:06+00:00",
    "is_error_fare": false
+  },
+  {
+   "id": "rss:428ed18d1f321766",
+   "type": "news",
+   "level": "global",
+   "title": "Airlines can cancel mistake fares; who honors them is untracked - Air Traveler Club",
+   "summary": "Airlines can cancel mistake fares; who honors them is untracked Air Traveler Club",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZF80SUU1Q2xSZFJ0Y0Y4ZlNNbGJ2Qk1IZldUbUkyZllJNzFtdmMyNEZlcmEydzF4c09ZMlIxWGo1NWZ3RnZjU2pGeWRhMlFfRVJHZGpGX1puRVZZZ2VDX3ZYOUNoR2hSb3duQXktaVFITkJUeGp6SGRPVjh0bS1SX3FzM2xXVTRHTVJQM0I4eGI3RnVhT0Z3aUtYYnZ2eUF5NERqdEw3cUpNV0NuZERhVWFLNGRPY2dWc2N0amloeXZZZDJoR3l3?oc=5",
+   "source": "Google 新闻 · KL 错误票价",
+   "published": "2026-10-04T07:00:00+00:00",
+   "is_error_fare": true
   },
   {
    "id": "rss:f7bfe06004e8d84d",
